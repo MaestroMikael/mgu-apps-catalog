@@ -215,31 +215,307 @@
 
 ## Как это выглядит
 
-### Cluster Themes
+### Ambient config
 
-![Cluster Themes](screens/cluster_themes/01.png)
+![Ambient config](screens/ambient_config/01.png)
 
-![Cluster Themes](screens/cluster_themes/02.png)
+Быстрее штатного меню: оттенок выбирается полосой, а не девятью готовыми цветами BMW.
 
-![Cluster Themes](screens/cluster_themes/03.png)
+### Aurelm Myairplay
 
-Умеет вставлять карту Waze внутрь темы (hosting, cluster-render ≥0.8.2) и работать одновременно с HUD-раскладкой (≥0.5.1).
+![Aurelm Myairplay](screens/aurelm_myairplay/01.png)
 
-### Spotify
+Ещё 1: [screens/aurelm_myairplay](screens/aurelm_myairplay)
 
-![Spotify](screens/spotify/01.png)
+### Aurelm Tvhplayer
 
-![Spotify](screens/spotify/02.png)
+![Aurelm Tvhplayer](screens/aurelm_tvhplayer/01.png)
 
-Единственный способ управлять Spotify с головы без CarPlay — работает поверх любого источника звука.
+Ещё 2: [screens/aurelm_tvhplayer](screens/aurelm_tvhplayer)
+
+### Aurelm Wheel Heat
+
+![Aurelm Wheel Heat](screens/aurelm_wheel_heat/01.png)
+
+Ещё 1: [screens/aurelm_wheel_heat](screens/aurelm_wheel_heat)
+
+### Brake Test
+
+![Brake Test](screens/brake_test/01.webp)
+
+Показывает не «сколько», а «как»: по замерам подряд видно, как тормоза плывут от нагрева.
+
+### Car Care
+
+![Car Care](screens/aref_carcare/01.png)
+
+Для тех, кто меняет масло сам, но хочет сохранить бесплатное обслуживание BMW по CBS.
+
+Ещё 2: [screens/aref_carcare](screens/aref_carcare)
+
+### Car Explorer
+
+![Car Explorer](screens/aref_explorer/01.png)
+
+Инструмент «а можно ли на моей машине X» без чтения чужого кода.
+
+Ещё 1: [screens/aref_explorer](screens/aref_explorer)
+
+### Car Lyrics
+
+![Car Lyrics](screens/aref_carlyrics/01.png)
+
+Работает без Spotify: текст тянется из LRCLIB, обложка — из iTunes Search.
+
+Ещё 2: [screens/aref_carlyrics](screens/aref_carlyrics)
+
+### Cluster Centre
+
+![Cluster Centre](screens/cluster_centre/01.png)
+
+Самый аккуратный вариант: шкалы и предупреждения BMW не трогаются, меняется только центр.
+
+Ещё 2: [screens/cluster_centre](screens/cluster_centre)
+
+### Cluster Layouts
+
+![Cluster Layouts](screens/cluster_layouts/01.png)
+
+Рисует сама приборка, поэтому выглядит нативно, а не как наклейка поверх шкал.
+
+Ещё 2: [screens/cluster_layouts](screens/cluster_layouts)
 
 ### Cluster Metrics
 
 ![Cluster Metrics](screens/cluster_metrics/01.jpg)
 
-![Cluster Metrics](screens/cluster_metrics/02.jpg)
-
 Не заменяет приборку целиком, а вписывает данные в свободные места — можно держать штатный вид. Виджеты справа переключаются кнопкой BC на руле.
+
+Ещё 1: [screens/cluster_metrics](screens/cluster_metrics)
+
+### Cluster Themes
+
+![Cluster Themes](screens/cluster_themes/01.png)
+
+Умеет вставлять карту Waze внутрь темы (hosting, cluster-render ≥0.8.2) и работать одновременно с HUD-раскладкой (≥0.5.1).
+
+Ещё 2: [screens/cluster_themes](screens/cluster_themes)
+
+### Cluster Themes (Perea)
+
+![Cluster Themes (Perea)](screens/perea_cluster_themes/01.png)
+
+Ставится там, где оригинальная 0.19.0 падает с generateSomeipInterfaces.
+
+Ещё 2: [screens/perea_cluster_themes](screens/perea_cluster_themes)
+
+### Doom
+
+![Doom](screens/doom/01.png)
+
+Доказательство, что рендерер головы тянет 60 fps в полном разрешении — с него началась вся история с играми.
+
+### Drag Timer
+
+![Drag Timer](screens/draggy/01.webp)
+
+Разгон меряется по штатному сигналу скорости — без Dragy и без телефона.
+
+### Drive Log
+
+![Drive Log](screens/aref_drivelog/01.png)
+
+Единственное приложение, которое калибруется по внешнему прибору, а не придумывает поправку.
+
+Ещё 2: [screens/aref_drivelog](screens/aref_drivelog)
+
+### eDrive
+
+![eDrive](screens/edrive/01.png)
+
+Единственное место, где видно SOH тяговой батареи и что реально происходит с 12 В.
+
+Ещё 2: [screens/edrive](screens/edrive)
+
+### eDrive Live
+
+![eDrive Live](screens/edrive2/01.png)
+
+Ставится один раз и снимает вопрос «откуда кластеру брать батарею».
+
+Ещё 1: [screens/edrive2](screens/edrive2)
+
+### Engine Config
+
+![Engine Config](screens/live_adjustments/01.png)
+
+Одна страница вместо трёх приложений и телефона: закрылок, карты и охлаждение рядом.
+
+Ещё 2: [screens/live_adjustments](screens/live_adjustments)
+
+### Fault Scanner
+
+![Fault Scanner](screens/dtc_scanner/01.png)
+
+Первый сканер ошибок, который появился на голове: работает по штатной диагностике, без адаптеров и телефона.
+
+### Fault Watch
+
+![Fault Watch](screens/aref_faultwatch/01.png)
+
+Даёт контекст появления ошибки — то, чего не показывает ни один штатный сканер.
+
+Ещё 2: [screens/aref_faultwatch](screens/aref_faultwatch)
+
+### Flex Fuel
+
+![Flex Fuel](screens/perea_mhd_flex/01.png)
+
+Показывает расхождение «прошивка думает одно, датчик другое» — типичная причина бедной смеси на E30.
+
+### G-Force
+
+![G-Force](screens/gforce/01.webp)
+
+По огибающей видно, сколько сцепления осталось: смена шин или покрытия читается сразу.
+
+### HUD Widgets
+
+![HUD Widgets](screens/idrive_hud_widgets/01.png)
+
+Работает вместе с темой приборки (cluster-render ≥ 0.5.1), а не вместо неё.
+
+Ещё 2: [screens/idrive_hud_widgets](screens/idrive_hud_widgets)
+
+### Live Data
+
+![Live Data](screens/live_data/01.png)
+
+Конструктор: из любого сигнала собирается свой экран и вешается на домашний экран.
+
+Ещё 2: [screens/live_data](screens/live_data)
+
+### M Arcade
+
+![M Arcade](screens/iabadia_m_arcade/01.webp)
+
+Сделано специально под штурвал, а не порт с тача.
+
+Ещё 2: [screens/iabadia_m_arcade](screens/iabadia_m_arcade)
+
+### M-Copilot
+
+![M-Copilot](screens/m_copilot/01.png)
+
+Не «чат про машину», а чат с машиной: ответ строится на её текущих данных.
+
+Ещё 2: [screens/m_copilot](screens/m_copilot)
+
+### Maps on cluster
+
+![Maps on cluster](screens/robertn_waze_cluster/01.jpg)
+
+Единственный способ видеть карту в приборке без телефона на кронштейне: работает и с CarPlay, и с Android Auto.
+
+Ещё 2: [screens/robertn_waze_cluster](screens/robertn_waze_cluster)
+
+### Misfire Watch
+
+![Misfire Watch](screens/aref_misfire/01.png)
+
+Плавающую катушку или свечу ловит по накопленной статистике, а не по моменту, когда чек уже загорелся.
+
+Ещё 2: [screens/aref_misfire](screens/aref_misfire)
+
+### Parked Games
+
+![Parked Games](screens/parked_games/01.png)
+
+Единственный набор, где управление только штурвалом iDrive и жёсткая блокировка «только на стоянке» (≤15 км/ч) — играет не сломать.
+
+Ещё 2: [screens/parked_games](screens/parked_games)
+
+### Redline
+
+![Redline](screens/redline/02.png)
+
+Из него же растут лампы переключения в чужих темах (Cluster Themes, M Track): Redline задаёт shift point и оценку переключения.
+
+Ещё 1: [screens/redline](screens/redline)
+
+### Seats
+
+![Seats](screens/iteriodev_seats/01.png)
+
+Сиденья, которые в штатном меню спрятаны на три уровня вглубь, вынесены на одну страницу с наглядной схемой.
+
+Ещё 2: [screens/iteriodev_seats](screens/iteriodev_seats)
+
+### Service
+
+![Service](screens/service/01.png)
+
+Всё, что обычно спрятано в меню приборки, собрано одним списком.
+
+### Shift Lights (adam)
+
+![Shift Lights (adam)](screens/adam_shiftlights/01.png)
+
+Свои пороги на каждый режим, ночное затемнение по датчику света.
+
+Ещё 2: [screens/adam_shiftlights](screens/adam_shiftlights)
+
+### Speed Limit
+
+![Speed Limit](screens/speed_limit/01.png)
+
+Работает там, где нет данных BMW: только GPS и локальная карта региона.
+
+Ещё 2: [screens/speed_limit](screens/speed_limit)
+
+### Spotify
+
+![Spotify](screens/spotify/01.png)
+
+Единственный способ управлять Spotify с головы без CarPlay — работает поверх любого источника звука.
+
+Ещё 2: [screens/spotify](screens/spotify)
+
+### System Monitor
+
+![System Monitor](screens/sys_monitor/01.png)
+
+По нему видно, какое приложение течёт по памяти и почему HMI начинает тормозить.
+
+Ещё 2: [screens/sys_monitor](screens/sys_monitor)
+
+### Transmission Config
+
+![Transmission Config](screens/zf8hp/01.png)
+
+Единственный способ увидеть адаптации коробки без дилерского оборудования.
+
+Ещё 1: [screens/zf8hp](screens/zf8hp)
+
+### Turn View
+
+![Turn View](screens/iteriodev_turnview/01.png)
+
+Заполняет приборку тем, что раньше было только в штатной навигации: кадр камеры + подсказка поворота в одном месте.
+
+Ещё 2: [screens/iteriodev_turnview](screens/iteriodev_turnview)
+
+### Virtual Dyno
+
+![Virtual Dyno](screens/dyno/01.png)
+
+Виртуальный стенд: на одном и том же участке прирост от прошивки видно глазом.
+
+### Warm-Up
+
+![Warm-Up](screens/warmup/01.webp)
+
+Считает по температуре масла, а не по антифризу: видно, когда мотор реально готов к нагрузке.
 
 ## Без готового пакета
 
