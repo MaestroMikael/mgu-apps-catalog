@@ -12,6 +12,7 @@
 """
 import json
 import pathlib
+import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -58,8 +59,8 @@ def load_cards():
                 for key, value in draft.items():
                     if key == "category" and card.get("category") in (None, "other"):
                         card["category"] = value
-                    else:
-                        card.setdefault(key, value)
+                    elif not card.get(key):  # пустая строка от harvest не должна блокировать черновик
+                        card[key] = value
         if not isinstance(card, dict):
             errors.append(f"{path.name}: ожидался объект карточки")
             continue
@@ -169,35 +170,116 @@ def local_shots(card):
     return urls
 
 
+def plural(n, forms):
+    """forms = (одно, два, много)"""
+    n = abs(n) % 100
+    if 10 < n < 20:
+        return forms[2]
+    n = n % 10
+    return forms[0] if n == 1 else forms[1] if 2 <= n <= 4 else forms[2]
+
+
+def anchor(title):
+    clean = re.sub(r"[^\w\s-]", "", title.lower().replace("ё", "е"), flags=re.UNICODE)
+    return "#" + re.sub(r"\s+", "-", clean.strip())
+
+
+def short(text, limit=150):
+    """Обрезка описания для таблиц: полный текст живёт в карточке."""
+    text = (text or "").strip()
+    if len(text) <= limit:
+        return text
+    cut = text[:limit].rsplit(" ", 1)[0]
+    return cut + "…"
+
+
+def meta_line(card):
+    parts = ["/".join(card["mguHmi"]), STATUS_RU[card["status"]], card["license"]]
+    if card.get("requires"):
+        parts.append("нужен: " + ", ".join(f"`{r}`" for r in card["requires"][:2]))
+    return " · ".join(parts)
+
+
+def is_draft(card):
+    text = (card.get("description_ru") or "").lower()
+    return text.startswith(("копия", "служебный компонент"))
+
+
 def render_readme(cards):
     ready = [c for c in cards if artifact_ready(c)]
     site = json.loads((ROOT / "site.json").read_text(encoding="utf-8")) if (ROOT / "site.json").exists() else {}
+    repo = site.get("repo", "<owner>/<repo>")
     raw_url = "https://raw.githubusercontent.com/{repo}/{branch}/{path}catalog.json".format(
-        repo=site.get("repo", "<owner>/<repo>"), branch=site.get("branch", "main"), path=site.get("path", ""))
+        repo=repo, branch=site.get("branch", "main"), path=site.get("path", ""))
+    sources = json.loads((ROOT / "sources.json").read_text(encoding="utf-8"))["sources"] if (ROOT / "sources.json").exists() else []
+    featured_file = ROOT / "data" / "featured.json"
+    featured_ids = json.loads(featured_file.read_text(encoding="utf-8")) if featured_file.exists() else []
+    by_id = {c["id"]: c for c in cards}
+
+    main_cards = [c for c in cards if not is_draft(c)]
+    drafts = [c for c in cards if is_draft(c)]
 
     lines = [
-        "# Приложения для BMW MGU — база",
+        "# Приложения для BMW MGU",
         "",
-        "Все известные сторонние приложения, которые запускаются на головных устройствах BMW MGU",
-        "(iDrive 7 / iDrive 8): что делает, чем уникально, где грабли, как выглядит и откуда ставится.",
+        f"**{len(cards)} {plural(len(cards), ('приложение', 'приложения', 'приложений'))}** · "
+        f"{len(ready)} с готовым пакетом · {len(sources)} источников · обновляется каждый день",
         "",
-        "Репозиторий не публикует чужие пакеты. Он собирает карточки и ссылки: ставится всё из",
-        "оригинальных источников авторов (или из нашего каталога, где у приложения есть готовый пакет).",
+        "Что запускается на головных устройствах BMW MGU (iDrive 7 / iDrive 8): что делает, "
+        "чем уникально, где грабли, как выглядит и откуда ставится.",
         "",
-        f"Приложений в базе: **{len(cards)}** · с готовым пакетом для установки: **{len(ready)}**",
+        "## Поставить в машину",
         "",
-        "**Каталог как источник Store:** добавьте `" + raw_url + "`",
-        "(Store → Settings → Sources → Add source). В нём видны только те приложения, у которых есть",
-        "собранный пакет; остальные ставятся из источника автора — он указан в карточке.",
+        "1. Store → **Settings → Sources → Add source**",
+        "2. Вставьте каталог:",
         "",
+        f"   ```\n   {raw_url}\n   ```",
+        "",
+        f"3. Либо добавьте репозиторий `{repo}` целиком и выберите релиз `catalog`.",
+        "",
+        "В каталоге видны только приложения с готовым пакетом. Остальные ставятся из источника "
+        "автора — он указан в карточке каждого приложения.",
+        "",
+        "## Что внутри",
+        "",
+        "| Раздел | Приложений | Например |",
+        "|---|---|---|",
     ]
-
     for key, title in CATEGORIES:
-        group = [c for c in cards if (c.get("category") or "other") == key]
+        group = [c for c in main_cards if (c.get("category") or "other") == key]
+        if not group:
+            continue
+        examples = ", ".join(c["title"] for c in sorted(group, key=lambda c: c["title"].lower())[:3])
+        lines.append(f"| [{title}]({anchor(title)}) | {len(group)} | {examples} |")
+    lines += ["", f"Плюс {len(drafts)} {plural(len(drafts), ('копия и служебный компонент', 'копии и служебных компонента', 'копий и служебных компонентов'))} — свёрнуты в конце страницы.", ""]
+
+    if featured_ids:
+        lines += ["## Рекомендую начать с", ""]
+        for ident in featured_ids:
+            card = by_id.get(ident)
+            if not card:
+                continue
+            shots = local_shots(card)
+            if shots:
+                lines += [f"![{card['title']}]({shots[0]})", ""]
+            lines += [
+                f"### {card['title']}",
+                "",
+                card.get("description_ru") or card["title"],
+                "",
+            ]
+            if card.get("unique_ru"):
+                lines += [f"> {card['unique_ru']}", ""]
+            lines += [f"{meta_line(card)} · [репозиторий]({card['links']['repo']})", ""]
+
+    lines += ["## Все приложения", ""]
+    for key, title in CATEGORIES:
+        group = [c for c in main_cards if (c.get("category") or "other") == key]
         if not group:
             continue
         lines += [
-            f"## {title}",
+            "<details>",
+            f"<summary><b>{title}</b> — {len(group)}</summary>",
             "",
             "| Приложение | Что делает | HMI | Статус | Лицензия |",
             "|---|---|---|---|---|",
@@ -207,47 +289,50 @@ def render_readme(cards):
                 "| [{title}]({repo}) | {desc} | {hmi} | {status} | {lic} |".format(
                     title=card["title"],
                     repo=card["links"]["repo"],
-                    desc=card.get("description_ru") or card["title"],
+                    desc=short(card.get("description_ru") or card["title"]),
                     hmi="/".join(card["mguHmi"]),
                     status=STATUS_RU[card["status"]],
                     lic=card["license"],
                 )
             )
-        lines.append("")
+        lines += ["", "</details>", ""]
 
-    with_shots = [c for c in cards if local_shots(c)]
+    with_shots = [c for c in main_cards if local_shots(c)]
     if with_shots:
-        lines += ["## Как это выглядит", ""]
-        for card in sorted(with_shots, key=lambda c: c["title"].lower()):
-            shots = local_shots(card)
-            lines += [f"### {card['title']}", ""]
-            lines += [f"![{card['title']}]({shots[0]})", ""]
-            if card.get("unique_ru"):
-                lines += [card["unique_ru"], ""]
-            if len(shots) > 1:
-                folder = shots[0].rsplit("/", 1)[0]
-                lines += [f"Ещё {len(shots) - 1}: [{'/'.join(folder.split('/')[-2:])}]({folder})", ""]
-
-    pending = [c for c in cards if not artifact_ready(c)]
-    if pending:
         lines += [
-            "## Без готового пакета",
-            "",
-            "Карточки есть, но пакет не собран — приложение ставится из источника автора",
-            "(ссылка в таблице выше):",
+            "<details>",
+            f"<summary><b>Как это выглядит</b> — {len(with_shots)} приложений со скриншотами</summary>",
             "",
         ]
-        for card in pending:
-            lines.append(f"- **{card['title']}** — `{card['repo']}` ({card['layout']}, {card['license']})")
-        lines.append("")
+        for card in sorted(with_shots, key=lambda c: c["title"].lower()):
+            shots = local_shots(card)
+            lines += [f"**{card['title']}**", "", f"![{card['title']}]({shots[0]})", ""]
+        lines += ["</details>", ""]
+
+    if drafts:
+        lines += [
+            "<details>",
+            f"<summary><b>Копии и служебные компоненты</b> — {len(drafts)}</summary>",
+            "",
+            "Копии чужих приложений под своим id и служебные процессы, у которых нет своего экрана. "
+            "Ставятся автоматически вместе с приложением; отдельная плитка им не нужна.",
+            "",
+        ]
+        for card in sorted(drafts, key=lambda c: c["title"].lower()):
+            lines.append(f"- **{card['title']}** — `{card['id']}` · {short(card.get('description_ru'), 110)}")
+        lines += ["", "</details>", ""]
 
     lines += [
-        "## Правила базы",
+        "<details>",
+        "<summary><b>Правила базы</b></summary>",
         "",
-        "- В репозитории нет ни BMW SDK, ни собранных `javascript/app.js` — только карточки, описания и ссылки.",
+        "- В репозитории нет ни BMW SDK, ни собранных `javascript/app.js` — только карточки, описания, фото и ссылки.",
         "- Версия фиксируется коммитом и sha256; «последняя» версия без пина в каталог не попадает.",
-        "- Лицензия указывается всегда; PolyForm Noncommercial/Strict и «пакеты без исходников» не зеркалируются.",
+        "- Лицензия указывается всегда; PolyForm Noncommercial/Strict и пакеты без исходников не зеркалируются.",
         "- Статус «проверено на машине» ставится только после запуска на реальной голове.",
+        "- Скриншоты взяты из документации авторов и лежат локально в `screens/` — ссылки не умрут вместе с чужим репозиторием.",
+        "",
+        "</details>",
         "",
     ]
     return "\n".join(lines)

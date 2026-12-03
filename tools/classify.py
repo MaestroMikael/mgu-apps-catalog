@@ -17,17 +17,12 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 APPS = ROOT / "apps"
 OUT = ROOT / "data" / "auto.json"
 
-# чей это набор (по префиксу id) — чтобы копии не выглядели как самостоятельные приложения
+# чей это набор (по префиксу id) — копии не должны выглядеть как самостоятельные приложения.
+# Только те наборы, где приложения действительно дублируют базовые: у arefahmad, pinguinooo,
+# benspa900 и cruzen991 это собственные приложения, а не копии.
 FAMILIES = {
     "dimon": "DimonPrograms",
     "aurelm": "aurelmarius",
-    "aref": "arefahmad",
-    "jap": "JustAnotherPU",
-    "marku": "istt1899",
-    "perea": "Perea Performance",
-    "adam": "pinguinooo",
-    "mx": "cruzen991",
-    "benspa": "benspa900",
 }
 
 # служебные компоненты: отдельной плитки нет, нужны приложению
