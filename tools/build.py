@@ -212,6 +212,8 @@ def render_readme(cards):
     raw_url = "https://raw.githubusercontent.com/{repo}/{branch}/{path}catalog.json".format(
         repo=repo, branch=site.get("branch", "main"), path=site.get("path", ""))
     sources = json.loads((ROOT / "sources.json").read_text(encoding="utf-8"))["sources"] if (ROOT / "sources.json").exists() else []
+    owner, _, name = repo.partition("/")
+    site_url = f"https://{owner.lower()}.github.io/{name}/" if owner and name and "<" not in repo else ""
     featured_file = ROOT / "data" / "featured.json"
     featured_ids = json.loads(featured_file.read_text(encoding="utf-8")) if featured_file.exists() else []
     by_id = {c["id"]: c for c in cards}
@@ -228,6 +230,10 @@ def render_readme(cards):
         "Что запускается на головных устройствах BMW MGU (iDrive 7 / iDrive 8): что делает, "
         "чем уникально, где грабли, как выглядит и откуда ставится.",
         "",
+    ]
+    if site_url:
+        lines += [f"**Сайт с поиском, фильтрами и страницами приложений:** {site_url}", ""]
+    lines += [
         "## Поставить в машину",
         "",
         "1. Store → **Settings → Sources → Add source**",

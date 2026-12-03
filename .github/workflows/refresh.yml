@@ -40,6 +40,9 @@ jobs:
       - name: собрать catalog.json и README
         run: python3 tools/build.py
 
+      - name: собрать сайт для GitHub Pages
+        run: python3 tools/site.py
+
       - name: закоммитить изменения
         run: |
           git config user.name "catalog bot"

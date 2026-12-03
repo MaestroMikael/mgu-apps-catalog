@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Приложения для BMW MGU</title>
+<link rel="stylesheet" href="assets/site.css">
+</head><body><div class="wrap">
+<header class="top">
+<h1>Приложения для BMW MGU</h1>
+<p class="sub">iDrive 7 / iDrive 8 — что поставить, что оно делает и как выглядит</p>
+<p class="counts"><b>161</b> приложение ·
+<b>36</b> с готовым пакетом ·
+в списке <b id="shown">112</b> · копии и службы — 41</p>
+<div class="install">Каталог как источник Store:
+<code>https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/catalog.json</code>
+<button class="chip" id="copy" data-url="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/catalog.json">копировать</button></div>
+</header>
+<div class="controls"><input id="q" type="search" placeholder="Поиск: приборка, DPF, Spotify…"><button class="chip on" data-cat="all">Все</button><button class="chip" data-cat="cluster">Приборка и HUD</button><button class="chip" data-cat="diagnostics">Диагностика и сервис</button><button class="chip" data-cat="performance">Замеры и телеметрия</button><button class="chip" data-cat="data">Данные с машины</button><button class="chip" data-cat="fun">Музыка, видео, игры</button><button class="chip" data-cat="comfort">Комфорт и салон</button><button class="chip" data-cat="system">Система и сеть</button><button class="chip" data-cat="other">Прочее</button></div>
+<h2 style="font-size:18px;margin:26px 0 12px">Рекомендую начать с</h2>
+<div class="grid"><a class="card" data-app data-cat="all" data-search="cluster themes" href="app/cluster_themes.html"><div class="shot"><img src="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/screens/cluster_themes/01.png" alt="" loading="lazy"></div><div class="body"><h3>Cluster Themes</h3><p>Умеет вставлять карту Waze внутрь темы (hosting, cluster-render ≥0.8.2) и работать одновременно с HUD-раскладкой (≥0.5.1).</p><div class="badges"><span class="b">ID7</span><span class="b ok">проверено на машине</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="all" data-search="hud widgets" href="app/idrive_hud_widgets.html"><div class="shot"><img src="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/screens/idrive_hud_widgets/01.png" alt="" loading="lazy"></div><div class="body"><h3>HUD Widgets</h3><p>Работает вместе с темой приборки (cluster-render ≥ 0.5.1), а не вместо неё.</p><div class="badges"><span class="b">ID7</span><span class="b ok">проверено на машине</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="all" data-search="m-copilot" href="app/m_copilot.html"><div class="shot"><img src="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/screens/m_copilot/01.png" alt="" loading="lazy"></div><div class="body"><h3>M-Copilot</h3><p>Не «чат про машину», а чат с машиной: ответ строится на её текущих данных.</p><div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span></div></div></a><a class="card" data-app data-cat="all" data-search="cluster metrics" href="app/cluster_metrics.html"><div class="shot"><img src="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/screens/cluster_metrics/01.jpg" alt="" loading="lazy"></div><div class="body"><h3>Cluster Metrics</h3><p>Не заменяет приборку целиком, а вписывает данные в свободные места — можно держать штатный вид. Виджеты справа переключаются кнопкой BC на руле.</p><div class="badges"><span class="b">ID7</span><span class="b ok">проверено на машине</span><span class="b">GPL-3.0</span></div></div></a><a class="card" data-app data-cat="all" data-search="spotify" href="app/spotify.html"><div class="shot"><img src="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/screens/spotify/01.png" alt="" loading="lazy"></div><div class="body"><h3>Spotify</h3><p>Единственный способ управлять Spotify с головы без CarPlay — работает поверх любого источника звука.</p><div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0-or-later</span></div></div></a><a class="card" data-app data-cat="all" data-search="maps on cluster" href="app/robertn_waze_cluster.html"><div class="shot"><img src="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/screens/robertn_waze_cluster/01.jpg" alt="" loading="lazy"></div><div class="body"><h3>Maps on cluster</h3><p>Единственный способ видеть карту в приборке без телефона на кронштейне: работает и с CarPlay, и с Android Auto.</p><div class="badges"><span class="b">ID7</span><span class="b ok">проверено на машине</span><span class="b">GPL-3.0</span></div></div></a><a class="card" data-app data-cat="all" data-search="parked games" href="app/parked_games.html"><div class="shot"><img src="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/screens/parked_games/01.png" alt="" loading="lazy"></div><div class="body"><h3>Parked Games</h3><p>Единственный набор, где управление только штурвалом iDrive и жёсткая блокировка «только на стоянке» (≤15 км/ч) — играет не сломать.</p><div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span></div></div></a></div>
+<h2 style="font-size:18px;margin:30px 0 12px">Все приложения</h2>
+<div class="grid"><a class="card" data-app data-cat="system" data-search="active sound приложение `active_sound` из `namelsmissing/mgu-apps`; описание в базе пока не написано. active_sound gpl-3.0" href="app/active_sound.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Active Sound</h3>
+<p>Приложение `active_sound` из `NamelsMissing/mgu-apps`; описание в базе пока не написано.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span></div></div></a><a class="card" data-app data-cat="system" data-search="airplay приложение `apm_airplay` из `noth4m4d/mgu-hamadstools`; описание в базе пока не написано. apm_airplay gpl-3.0" href="app/apm_airplay.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>AirPlay</h3>
+<p>Приложение `apm_airplay` из `noth4m4d/mgu-hamadstools`; описание в базе пока не написано.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span><span class="b ok">пакет готов</span></div></div></a><a class="card" data-app data-cat="system" data-search="airplay receiver приложение `airplay-rx` из `noth4m4d/mgu-hamadstools`; описание в базе пока не написано. airplay-rx gpl-3.0" href="app/airplay-rx.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>AirPlay receiver</h3>
+<p>Приложение `airplay-rx` из `noth4m4d/mgu-hamadstools`; описание в базе пока не написано.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span><span class="b ok">пакет готов</span></div></div></a><a class="card" data-app data-cat="comfort" data-search="ambient (aref) подсветка салона из набора arefahmad: цвет и режимы. aref_ambient mit" href="app/aref_ambient.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Ambient (aref)</h3>
+<p>Подсветка салона из набора arefahmad: цвет и режимы.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="comfort" data-search="ambient config любой цвет подсветки салона, анимации и отдельный «вид» под каждый режим движения. ambient_config mit" href="app/ambient_config.html">
+<div class="shot"><img src="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/screens/ambient_config/01.png" alt="" loading="lazy"></div>
+<div class="body"><h3>Ambient config</h3>
+<p>Любой цвет подсветки салона, анимации и отдельный «вид» под каждый режим движения.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="other" data-search="aref apps служебная оболочка набора arefahmad — общий экран для его приложений. aref_apps mit" href="app/aref_apps.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Aref Apps</h3>
+<p>Служебная оболочка набора arefahmad — общий экран для его приложений.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="other" data-search="aref carwatch приложение `aref_carwatch` из `arefahmad/idrive7-apps`; описание в базе пока не написано. aref_carwatch mit" href="app/aref_carwatch.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Aref Carwatch</h3>
+<p>Приложение `aref_carwatch` из `arefahmad/idrive7-apps`; описание в базе пока не написано.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="cluster" data-search="aref hud свои показания на лобовом стекле из набора arefahmad. aref_hud mit" href="app/aref_hud.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Aref HUD</h3>
+<p>Свои показания на лобовом стекле из набора arefahmad.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="diagnostics" data-search="battery &amp; electrical электрика: напряжение 12 в, ток, заряд и здоровье акб — только чтение. dimon_battery mit" href="app/dimon_battery.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Battery &amp; Electrical</h3>
+<p>Электрика: напряжение 12 В, ток, заряд и здоровье АКБ — только чтение.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="data" data-search="benspa vitals личная приборка на базе m vitals: те же группы двигателя и температур, но со своими экранами и демо-данными. benspa_vitals mit" href="app/benspa_vitals.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Benspa Vitals</h3>
+<p>Личная приборка на базе M Vitals: те же группы двигателя и температур, но со своими экранами и демо-данными.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="other" data-search="bimmer code кодирование функций x3 из машины: список опций и их включение. marku_x3_coding не указана" href="app/marku_x3_coding.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Bimmer Code</h3>
+<p>Кодирование функций X3 из машины: список опций и их включение.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">не указана</span><span class="b ok">пакет готов</span></div></div></a><a class="card" data-app data-cat="performance" data-search="brake test тормозной путь 100–0 и 200–0, пиковое замедление и отслеживание фейдинга тормозов. brake_test mit" href="app/brake_test.html">
+<div class="shot"><img src="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/screens/brake_test/01.webp" alt="" loading="lazy"></div>
+<div class="body"><h3>Brake Test</h3>
+<p>Тормозной путь 100–0 и 200–0, пиковое замедление и отслеживание фейдинга тормозов.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ok">проверено на машине</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="diagnostics" data-search="car care свои интервалы то по одометру машины: масло каждые 5 000 км, свечи, катушки, жидкости, фильтры — отдельно от штатного cbs. aref_carcare mit" href="app/aref_carcare.html">
+<div class="shot"><img src="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/screens/aref_carcare/01.png" alt="" loading="lazy"></div>
+<div class="body"><h3>Car Care</h3>
+<p>Свои интервалы ТО по одометру машины: масло каждые 5 000 км, свечи, катушки, жидкости, фильтры — отдельно от штатного CBS.</p>
+<div class="badges"><span class="b">ID7</span><span class="b warn">только стенд/эмулятор</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="system" data-search="car explorer ищет службы головы за функцией — подсветка, маршрут, gps, климат — и показывает, что каждая умеет. aref_explorer mit" href="app/aref_explorer.html">
+<div class="shot"><img src="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/screens/aref_explorer/01.png" alt="" loading="lazy"></div>
+<div class="body"><h3>Car Explorer</h3>
+<p>Ищет службы головы за функцией — подсветка, маршрут, GPS, климат — и показывает, что каждая умеет.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="fun" data-search="car lyrics полноэкранный синхронный текст песен для apple music через carplay, bluetooth или usb, с обложкой альбома. aref_carlyrics mit" href="app/aref_carlyrics.html">
+<div class="shot"><img src="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/screens/aref_carlyrics/01.png" alt="" loading="lazy"></div>
+<div class="body"><h3>Car Lyrics</h3>
+<p>Полноэкранный синхронный текст песен для Apple Music через CarPlay, Bluetooth или USB, с обложкой альбома.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="system" data-search="carplay map mirror приложение `vlad_carplay_mirror` из `impossible43/vlad-mgu-apps`; описание в базе пока не написано. vlad_carplay_mirror не указана" href="app/vlad_carplay_mirror.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>CarPlay Map Mirror</h3>
+<p>Приложение `vlad_carplay_mirror` из `Impossible43/vlad-mgu-apps`; описание в базе пока не написано.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">не указана</span></div></div></a><a class="card" data-app data-cat="cluster" data-search="cluster centre штатная приборка остаётся, но её центр занимают страницы живых данных: температуры, топливо и наддув, прогрев, турбо-кулдаун, edrive, таймер 0–100 и свои страницы. cluster_centre polyform nc" href="app/cluster_centre.html">
+<div class="shot"><img src="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/screens/cluster_centre/01.png" alt="" loading="lazy"></div>
+<div class="body"><h3>Cluster Centre</h3>
+<p>Штатная приборка остаётся, но её центр занимают страницы живых данных: температуры, топливо и наддув, прогрев, турбо-кулдаун, eDrive, таймер 0–100 и свои страницы.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ok">проверено на машине</span><span class="b">PolyForm NC</span></div></div></a><a class="card" data-app data-cat="cluster" data-search="cluster info небольшая панель до трёх живых значений поверх карты waze в приборке или на hud, плюс стрелки поворотников на hud. cluster_info polyform nc" href="app/cluster_info.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Cluster Info</h3>
+<p>Небольшая панель до трёх живых значений поверх карты Waze в приборке или на HUD, плюс стрелки поворотников на HUD.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ok">проверено на машине</span><span class="b">PolyForm NC</span></div></div></a><a class="card" data-app data-cat="cluster" data-search="cluster layouts своя раскладка на всю приборку: восемь вариантов, каждый в трёх наборах цветов и с тремя вариантами центра — показания, waze поверх или штатный вид. cluster_layouts polyform nc" href="app/cluster_layouts.html">
+<div class="shot"><img src="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/screens/cluster_layouts/01.png" alt="" loading="lazy"></div>
+<div class="body"><h3>Cluster Layouts</h3>
+<p>Своя раскладка на всю приборку: восемь вариантов, каждый в трёх наборах цветов и с тремя вариантами центра — показания, Waze поверх или штатный вид.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ok">проверено на машине</span><span class="b">PolyForm NC</span></div></div></a><a class="card" data-app data-cat="cluster" data-search="cluster lyrics текст играющей песни на приборке и в hud. cluster_lyrics gpl-3.0" href="app/cluster_lyrics.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Cluster Lyrics</h3>
+<p>Текст играющей песни на приборке и в HUD.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span></div></div></a><a class="card" data-app data-cat="system" data-search="cluster renderer общий рендерер приборки и hud: через него рисуют карты, темы, камеры и виджеты. cluster-render gpl-3.0" href="app/cluster-render.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Cluster renderer</h3>
+<p>Общий рендерер приборки и HUD: через него рисуют карты, темы, камеры и виджеты.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span><span class="b ok">пакет готов</span></div></div></a><a class="card" data-app data-cat="cluster" data-search="cluster themes (perea) темы приборки bimmer-lab с исправлением установки: та же gt3/m/sport и остальные, плюс правка hmimediastate на hmi_cid. perea_cluster_themes mit" href="app/perea_cluster_themes.html">
+<div class="shot"><img src="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/screens/perea_cluster_themes/01.png" alt="" loading="lazy"></div>
+<div class="body"><h3>Cluster Themes (Perea)</h3>
+<p>Темы приборки bimmer-lab с исправлением установки: та же GT3/M/Sport и остальные, плюс правка HmiMediaState на HMI_CID.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="cluster" data-search="custom cluster своя приборка из набора namelsmissing: собственные раскладки и виджеты. custom_cluster gpl-3.0" href="app/custom_cluster.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Custom Cluster</h3>
+<p>Своя приборка из набора NamelsMissing: собственные раскладки и виджеты.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span></div></div></a><a class="card" data-app data-cat="fun" data-search="doodle jump doodle jump на экране головы. kxrxh_doodle_jump mit" href="app/kxrxh_doodle_jump.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Doodle Jump</h3>
+<p>Doodle Jump на экране головы.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="fun" data-search="doom doom (freedoom: phase 1) на экране idrive: меню со всеми настройками, игра на весь экран, управление контроллером, back — выход в меню с сохранением. doom mit" href="app/doom.html">
+<div class="shot"><img src="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/screens/doom/01.png" alt="" loading="lazy"></div>
+<div class="body"><h3>Doom</h3>
+<p>Doom (Freedoom: Phase 1) на экране iDrive: меню со всеми настройками, игра на весь экран, управление контроллером, BACK — выход в меню с сохранением.</p>
+<div class="badges"><span class="b">ID7</span><span class="b">ID8</span><span class="b ok">проверено на машине</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="performance" data-search="drag timer таймер 0–100, 100–200 и 1/4 мили с сохранением лучших результатов. draggy mit" href="app/draggy.html">
+<div class="shot"><img src="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/screens/draggy/01.webp" alt="" loading="lazy"></div>
+<div class="body"><h3>Drag Timer</h3>
+<p>Таймер 0–100, 100–200 и 1/4 мили с сохранением лучших результатов.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ok">проверено на машине</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="performance" data-search="drive log каждая поездка в фоне: дистанция, максимальная скорость, 0–60, пиковые g и температуры; калибруется по dragy и потом считает 0–60 «как dragy» без него. aref_drivelog mit" href="app/aref_drivelog.html">
+<div class="shot"><img src="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/screens/aref_drivelog/01.png" alt="" loading="lazy"></div>
+<div class="body"><h3>Drive Log</h3>
+<p>Каждая поездка в фоне: дистанция, максимальная скорость, 0–60, пиковые g и температуры; калибруется по Dragy и потом считает 0–60 «как Dragy» без него.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="data" data-search="eco coach тренажёр экономии: расход, советы по педали и оценка поездки. eco_coach gpl-3.0" href="app/eco_coach.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Eco Coach</h3>
+<p>Тренажёр экономии: расход, советы по педали и оценка поездки.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span></div></div></a><a class="card" data-app data-cat="data" data-search="edrive реальный электро-запас хода, мощность батареи, ячейки, климат, soh и энергия вв-батареи, журнал зарядок, 12 в батарея и виджет; на 48 в мягком гибриде — его батарея и dc/dc. edrive mit" href="app/edrive.html">
+<div class="shot"><img src="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/screens/edrive/01.png" alt="" loading="lazy"></div>
+<div class="body"><h3>eDrive</h3>
+<p>Реальный электро-запас хода, мощность батареи, ячейки, климат, SOH и энергия ВВ-батареи, журнал зарядок, 12 В батарея и виджет; на 48 В мягком гибриде — его батарея и DC/DC.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="data" data-search="edrive live делится зарядом, мощностью и температурой вв-батареи с кластерными приложениями: из него cluster layouts и cluster centre берут данные гибрида. edrive2 polyform nc" href="app/edrive2.html">
+<div class="shot"><img src="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/screens/edrive2/01.png" alt="" loading="lazy"></div>
+<div class="body"><h3>eDrive Live</h3>
+<p>Делится зарядом, мощностью и температурой ВВ-батареи с кластерными приложениями: из него Cluster Layouts и Cluster Centre берут данные гибрида.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">PolyForm NC</span></div></div></a><a class="card" data-app data-cat="performance" data-search="engine config закрылок выпуска oem / open / close через штатную диагностику или по режиму движения; с bm3 или mhd — переключение карт, burbles, asd и max cooling; экспериментально — отключение xdrive. live_adjustments mit" href="app/live_adjustments.html">
+<div class="shot"><img src="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/screens/live_adjustments/01.png" alt="" loading="lazy"></div>
+<div class="body"><h3>Engine Config</h3>
+<p>Закрылок выпуска OEM / OPEN / CLOSE через штатную диагностику или по режиму движения; с BM3 или MHD — переключение карт, burbles, ASD и Max Cooling; экспериментально — отключение xDrive.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ok">проверено на машине</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="data" data-search="engine vitals наддув, мощность, момент, передача и температуры с «перехватом» экрана до прогрева и вкладкой турбо-кулдауна. adam_vitals mit" href="app/adam_vitals.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Engine Vitals</h3>
+<p>Наддув, мощность, момент, передача и температуры с «перехватом» экрана до прогрева и вкладкой турбо-кулдауна.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="system" data-search="equalizer dsp эквалайзер: правка ачх звука головы через dsp. equalizer gpl-3.0" href="app/equalizer.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Equalizer DSP</h3>
+<p>Эквалайзер: правка АЧХ звука головы через DSP.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span></div></div></a><a class="card" data-app data-cat="cluster" data-search="eta bar время прибытия, остаток времени и дистанция из apple maps на нижней полосе приборки во время маршрута в carplay. aref_eta mit" href="app/aref_eta.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>ETA Bar</h3>
+<p>Время прибытия, остаток времени и дистанция из Apple Maps на нижней полосе приборки во время маршрута в CarPlay.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="performance" data-search="exhaust flap закрылок выпуска: открыть, закрыть, вернуть штатный режим. exhaust_flap mit" href="app/exhaust_flap.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Exhaust Flap</h3>
+<p>Закрылок выпуска: открыть, закрыть, вернуть штатный режим.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span><span class="b ok">пакет готов</span></div></div></a><a class="card" data-app data-cat="diagnostics" data-search="f44 traffic diag приложение `f44_traffic_diag` из `benspa900/mon-vitals-idrive7`; описание в базе пока не написано. f44_traffic_diag mit" href="app/f44_traffic_diag.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>F44 Traffic Diag</h3>
+<p>Приложение `f44_traffic_diag` из `benspa900/mon-vitals-idrive7`; описание в базе пока не написано.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="diagnostics" data-search="fault scanner читает и стирает память ошибок во всех блоках управления машины, показывает активные сообщения check control. dtc_scanner mit" href="app/dtc_scanner.html">
+<div class="shot"><img src="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/screens/dtc_scanner/01.png" alt="" loading="lazy"></div>
+<div class="body"><h3>Fault Scanner</h3>
+<p>Читает и стирает память ошибок во всех блоках управления машины, показывает активные сообщения Check Control.</p>
+<div class="badges"><span class="b">ID7</span><span class="b">ID8</span><span class="b ok">проверено на машине</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="diagnostics" data-search="fault watch фоновые сканирования памяти ошибок и таймлайн изменений: какая ошибка появилась, на какой скорости, передаче, оборотах и температуре. aref_faultwatch mit" href="app/aref_faultwatch.html">
+<div class="shot"><img src="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/screens/aref_faultwatch/01.png" alt="" loading="lazy"></div>
+<div class="body"><h3>Fault Watch</h3>
+<p>Фоновые сканирования памяти ошибок и таймлайн изменений: какая ошибка появилась, на какой скорости, передаче, оборотах и температуре.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="data" data-search="flex fuel этанол в баке на mhd-прошитом dme: две шкалы — сколько этанола использует прошивка и что показывает датчик, плюс калькулятор смешивания под целевую долю. perea_mhd_flex mit" href="app/perea_mhd_flex.html">
+<div class="shot"><img src="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/screens/perea_mhd_flex/01.png" alt="" loading="lazy"></div>
+<div class="body"><h3>Flex Fuel</h3>
+<p>Этанол в баке на MHD-прошитом DME: две шкалы — сколько этанола использует прошивка и что показывает датчик, плюс калькулятор смешивания под целевую долю.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="performance" data-search="g-force круг трения с огибающей сцепления, пиковые g по направлениям и рекорды сессии. gforce mit" href="app/gforce.html">
+<div class="shot"><img src="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/screens/gforce/01.webp" alt="" loading="lazy"></div>
+<div class="body"><h3>G-Force</h3>
+<p>Круг трения с огибающей сцепления, пиковые g по направлениям и рекорды сессии.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ok">проверено на машине</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="comfort" data-search="g21 ambient подсветка салона для g21: цвет и режимы, привязанные к кузову. g21_ambient gpl-3.0" href="app/g21_ambient.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>G21 Ambient</h3>
+<p>Подсветка салона для G21: цвет и режимы, привязанные к кузову.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span></div></div></a><a class="card" data-app data-cat="comfort" data-search="g21 heating comfort обогрев руля и сидений с экрана для g21. g21_wheelheat gpl-3.0" href="app/g21_wheelheat.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>G21 Heating Comfort</h3>
+<p>Обогрев руля и сидений с экрана для G21.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span></div></div></a><a class="card" data-app data-cat="fun" data-search="gamestation pcm output приложение `mgu-gamestation-audio` из `namelsmissing/mgu-apps`; описание в базе пока не написано. mgu-gamestation-audio gpl-3.0" href="app/mgu-gamestation-audio.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>GameStation PCM Output</h3>
+<p>Приложение `mgu-gamestation-audio` из `NamelsMissing/mgu-apps`; описание в базе пока не написано.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span></div></div></a><a class="card" data-app data-cat="fun" data-search="gamestation retro cores приложение `mgu-gamestation-retro` из `namelsmissing/mgu-apps`; описание в базе пока не написано. mgu-gamestation-retro gpl-3.0" href="app/mgu-gamestation-retro.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>GameStation Retro Cores</h3>
+<p>Приложение `mgu-gamestation-retro` из `NamelsMissing/mgu-apps`; описание в базе пока не написано.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span></div></div></a><a class="card" data-app data-cat="cluster" data-search="gear cluster показывает передачу d1–d8 на приборке. gear_cluster не указана" href="app/gear_cluster.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Gear Cluster</h3>
+<p>Показывает передачу D1–D8 на приборке.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">не указана</span></div></div></a><a class="card" data-app data-cat="comfort" data-search="gentleman джентльмен-функция: пассажирское сиденье отъезжает назад и возвращается по команде. gentleman mit" href="app/gentleman.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Gentleman</h3>
+<p>Джентльмен-функция: пассажирское сиденье отъезжает назад и возвращается по команде.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span><span class="b ok">пакет готов</span></div></div></a><a class="card" data-app data-cat="other" data-search="gif home приложение `gif_home` из `namelsmissing/mgu-apps`; описание в базе пока не написано. gif_home gpl-3.0" href="app/gif_home.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>GIF Home</h3>
+<p>Приложение `gif_home` из `NamelsMissing/mgu-apps`; описание в базе пока не написано.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span></div></div></a><a class="card" data-app data-cat="system" data-search="idrive monitor монитор самой головы: свободная память, история нагрузки, каждый процесс и приложение с потреблением ram и cpu. jap_sysmon mit" href="app/jap_sysmon.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>iDrive Monitor</h3>
+<p>Монитор самой головы: свободная память, история нагрузки, каждый процесс и приложение с потреблением RAM и CPU.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ok">проверено на машине</span><span class="b">MIT</span><span class="b ok">пакет готов</span></div></div></a><a class="card" data-app data-cat="system" data-search="jap-cams приложение `jap-cams` из `justanotherpu/ridewatch`; описание в базе пока не написано. jap-cams gpl-3.0" href="app/jap-cams.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Jap-Cams</h3>
+<p>Приложение `jap-cams` из `JustAnotherPU/ridewatch`; описание в базе пока не написано.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span><span class="b ok">пакет готов</span></div></div></a><a class="card" data-app data-cat="system" data-search="jap-node22 приложение `jap-node22` из `pinguinooo/idrive7-apps`; описание в базе пока не написано. jap-node22 mit" href="app/jap-node22.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Jap-Node22</h3>
+<p>Приложение `jap-node22` из `pinguinooo/idrive7-apps`; описание в базе пока не написано.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="system" data-search="jap-tailscale приложение `jap-tailscale` из `justanotherpu/mgu-apps`; описание в базе пока не написано. jap-tailscale mit" href="app/jap-tailscale.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Jap-Tailscale</h3>
+<p>Приложение `jap-tailscale` из `JustAnotherPU/mgu-apps`; описание в базе пока не написано.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span><span class="b ok">пакет готов</span></div></div></a><a class="card" data-app data-cat="comfort" data-search="light flasher приложение `light_flasher` из `namelsmissing/mgu-apps`; описание в базе пока не написано. light_flasher gpl-3.0" href="app/light_flasher.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Light Flasher</h3>
+<p>Приложение `light_flasher` из `NamelsMissing/mgu-apps`; описание в базе пока не написано.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span></div></div></a><a class="card" data-app data-cat="fun" data-search="light show проигрывает световые сцены наружными фарами и подсветкой через ламповые тесты блока кузова. light_show polyform nc" href="app/light_show.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Light Show</h3>
+<p>Проигрывает световые сцены наружными фарами и подсветкой через ламповые тесты блока кузова.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">PolyForm NC</span></div></div></a><a class="card" data-app data-cat="data" data-search="live data read-only поток значений с машины и блоков, бортовой компьютер с расходом и стоимостью топлива, свои экраны приборов — один можно вывести виджетом. live_data mit" href="app/live_data.html">
+<div class="shot"><img src="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/screens/live_data/01.png" alt="" loading="lazy"></div>
+<div class="body"><h3>Live Data</h3>
+<p>Read-only поток значений с машины и блоков, бортовой компьютер с расходом и стоимостью топлива, свои экраны приборов — один можно вывести виджетом.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="fun" data-search="m arcade аркада под idrive: 2048 с анимацией, сохранением и рекордами. iabadia_m_arcade gpl-3.0" href="app/iabadia_m_arcade.html">
+<div class="shot"><img src="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/screens/iabadia_m_arcade/01.webp" alt="" loading="lazy"></div>
+<div class="body"><h3>M Arcade</h3>
+<p>Аркада под iDrive: 2048 с анимацией, сохранением и рекордами.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span></div></div></a><a class="card" data-app data-cat="cluster" data-search="m track cluster крышка приборки в стиле m track на sport+: тахометр с брекетами, передача, боковые панели, лампы переключения. adam_mtrack mit" href="app/adam_mtrack.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>M Track Cluster</h3>
+<p>Крышка приборки в стиле M Track на Sport+: тахометр с брекетами, передача, боковые панели, лампы переключения.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="data" data-search="m vitals приборка на экране: двигатель, температуры, впуск, топливо, зажигание, шины и шасси — готовыми группами. car_vitals mit" href="app/car_vitals.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>M Vitals</h3>
+<p>Приборка на экране: двигатель, температуры, впуск, топливо, зажигание, шины и шасси — готовыми группами.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="diagnostics" data-search="mgu audio diagnostics (read-only) приложение `mgu_audio_diagnostics` из `namelsmissing/mgu-apps`; описание в базе пока не написано. mgu_audio_diagnostics gpl-3.0" href="app/mgu_audio_diagnostics.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>MGU Audio Diagnostics (read-only)</h3>
+<p>Приложение `mgu_audio_diagnostics` из `NamelsMissing/mgu-apps`; описание в базе пока не написано.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span></div></div></a><a class="card" data-app data-cat="system" data-search="mgu browser экспериментальный chromium с навигацией штурвалом и вкладками. mgu_browser mit" href="app/mgu_browser.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>MGU Browser</h3>
+<p>Экспериментальный Chromium с навигацией штурвалом и вкладками.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="fun" data-search="mgu gamestation ретро-игровая станция: запуск эмуляторов на голове, управление штурвалом и геймпадом. mgu_gamestation gpl-3.0" href="app/mgu_gamestation.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>MGU GameStation</h3>
+<p>Ретро-игровая станция: запуск эмуляторов на голове, управление штурвалом и геймпадом.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span></div></div></a><a class="card" data-app data-cat="other" data-search="mgu unified приложение `mgu_unified` из `darkmuse1/idrive7-apps-ru`; описание в базе пока не написано. mgu_unified mit" href="app/mgu_unified.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Mgu Unified</h3>
+<p>Приложение `mgu_unified` из `DarkMuse1/idrive7-apps-ru`; описание в базе пока не написано.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="fun" data-search="mgu video hub видеохаб: локальные файлы и сетевые потоки на центральном экране. mgu_video_hub gpl-3.0" href="app/mgu_video_hub.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>MGU Video Hub</h3>
+<p>Видеохаб: локальные файлы и сетевые потоки на центральном экране.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span></div></div></a><a class="card" data-app data-cat="diagnostics" data-search="misfire watch фоном пишет пропуски зажигания по каждому цилиндру за каждую поездку: обороты, скорость, передача и нагрузка в момент пропуска. aref_misfire mit" href="app/aref_misfire.html">
+<div class="shot"><img src="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/screens/aref_misfire/01.png" alt="" loading="lazy"></div>
+<div class="body"><h3>Misfire Watch</h3>
+<p>Фоном пишет пропуски зажигания по каждому цилиндру за каждую поездку: обороты, скорость, передача и нагрузка в момент пропуска.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="fun" data-search="moonride moonlight-стриминг игр с пк на экран головы, со звуком машины и usb-геймпадами. jap_moonride gpl-3.0" href="app/jap_moonride.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Moonride</h3>
+<p>Moonlight-стриминг игр с ПК на экран головы, со звуком машины и USB-геймпадами.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span><span class="b ok">пакет готов</span></div></div></a><a class="card" data-app data-cat="diagnostics" data-search="moonride streaming service приложение `jap-moonride` из `justanotherpu/moonride`; описание в базе пока не написано. jap-moonride gpl-3.0" href="app/jap-moonride.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Moonride streaming service</h3>
+<p>Приложение `jap-moonride` из `JustAnotherPU/moonride`; описание в базе пока не написано.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span><span class="b ok">пакет готов</span></div></div></a><a class="card" data-app data-cat="cluster" data-search="mx classic cluster классические круглые шкалы поверх штатных: спидометр, тахометр с наддувом и температурой масла, окно передачи, три стиля и лампы переключения. mx_classic_cluster не указана" href="app/mx_classic_cluster.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>MX Classic Cluster</h3>
+<p>Классические круглые шкалы поверх штатных: спидометр, тахометр с наддувом и температурой масла, окно передачи, три стиля и лампы переключения.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">не указана</span></div></div></a><a class="card" data-app data-cat="other" data-search="oap-driverecorder-next приложение `oap-driverecorder-next` из `darkmuse1/idrive7-apps-ru`; описание в базе пока не написано. oap-driverecorder-next mit" href="app/oap-driverecorder-next.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Oap-Driverecorder-Next</h3>
+<p>Приложение `oap-driverecorder-next` из `DarkMuse1/idrive7-apps-ru`; описание в базе пока не написано.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="system" data-search="phone terminal терминал на голове: подключение к машине с телефона и вывод команд в реальном времени. mgu_phone_terminal gpl-3.0" href="app/mgu_phone_terminal.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Phone Terminal</h3>
+<p>Терминал на голове: подключение к машине с телефона и вывод команд в реальном времени.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span></div></div></a><a class="card" data-app data-cat="cluster" data-search="redline полноэкранный тахометр с лампами переключения, передачей, оценкой переключений и защитой от раскрутки на холодном моторе; hud от @biscotit. redline mit" href="app/redline.html">
+<div class="shot"><img src="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/screens/redline/02.png" alt="" loading="lazy"></div>
+<div class="body"><h3>Redline</h3>
+<p>Полноэкранный тахометр с лампами переключения, передачей, оценкой переключений и защитой от раскрутки на холодном моторе; HUD от @biscotit.</p>
+<div class="badges"><span class="b">ID7</span><span class="b">ID8</span><span class="b ok">проверено на машине</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="fun" data-search="ridetube неофициальный youtube-клиент: вход по tv-коду, подписки, watch later; на ходу переключается в режим подкаста. jap_ridetube mit" href="app/jap_ridetube.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>RideTube</h3>
+<p>Неофициальный YouTube-клиент: вход по TV-коду, подписки, Watch later; на ходу переключается в режим подкаста.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="system" data-search="ridewatch камеры дома (unifi protect или любой rtsp) на центральном экране. jap_cams gpl-3.0" href="app/jap_cams.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>RideWatch</h3>
+<p>Камеры дома (UniFi Protect или любой RTSP) на центральном экране.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span><span class="b ok">пакет готов</span></div></div></a><a class="card" data-app data-cat="other" data-search="ridewatch приложение `jap_ridewatch` из `justanotherpu/ridewatch`; описание в базе пока не написано. jap_ridewatch gpl-3.0" href="app/jap_ridewatch.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>RideWatch</h3>
+<p>Приложение `jap_ridewatch` из `JustAnotherPU/ridewatch`; описание в базе пока не написано.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span><span class="b ok">пакет готов</span></div></div></a><a class="card" data-app data-cat="diagnostics" data-search="ridewatch service приложение `jap-ridewatch` из `justanotherpu/ridewatch`; описание в базе пока не написано. jap-ridewatch gpl-3.0" href="app/jap-ridewatch.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>RideWatch service</h3>
+<p>Приложение `jap-ridewatch` из `JustAnotherPU/ridewatch`; описание в базе пока не написано.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span><span class="b ok">пакет готов</span></div></div></a><a class="card" data-app data-cat="other" data-search="robertn store приложение `robertn_store` из `kern4466/mgu-store-ua`; описание в базе пока не написано. robertn_store gpl-3.0" href="app/robertn_store.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Robertn Store</h3>
+<p>Приложение `robertn_store` из `kern4466/mgu-store-ua`; описание в базе пока не написано.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span></div></div></a><a class="card" data-app data-cat="fun" data-search="rutube клиент rutube из набора istt1899 (x3). marku_rutube не указана" href="app/marku_rutube.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>RUTUBE</h3>
+<p>Клиент RUTUBE из набора istt1899 (X3).</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">не указана</span><span class="b ok">пакет готов</span></div></div></a><a class="card" data-app data-cat="comfort" data-search="seats движение сидений водителя и пассажира с центрального экрана, в том числе на ходу: каждое сиденье сбоку со своими кнопками, по три памяти на сиденье, «джентльмен-функция» и easy exit по открытию двери. iteriodev_seats polyform strict" href="app/iteriodev_seats.html">
+<div class="shot"><img src="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/screens/iteriodev_seats/01.png" alt="" loading="lazy"></div>
+<div class="body"><h3>Seats</h3>
+<p>Движение сидений водителя и пассажира с центрального экрана, в том числе на ходу: каждое сиденье сбоку со своими кнопками, по три памяти на сиденье, «джентльмен-функция» и easy exit по открытию двери.</p>
+<div class="badges"><span class="b">ID7</span><span class="b">ID8</span><span class="b ok">проверено на машине</span><span class="b">PolyForm Strict</span></div></div></a><a class="card" data-app data-cat="diagnostics" data-search="service сервисные интервалы из приборки: масло, тормоза, тормозная жидкость, vehicle check, инспекции — остаток по километрам и дате; сброс тормозной жидкости и vehicle check. service mit" href="app/service.html">
+<div class="shot"><img src="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/screens/service/01.png" alt="" loading="lazy"></div>
+<div class="body"><h3>Service</h3>
+<p>Сервисные интервалы из приборки: масло, тормоза, тормозная жидкость, vehicle check, инспекции — остаток по километрам и дате; сброс тормозной жидкости и vehicle check.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="cluster" data-search="shift lights лампы переключения на приборке и hud с настраиваемым порогом. shift_lights mit" href="app/shift_lights.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Shift Lights</h3>
+<p>Лампы переключения на приборке и HUD с настраиваемым порогом.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span><span class="b ok">пакет готов</span></div></div></a><a class="card" data-app data-cat="cluster" data-search="shift lights (adam) лампы переключения на приборке и hud с порогами по режимам движения и защитой холодного мотора. adam_shiftlights mit" href="app/adam_shiftlights.html">
+<div class="shot"><img src="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/screens/adam_shiftlights/01.png" alt="" loading="lazy"></div>
+<div class="body"><h3>Shift Lights (adam)</h3>
+<p>Лампы переключения на приборке и HUD с порогами по режимам движения и защитой холодного мотора.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="cluster" data-search="speed limit знак ограничения скорости на лобовом стекле и на приборке — по офлайн-карте openstreetmap, без интернета и без карт bmw. speed_limit gpl-3.0" href="app/speed_limit.html">
+<div class="shot"><img src="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/screens/speed_limit/01.png" alt="" loading="lazy"></div>
+<div class="body"><h3>Speed Limit</h3>
+<p>Знак ограничения скорости на лобовом стекле и на приборке — по офлайн-карте OpenStreetMap, без интернета и без карт BMW.</p>
+<div class="badges"><span class="b">ID7</span><span class="b warn">только стенд/эмулятор</span><span class="b">GPL-3.0</span></div></div></a><a class="card" data-app data-cat="comfort" data-search="start climate прогрев и климат с экрана: запуск подготовки салона перед поездкой. aref_startclimate mit" href="app/aref_startclimate.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Start Climate</h3>
+<p>Прогрев и климат с экрана: запуск подготовки салона перед поездкой.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="system" data-search="system monitor что занимает память и процессор головы: свободная ram, история нагрузки и каждый процесс с потреблением. sys_monitor gpl-3.0" href="app/sys_monitor.html">
+<div class="shot"><img src="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/screens/sys_monitor/01.png" alt="" loading="lazy"></div>
+<div class="body"><h3>System Monitor</h3>
+<p>Что занимает память и процессор головы: свободная RAM, история нагрузки и каждый процесс с потреблением.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span></div></div></a><a class="card" data-app data-cat="diagnostics" data-search="tire setup монитор давления в шинах человеческим языком: почему не проходит автодетект, список колёс, последний сброс, плюс действия шинного меню idrive. aref_tires mit" href="app/aref_tires.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Tire Setup</h3>
+<p>Монитор давления в шинах человеческим языком: почему не проходит автодетект, список колёс, последний сброс, плюс действия шинного меню iDrive.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="performance" data-search="track mode лаптаймер: сектора, лучший круг и дельта к нему в реальном времени. dimon_track_mode mit" href="app/dimon_track_mode.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Track Mode</h3>
+<p>Лаптаймер: сектора, лучший круг и дельта к нему в реальном времени.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="data" data-search="transmission config экспериментальный монитор zf 8hp: живые данные, адаптации заполнения пакетов, карты переключений и история температур. zf8hp mit" href="app/zf8hp.html">
+<div class="shot"><img src="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/screens/zf8hp/01.png" alt="" loading="lazy"></div>
+<div class="body"><h3>Transmission Config</h3>
+<p>Экспериментальный монитор ZF 8HP: живые данные, адаптации заполнения пакетов, карты переключений и история температур.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="cluster" data-search="turn view камера переднего вида в приборке, плюс карточка поворота и синие шевроны у поворота — из bmw-навигации, carplay или android auto. камера показывается и без маршрута. iteriodev_turnview polyform strict" href="app/iteriodev_turnview.html">
+<div class="shot"><img src="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/screens/iteriodev_turnview/01.png" alt="" loading="lazy"></div>
+<div class="body"><h3>Turn View</h3>
+<p>Камера переднего вида в приборке, плюс карточка поворота и синие шевроны у поворота — из BMW-навигации, CarPlay или Android Auto. Камера показывается и без маршрута.</p>
+<div class="badges"><span class="b">ID7</span><span class="b">ID8</span><span class="b ok">проверено на машине</span><span class="b">PolyForm Strict</span></div></div></a><a class="card" data-app data-cat="performance" data-search="virtual dyno кривая мощности и момента по одному полному разгону, с сохранением и сравнением с прошлыми. dyno mit" href="app/dyno.html">
+<div class="shot"><img src="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/screens/dyno/01.png" alt="" loading="lazy"></div>
+<div class="body"><h3>Virtual Dyno</h3>
+<p>Кривая мощности и момента по одному полному разгону, с сохранением и сравнением с прошлыми.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ok">проверено на машине</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="fun" data-search="vizualyse steam стриминг steam-игр и трансляция телефона на приборку, hud или центральный экран. vizualyse-steam gpl-3.0" href="app/vizualyse-steam.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Vizualyse Steam</h3>
+<p>Стриминг Steam-игр и трансляция телефона на приборку, HUD или центральный экран.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span><span class="b ok">пакет готов</span></div></div></a><a class="card" data-app data-cat="fun" data-search="vk видео клиент vk видео из набора istt1899. marku_vk_video не указана" href="app/marku_vk_video.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>VK Видео</h3>
+<p>Клиент VK Видео из набора istt1899.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">не указана</span><span class="b ok">пакет готов</span></div></div></a><a class="card" data-app data-cat="system" data-search="vlad-carplay-mirror приложение `vlad-carplay-mirror` из `impossible43/vlad-mgu-apps`; описание в базе пока не написано. vlad-carplay-mirror не указана" href="app/vlad-carplay-mirror.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Vlad-Carplay-Mirror</h3>
+<p>Приложение `vlad-carplay-mirror` из `Impossible43/vlad-mgu-apps`; описание в базе пока не написано.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">не указана</span></div></div></a><a class="card" data-app data-cat="diagnostics" data-search="warm-up калькулятор прогрева: время до «готов», безопасный лимит оборотов, турбо-кулдаун и счётчик холодных пусков. warmup mit" href="app/warmup.html">
+<div class="shot"><img src="https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/screens/warmup/01.webp" alt="" loading="lazy"></div>
+<div class="body"><h3>Warm-Up</h3>
+<p>Калькулятор прогрева: время до «готов», безопасный лимит оборотов, турбо-кулдаун и счётчик холодных пусков.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span></div></div></a><a class="card" data-app data-cat="cluster" data-search="waze cards приложение `wzc_wazecards` из `noth4m4d/mgu-hamadstools`; описание в базе пока не написано. wzc_wazecards gpl-3.0" href="app/wzc_wazecards.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Waze Cards</h3>
+<p>Приложение `wzc_wazecards` из `noth4m4d/mgu-hamadstools`; описание в базе пока не написано.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span><span class="b ok">пакет готов</span></div></div></a><a class="card" data-app data-cat="cluster" data-search="waze cards service приложение `wazecard` из `noth4m4d/mgu-hamadstools`; описание в базе пока не написано. wazecard gpl-3.0" href="app/wazecard.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Waze Cards service</h3>
+<p>Приложение `wazecard` из `noth4m4d/mgu-hamadstools`; описание в базе пока не написано.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span><span class="b ok">пакет готов</span></div></div></a><a class="card" data-app data-cat="cluster" data-search="waze hud стрелки waze и карта на hud и приборке от justanotherpu. jap_waze_cluster gpl-3.0" href="app/jap_waze_cluster.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Waze HUD</h3>
+<p>Стрелки Waze и карта на HUD и приборке от JustAnotherPU.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span><span class="b ok">пакет готов</span></div></div></a><a class="card" data-app data-cat="cluster" data-search="waze hud on cluster приложение `jap-waze-on-cluster` из `justanotherpu/waze-hud`; описание в базе пока не написано. jap-waze-on-cluster gpl-3.0" href="app/jap-waze-on-cluster.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Waze HUD on cluster</h3>
+<p>Приложение `jap-waze-on-cluster` из `JustAnotherPU/waze-hud`; описание в базе пока не написано.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span><span class="b ok">пакет готов</span></div></div></a><a class="card" data-app data-cat="cluster" data-search="waze on cluster (служба) фоновый демон, который держит карту carplay/aa на приборке: его запускает приложение maps on cluster. waze-on-cluster gpl-3.0" href="app/waze-on-cluster.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Waze on cluster (служба)</h3>
+<p>Фоновый демон, который держит карту CarPlay/AA на приборке: его запускает приложение Maps on cluster.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span></div></div></a><a class="card" data-app data-cat="system" data-search="wireproxy приложение `jap-wireproxy` из `justanotherpu/mgu-apps`; описание в базе пока не написано. jap-wireproxy mit" href="app/jap-wireproxy.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>wireproxy</h3>
+<p>Приложение `jap-wireproxy` из `JustAnotherPU/mgu-apps`; описание в базе пока не написано.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">MIT</span><span class="b ok">пакет готов</span></div></div></a><a class="card" data-app data-cat="system" data-search="x3 home bridge служебный мост между головой и домашним сервером для x3 ↔ дом. marku-home-bridge не указана" href="app/marku-home-bridge.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>X3 Home bridge</h3>
+<p>Служебный мост между головой и домашним сервером для X3 ↔ Дом.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">не указана</span><span class="b ok">пакет готов</span></div></div></a><a class="card" data-app data-cat="other" data-search="x3 ↔ дом связка машины с умным домом: события машины и команды дому. marku_x3_home не указана" href="app/marku_x3_home.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>X3 ↔ Дом</h3>
+<p>Связка машины с умным домом: события машины и команды дому.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">не указана</span><span class="b ok">пакет готов</span></div></div></a><a class="card" data-app data-cat="fun" data-search="youtube checks приложение `drake1804_checks` из `drake1804/bube-releases`; описание в базе пока не написано. drake1804_checks gpl-3.0" href="app/drake1804_checks.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>YouTube Checks</h3>
+<p>Приложение `drake1804_checks` из `Drake1804/bube-releases`; описание в базе пока не написано.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span><span class="b ok">пакет готов</span></div></div></a><a class="card" data-app data-cat="fun" data-search="youtube checks helper приложение `drake1804-checks` из `drake1804/bube-releases`; описание в базе пока не написано. drake1804-checks gpl-3.0" href="app/drake1804-checks.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>YouTube Checks helper</h3>
+<p>Приложение `drake1804-checks` из `Drake1804/bube-releases`; описание в базе пока не написано.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span><span class="b ok">пакет готов</span></div></div></a><a class="card" data-app data-cat="fun" data-search="youtube player приложение `drake1804-ytplay` из `drake1804/bube-releases`; описание в базе пока не написано. drake1804-ytplay gpl-3.0" href="app/drake1804-ytplay.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>YouTube player</h3>
+<p>Приложение `drake1804-ytplay` из `Drake1804/bube-releases`; описание в базе пока не написано.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span><span class="b ok">пакет готов</span></div></div></a><a class="card" data-app data-cat="fun" data-search="youtube player личный youtube-плеер для головы: поиск и воспроизведение через свой сервис. drake1804_youtube gpl-3.0" href="app/drake1804_youtube.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>YouTube player</h3>
+<p>Личный YouTube-плеер для головы: поиск и воспроизведение через свой сервис.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span><span class="b ok">пакет готов</span></div></div></a><a class="card" data-app data-cat="diagnostics" data-search="здоровье x3 сводка состояния машины из набора istt1899: ошибки, сервис, ключевые параметры. marku_x3_health не указана" href="app/marku_x3_health.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Здоровье X3</h3>
+<p>Сводка состояния машины из набора istt1899: ошибки, сервис, ключевые параметры.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">не указана</span><span class="b ok">пакет готов</span></div></div></a><a class="card" data-app data-cat="fun" data-search="нарды длинные и короткие нарды: два игрока или против компьютера. dk_backgammon gpl-3.0" href="app/dk_backgammon.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Нарды</h3>
+<p>Длинные и короткие нарды: два игрока или против компьютера.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span></div></div></a><a class="card" data-app data-cat="data" data-search="поездки и расходы журнал поездок с расходом и стоимостью топлива. marku_x3_trips не указана" href="app/marku_x3_trips.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Поездки и расходы</h3>
+<p>Журнал поездок с расходом и стоимостью топлива.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">не указана</span><span class="b ok">пакет готов</span></div></div></a><a class="card" data-app data-cat="system" data-search="сервис камер атлас приложение `marku-kaluga-cameras` из `istt1899/x3`; описание в базе пока не написано. marku-kaluga-cameras не указана" href="app/marku-kaluga-cameras.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Сервис камер Атлас</h3>
+<p>Приложение `marku-kaluga-cameras` из `istt1899/x3`; описание в базе пока не написано.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">не указана</span><span class="b ok">пакет готов</span></div></div></a><a class="card" data-app data-cat="comfort" data-search="студия света редактор подсветки: сцены и цвета по зонам. marku_ambient_studio не указана" href="app/marku_ambient_studio.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Студия света</h3>
+<p>Редактор подсветки: сцены и цвета по зонам.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">не указана</span><span class="b ok">пакет готов</span></div></div></a><a class="card" data-app data-cat="fun" data-search="тетрис тетрис под штурвал idrive. dk_tetris gpl-3.0" href="app/dk_tetris.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Тетрис</h3>
+<p>Тетрис под штурвал iDrive.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">GPL-3.0</span></div></div></a><a class="card" data-app data-cat="cluster" data-search="только важное минималистичный hud: на лобовом остаётся только то, что нужно в дороге. marku_daily_hud не указана" href="app/marku_daily_hud.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Только важное</h3>
+<p>Минималистичный HUD: на лобовом остаётся только то, что нужно в дороге.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">не указана</span><span class="b ok">пакет готов</span></div></div></a><a class="card" data-app data-cat="diagnostics" data-search="тёплый старт подготовка машины к поездке: прогрев и климат по расписанию. marku_x3_warm не указана" href="app/marku_x3_warm.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Тёплый старт</h3>
+<p>Подготовка машины к поездке: прогрев и климат по расписанию.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">не указана</span><span class="b ok">пакет готов</span></div></div></a><a class="card" data-app data-cat="system" data-search="яндекс стрелка офлайн-предупреждения о камерах по калужской области. marku_kaluga_cameras не указана" href="app/marku_kaluga_cameras.html">
+<div class="shot">нет фото</div>
+<div class="body"><h3>Яндекс Стрелка</h3>
+<p>Офлайн-предупреждения о камерах по Калужской области.</p>
+<div class="badges"><span class="b">ID7</span><span class="b ">не проверено</span><span class="b">не указана</span><span class="b ok">пакет готов</span></div></div></a></div>
+<footer>Неофициальный каталог. BMW, iDrive и MGU — товарные знаки BMW AG.
+Данные собраны из открытых репозиториев авторов приложений.</footer>
+</div><script src="assets/site.js"></script></body></html>
