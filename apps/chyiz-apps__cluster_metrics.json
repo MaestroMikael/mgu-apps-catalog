@@ -39,5 +39,11 @@
     "readme": "https://github.com/chyiz/idrive7-cluster-metrics/blob/main/README.md"
   },
   "checked_at": "2026-12-03",
-  "category": "cluster"
+  "category": "cluster",
+  "upstream": {
+    "stars": 1,
+    "pushed_at": "2026-11-29",
+    "archived": false,
+    "license": "GPL-3.0"
+  }
 }

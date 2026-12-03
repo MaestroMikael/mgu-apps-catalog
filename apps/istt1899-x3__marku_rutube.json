@@ -1,0 +1,44 @@
+{
+  "id": "marku_rutube",
+  "title": "RUTUBE",
+  "kind": "app",
+  "repo": "istt1899/x3",
+  "path": null,
+  "layout": "catalog",
+  "channel": "main",
+  "version": "0.1.8",
+  "artifact": {
+    "name": "marku_rutube@0.1.8.tgz",
+    "size": 1301727,
+    "sha256": "a5436d2744503ca49bdbc855e4ff4e9e55393ca7f6e9856d8ea1057c5c681837",
+    "url": "https://github.com/istt1899/x3/releases/download/media-preview-0.4.5-r4/marku_rutube@0.1.8.tgz"
+  },
+  "category": "other",
+  "license": "не указана",
+  "requires": [],
+  "mguHmi": [
+    "ID7"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "unknown",
+  "testedOn": null,
+  "description_ru": "",
+  "unique_ru": "",
+  "limits_ru": "",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/istt1899/x3"
+  },
+  "upstream": {
+    "stars": 3,
+    "pushed_at": "2026-11-29",
+    "archived": false,
+    "license": null
+  },
+  "checked_at": "2026-12-03"
+}

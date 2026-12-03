@@ -1,0 +1,44 @@
+{
+  "id": "waze-on-cluster",
+  "title": "Waze on cluster",
+  "kind": "app",
+  "repo": "istt1899/x3",
+  "path": null,
+  "layout": "catalog",
+  "channel": "main",
+  "version": "0.14.23",
+  "artifact": {
+    "name": "waze-on-cluster@0.14.23.tgz",
+    "size": 447120,
+    "sha256": "09488b2a6e2049adf77564684624406425bb9209a6225180bbd641f5bab00bb4",
+    "url": "https://github.com/robertnisipeanu/idrive-apps/releases/download/waze-on-cluster%400.14.23/waze-on-cluster%400.14.23.tgz"
+  },
+  "category": "other",
+  "license": "не указана",
+  "requires": [],
+  "mguHmi": [
+    "ID7"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "unknown",
+  "testedOn": null,
+  "description_ru": "",
+  "unique_ru": "",
+  "limits_ru": "",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/istt1899/x3"
+  },
+  "upstream": {
+    "stars": 3,
+    "pushed_at": "2026-11-29",
+    "archived": false,
+    "license": null
+  },
+  "checked_at": "2026-12-03"
+}

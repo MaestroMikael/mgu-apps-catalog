@@ -1,0 +1,44 @@
+{
+  "id": "jap-waze-on-cluster",
+  "title": "Waze HUD on cluster",
+  "kind": "app",
+  "repo": "JustAnotherPU/waze-hud",
+  "path": null,
+  "layout": "releases",
+  "channel": "catalog",
+  "version": "1.2.0",
+  "artifact": {
+    "name": "jap-waze-on-cluster@1.2.0.tgz",
+    "size": 2590020,
+    "sha256": "4dcf84662057a4b137427b5bbfd8f437faf715c270562113b03effb61fe7cfb6",
+    "url": "https://github.com/JustAnotherPU/waze-hud/releases/download/jap-waze-on-cluster%401.2.0/jap-waze-on-cluster%401.2.0.tgz"
+  },
+  "category": "other",
+  "license": "GPL-3.0",
+  "requires": [],
+  "mguHmi": [
+    "ID7"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "unknown",
+  "testedOn": null,
+  "description_ru": "",
+  "unique_ru": "",
+  "limits_ru": "",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/JustAnotherPU/waze-hud"
+  },
+  "upstream": {
+    "stars": 28,
+    "pushed_at": "2026-11-26",
+    "archived": false,
+    "license": "GPL-3.0"
+  },
+  "checked_at": "2026-12-03"
+}

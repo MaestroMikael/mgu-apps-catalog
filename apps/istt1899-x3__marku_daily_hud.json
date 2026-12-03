@@ -1,0 +1,44 @@
+{
+  "id": "marku_daily_hud",
+  "title": "Только важное",
+  "kind": "app",
+  "repo": "istt1899/x3",
+  "path": null,
+  "layout": "catalog",
+  "channel": "main",
+  "version": "0.2.0",
+  "artifact": {
+    "name": "marku_daily_hud@0.2.0.tgz",
+    "size": 1278328,
+    "sha256": "590535861a44c8ecba5709ec0afe3e8aeae9ebbe0a5689012434d9640bcac577",
+    "url": "https://github.com/istt1899/x3/releases/download/marku_daily_hud@0.2.0/marku_daily_hud@0.2.0.tgz"
+  },
+  "category": "other",
+  "license": "не указана",
+  "requires": [],
+  "mguHmi": [
+    "ID7"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "unknown",
+  "testedOn": null,
+  "description_ru": "",
+  "unique_ru": "",
+  "limits_ru": "",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/istt1899/x3"
+  },
+  "upstream": {
+    "stars": 3,
+    "pushed_at": "2026-11-29",
+    "archived": false,
+    "license": null
+  },
+  "checked_at": "2026-12-03"
+}

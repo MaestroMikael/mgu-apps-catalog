@@ -1,0 +1,44 @@
+{
+  "id": "apm_airplay",
+  "title": "AirPlay",
+  "kind": "app",
+  "repo": "noth4m4d/mgu-hamadstools",
+  "path": null,
+  "layout": "releases",
+  "channel": "catalog",
+  "version": "1.0.6",
+  "artifact": {
+    "name": "apm_airplay@1.0.6.tgz",
+    "size": 802852,
+    "sha256": "75a8f310aa5a62bc6bc64c6ced6cc5be6c8324f551284f3068119ef718a9402b",
+    "url": "https://api.github.com/repos/noth4m4d/mgu-hamadstools/releases/assets/711907512"
+  },
+  "category": "other",
+  "license": "GPL-3.0",
+  "requires": [],
+  "mguHmi": [
+    "ID7"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "unknown",
+  "testedOn": null,
+  "description_ru": "",
+  "unique_ru": "",
+  "limits_ru": "",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/noth4m4d/mgu-hamadstools"
+  },
+  "upstream": {
+    "stars": 11,
+    "pushed_at": "2026-11-05",
+    "archived": false,
+    "license": "GPL-3.0"
+  },
+  "checked_at": "2026-12-03"
+}

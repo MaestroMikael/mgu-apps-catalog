@@ -1,0 +1,37 @@
+{
+  "id": "robertn_waze_cluster",
+  "title": "Robertn Waze Cluster",
+  "kind": "app",
+  "repo": "kern4466/mgu-store-ua",
+  "path": "apps/robertn_waze_cluster",
+  "layout": "repo-tree",
+  "channel": "main",
+  "category": "other",
+  "license": "GPL-3.0",
+  "requires": [],
+  "mguHmi": [
+    "ID7"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "unknown",
+  "testedOn": null,
+  "description_ru": "",
+  "unique_ru": "",
+  "limits_ru": "",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/kern4466/mgu-store-ua"
+  },
+  "upstream": {
+    "stars": 3,
+    "pushed_at": "2026-11-03",
+    "archived": true,
+    "license": "GPL-3.0"
+  },
+  "checked_at": "2026-12-03"
+}

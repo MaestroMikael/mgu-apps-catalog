@@ -1,0 +1,37 @@
+{
+  "id": "aref_eta",
+  "title": "Aref Eta",
+  "kind": "app",
+  "repo": "arefahmad/idrive7-apps",
+  "path": "apps/aref_eta",
+  "layout": "repo-tree",
+  "channel": "main",
+  "category": "other",
+  "license": "MIT",
+  "requires": [],
+  "mguHmi": [
+    "ID7"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "unknown",
+  "testedOn": null,
+  "description_ru": "",
+  "unique_ru": "",
+  "limits_ru": "",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/arefahmad/idrive7-apps"
+  },
+  "upstream": {
+    "stars": 25,
+    "pushed_at": "2026-12-02",
+    "archived": false,
+    "license": "MIT"
+  },
+  "checked_at": "2026-12-03"
+}

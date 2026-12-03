@@ -1,0 +1,44 @@
+{
+  "id": "airplay-rx",
+  "title": "AirPlay receiver",
+  "kind": "app",
+  "repo": "noth4m4d/mgu-hamadstools",
+  "path": null,
+  "layout": "releases",
+  "channel": "catalog",
+  "version": "1.0.0",
+  "artifact": {
+    "name": "airplay-rx@1.0.0.tgz",
+    "size": 3313575,
+    "sha256": "b4ada38b813ee1e4f489583eb569d540db294ae2f466b30142136717aab5b36c",
+    "url": "https://api.github.com/repos/noth4m4d/mgu-hamadstools/releases/assets/711907509"
+  },
+  "category": "other",
+  "license": "GPL-3.0",
+  "requires": [],
+  "mguHmi": [
+    "ID7"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "unknown",
+  "testedOn": null,
+  "description_ru": "",
+  "unique_ru": "",
+  "limits_ru": "",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/noth4m4d/mgu-hamadstools"
+  },
+  "upstream": {
+    "stars": 11,
+    "pushed_at": "2026-11-05",
+    "archived": false,
+    "license": "GPL-3.0"
+  },
+  "checked_at": "2026-12-03"
+}

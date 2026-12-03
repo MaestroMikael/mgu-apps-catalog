@@ -1,0 +1,44 @@
+{
+  "id": "marku-kaluga-cameras",
+  "title": "Waze Strelka camera service",
+  "kind": "app",
+  "repo": "istt1899/bmw-kaluga-cameras",
+  "path": null,
+  "layout": "catalog",
+  "channel": "main",
+  "version": "0.8.0",
+  "artifact": {
+    "name": "marku-kaluga-cameras@0.8.0.tgz",
+    "size": 572715,
+    "sha256": "e82b77e280ab62e8f5f0b844744569521fd0aa46874462d37c2e0a83a72bdb06",
+    "url": "https://raw.githubusercontent.com/istt1899/bmw-kaluga-cameras/fab6a5d5af34af6b815bf84107e06eaedba9b877/marku-kaluga-cameras%400.8.0.tgz"
+  },
+  "category": "other",
+  "license": "GPL-3.0",
+  "requires": [],
+  "mguHmi": [
+    "ID7"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "unknown",
+  "testedOn": null,
+  "description_ru": "",
+  "unique_ru": "",
+  "limits_ru": "",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/istt1899/bmw-kaluga-cameras"
+  },
+  "upstream": {
+    "stars": 5,
+    "pushed_at": "2026-11-09",
+    "archived": false,
+    "license": "GPL-3.0"
+  },
+  "checked_at": "2026-12-03"
+}

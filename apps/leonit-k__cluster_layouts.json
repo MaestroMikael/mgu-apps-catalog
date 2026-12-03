@@ -1,0 +1,37 @@
+{
+  "id": "cluster_layouts",
+  "title": "Cluster Layouts",
+  "kind": "app",
+  "repo": "leonit-k/idrive7-cluster",
+  "path": "apps/cluster_layouts",
+  "layout": "repo-tree",
+  "channel": "main",
+  "category": "other",
+  "license": "GPL-3.0",
+  "requires": [],
+  "mguHmi": [
+    "ID7"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "unknown",
+  "testedOn": null,
+  "description_ru": "",
+  "unique_ru": "",
+  "limits_ru": "",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/leonit-k/idrive7-cluster"
+  },
+  "upstream": {
+    "stars": 5,
+    "pushed_at": "2026-11-08",
+    "archived": false,
+    "license": "GPL-3.0"
+  },
+  "checked_at": "2026-12-03"
+}

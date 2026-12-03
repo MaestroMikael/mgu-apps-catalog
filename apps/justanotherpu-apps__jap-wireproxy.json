@@ -1,0 +1,44 @@
+{
+  "id": "jap-wireproxy",
+  "title": "wireproxy",
+  "kind": "app",
+  "repo": "JustAnotherPU/mgu-apps",
+  "path": null,
+  "layout": "releases",
+  "channel": "catalog",
+  "version": "1.1.3",
+  "artifact": {
+    "name": "jap-wireproxy@1.1.3.tgz",
+    "size": 5025473,
+    "sha256": "616e0ae1d48df67724f3c82b5ddce8d60d5fd28c02a65a7a21154e780fc8be8c",
+    "url": "https://github.com/JustAnotherPU/mgu-apps/releases/download/catalog/jap-wireproxy@1.1.3.tgz"
+  },
+  "category": "other",
+  "license": "MIT",
+  "requires": [],
+  "mguHmi": [
+    "ID7"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "unknown",
+  "testedOn": null,
+  "description_ru": "",
+  "unique_ru": "",
+  "limits_ru": "",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/JustAnotherPU/mgu-apps"
+  },
+  "upstream": {
+    "stars": 14,
+    "pushed_at": "2026-11-26",
+    "archived": false,
+    "license": "MIT"
+  },
+  "checked_at": "2026-12-03"
+}

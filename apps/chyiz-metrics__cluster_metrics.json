@@ -1,0 +1,37 @@
+{
+  "id": "cluster_metrics",
+  "title": "Cluster Metrics",
+  "kind": "app",
+  "repo": "chyiz/idrive7-cluster-metrics",
+  "path": "apps/cluster_metrics",
+  "layout": "repo-tree",
+  "channel": "main",
+  "category": "other",
+  "license": "GPL-3.0",
+  "requires": [],
+  "mguHmi": [
+    "ID7"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "unknown",
+  "testedOn": null,
+  "description_ru": "",
+  "unique_ru": "",
+  "limits_ru": "",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/chyiz/idrive7-cluster-metrics"
+  },
+  "upstream": {
+    "stars": 10,
+    "pushed_at": "2026-11-29",
+    "archived": false,
+    "license": "GPL-3.0"
+  },
+  "checked_at": "2026-12-03"
+}

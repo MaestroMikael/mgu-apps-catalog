@@ -1,0 +1,44 @@
+{
+  "id": "cluster-render",
+  "title": "Cluster renderer",
+  "kind": "app",
+  "repo": "istt1899/x3",
+  "path": null,
+  "layout": "catalog",
+  "channel": "main",
+  "version": "0.8.18",
+  "artifact": {
+    "name": "cluster-render@0.8.18.tgz",
+    "size": 1055284,
+    "sha256": "f46a79b5d4f99f150955167377bfb9058c79a52b3ecd0cbcc331588c6a7f6602",
+    "url": "https://github.com/robertnisipeanu/idrive-apps/releases/download/cluster-render%400.8.18/cluster-render%400.8.18.tgz"
+  },
+  "category": "other",
+  "license": "не указана",
+  "requires": [],
+  "mguHmi": [
+    "ID7"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "unknown",
+  "testedOn": null,
+  "description_ru": "",
+  "unique_ru": "",
+  "limits_ru": "",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/istt1899/x3"
+  },
+  "upstream": {
+    "stars": 3,
+    "pushed_at": "2026-11-29",
+    "archived": false,
+    "license": null
+  },
+  "checked_at": "2026-12-03"
+}

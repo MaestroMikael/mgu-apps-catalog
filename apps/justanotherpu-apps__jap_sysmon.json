@@ -16,7 +16,7 @@
     "name": "jap_sysmon@1.0.6.tgz",
     "size": 1127671,
     "sha256": "8942dc1e87cf271eb07b028566c2c67fa947b546407727c3a3b464918b0d6114",
-    "url": "https://github.com/JustAnotherPU/mgu-apps/releases/download/catalog/jap_sysmon%401.0.6.tgz"
+    "url": "https://github.com/JustAnotherPU/mgu-apps/releases/download/catalog/jap_sysmon@1.0.6.tgz"
   },
   "icon": "https://github.com/JustAnotherPU/mgu-apps/releases/download/catalog/jap_sysmon.png",
   "iconSha256": "a18bce2ddb06421caa29fcdd3fff0599819956e41eb7c9231f8e0adf653e16ef",
@@ -42,5 +42,11 @@
     "readme": "https://github.com/JustAnotherPU/mgu-apps/blob/main/README.md"
   },
   "checked_at": "2026-12-03",
-  "category": "system"
+  "category": "system",
+  "upstream": {
+    "stars": 14,
+    "pushed_at": "2026-11-26",
+    "archived": false,
+    "license": "MIT"
+  }
 }

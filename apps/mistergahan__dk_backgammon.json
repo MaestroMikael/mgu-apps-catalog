@@ -1,0 +1,37 @@
+{
+  "id": "dk_backgammon",
+  "title": "Нарды",
+  "kind": "app",
+  "repo": "mistergahan/mgu-backgammon",
+  "path": "apps/dk_backgammon",
+  "layout": "repo-tree",
+  "channel": "main",
+  "category": "other",
+  "license": "GPL-3.0",
+  "requires": [],
+  "mguHmi": [
+    "ID7"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "unknown",
+  "testedOn": null,
+  "description_ru": "",
+  "unique_ru": "",
+  "limits_ru": "",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/mistergahan/mgu-backgammon"
+  },
+  "upstream": {
+    "stars": 0,
+    "pushed_at": "2026-11-07",
+    "archived": false,
+    "license": "GPL-3.0"
+  },
+  "checked_at": "2026-12-03"
+}

@@ -19,6 +19,40 @@
       ]
     },
     {
+      "id": "jap-tailscale",
+      "kind": "app",
+      "title": "Jap-Tailscale",
+      "description": "Jap-Tailscale",
+      "version": "1.104.4",
+      "artifact": {
+        "name": "jap-tailscale@1.104.4.tgz",
+        "size": 16434832,
+        "sha256": "e85d53709aab365363fef30f11772a97525e0ca3056b104d2508dc4dbd646c80",
+        "url": "https://github.com/JustAnotherPU/mgu-apps/releases/download/catalog/jap-tailscale%401.104.4.tgz"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "jap-wireproxy",
+      "kind": "app",
+      "title": "wireproxy",
+      "description": "wireproxy",
+      "version": "1.1.3",
+      "artifact": {
+        "name": "jap-wireproxy@1.1.3.tgz",
+        "size": 5025473,
+        "sha256": "616e0ae1d48df67724f3c82b5ddce8d60d5fd28c02a65a7a21154e780fc8be8c",
+        "url": "https://github.com/JustAnotherPU/mgu-apps/releases/download/catalog/jap-wireproxy@1.1.3.tgz"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
       "id": "jap_sysmon",
       "kind": "app",
       "title": "iDrive Monitor",
@@ -28,7 +62,7 @@
         "name": "jap_sysmon@1.0.6.tgz",
         "size": 1127671,
         "sha256": "8942dc1e87cf271eb07b028566c2c67fa947b546407727c3a3b464918b0d6114",
-        "url": "https://github.com/JustAnotherPU/mgu-apps/releases/download/catalog/jap_sysmon%401.0.6.tgz"
+        "url": "https://github.com/JustAnotherPU/mgu-apps/releases/download/catalog/jap_sysmon@1.0.6.tgz"
       },
       "uninstallable": true,
       "mguHmi": [
@@ -36,6 +70,550 @@
       ],
       "icon": "https://github.com/JustAnotherPU/mgu-apps/releases/download/catalog/jap_sysmon.png",
       "iconSha256": "a18bce2ddb06421caa29fcdd3fff0599819956e41eb7c9231f8e0adf653e16ef"
+    },
+    {
+      "id": "jap-cams",
+      "kind": "app",
+      "title": "Jap-Cams",
+      "description": "Jap-Cams",
+      "version": "0.3.0",
+      "artifact": {
+        "name": "jap-cams@0.3.0.tgz",
+        "size": 387028,
+        "sha256": "110e540fe44716d4fbcc6355be6b08438b7c083d9aef6d151149699c849425b5",
+        "url": "https://github.com/JustAnotherPU/ridewatch/releases/download/catalog/jap-cams%400.3.0.tgz"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "jap-ridewatch",
+      "kind": "app",
+      "title": "RideWatch service",
+      "description": "RideWatch service",
+      "version": "0.3.2",
+      "artifact": {
+        "name": "jap-ridewatch@0.3.2.tgz",
+        "size": 387348,
+        "sha256": "be1111a4ade9e183d2b8e5221f84fb49d24e8aa49ecc56eb0a687dcb0a531515",
+        "url": "https://github.com/JustAnotherPU/ridewatch/releases/download/catalog/jap-ridewatch@0.3.2.tgz"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "jap_cams",
+      "kind": "app",
+      "title": "Jap Cams",
+      "description": "Jap Cams",
+      "version": "0.3.0",
+      "artifact": {
+        "name": "jap_cams@0.3.0.tgz",
+        "size": 1198035,
+        "sha256": "75009c56d95c07750c5a080e31ecd40e0d0d21950e9f978b6c4cd1284b33698d",
+        "url": "https://github.com/JustAnotherPU/ridewatch/releases/download/catalog/jap_cams%400.3.0.tgz"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "jap_ridewatch",
+      "kind": "app",
+      "title": "RideWatch",
+      "description": "RideWatch",
+      "version": "0.3.2",
+      "artifact": {
+        "name": "jap_ridewatch@0.3.2.tgz",
+        "size": 1198526,
+        "sha256": "1aeffd39e93c0b2f0de57246852c8e8caa4c65a85db9cc16855416d2e35dbe87",
+        "url": "https://github.com/JustAnotherPU/ridewatch/releases/download/catalog/jap_ridewatch@0.3.2.tgz"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "jap-moonride",
+      "kind": "app",
+      "title": "Moonride streaming service",
+      "description": "Moonride streaming service",
+      "version": "0.3.4",
+      "artifact": {
+        "name": "jap-moonride@0.3.4.tgz",
+        "size": 588700,
+        "sha256": "ef426b9b367c170becf76899306d584d899e34be4ef879aee71de04898dd24fb",
+        "url": "https://github.com/JustAnotherPU/moonride/releases/download/catalog/jap-moonride@0.3.4.tgz"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "jap_moonride",
+      "kind": "app",
+      "title": "Moonride",
+      "description": "Moonride",
+      "version": "0.3.4",
+      "artifact": {
+        "name": "jap_moonride@0.3.4.tgz",
+        "size": 1223456,
+        "sha256": "530bb9b0cb00c3f40726307d50305401fdc2ffc7a97ba1a296276d0e2f2d05a5",
+        "url": "https://github.com/JustAnotherPU/moonride/releases/download/catalog/jap_moonride@0.3.4.tgz"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "jap-waze-on-cluster",
+      "kind": "app",
+      "title": "Waze HUD on cluster",
+      "description": "Waze HUD on cluster",
+      "version": "1.2.0",
+      "artifact": {
+        "name": "jap-waze-on-cluster@1.2.0.tgz",
+        "size": 2590020,
+        "sha256": "4dcf84662057a4b137427b5bbfd8f437faf715c270562113b03effb61fe7cfb6",
+        "url": "https://github.com/JustAnotherPU/waze-hud/releases/download/jap-waze-on-cluster%401.2.0/jap-waze-on-cluster%401.2.0.tgz"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "jap_waze_cluster",
+      "kind": "app",
+      "title": "Waze HUD",
+      "description": "Waze HUD",
+      "version": "1.0.2",
+      "artifact": {
+        "name": "jap_waze_cluster@1.0.2.tgz",
+        "size": 51656,
+        "sha256": "a9c881818800ea79493237f3a88969edcae19db797bc7a18a9d903b5a0efd4bd",
+        "url": "https://github.com/JustAnotherPU/waze-hud/releases/download/jap_waze_cluster%401.0.2/jap_waze_cluster%401.0.2.tgz"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "vizualyse-steam",
+      "kind": "app",
+      "title": "Vizualyse-Steam",
+      "description": "Vizualyse-Steam",
+      "version": "0.4.0",
+      "artifact": {
+        "name": "vizualyse-steam@0.4.0.tgz",
+        "size": 531211774,
+        "sha256": "3719af147d3d2209f9e5fa93de0993a3c95f8df9ccc2f5f7e990c6d227f5eeb6",
+        "url": "https://github.com/Vizualyse/idrive-apps/releases/download/vizualyse-steam%400.4.0/vizualyse-steam%400.4.0.tgz"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "airplay-rx",
+      "kind": "app",
+      "title": "AirPlay receiver",
+      "description": "AirPlay receiver",
+      "version": "1.0.0",
+      "artifact": {
+        "name": "airplay-rx@1.0.0.tgz",
+        "size": 3313575,
+        "sha256": "b4ada38b813ee1e4f489583eb569d540db294ae2f466b30142136717aab5b36c",
+        "url": "https://api.github.com/repos/noth4m4d/mgu-hamadstools/releases/assets/711907509"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "apm_airplay",
+      "kind": "app",
+      "title": "AirPlay",
+      "description": "AirPlay",
+      "version": "1.0.6",
+      "artifact": {
+        "name": "apm_airplay@1.0.6.tgz",
+        "size": 802852,
+        "sha256": "75a8f310aa5a62bc6bc64c6ced6cc5be6c8324f551284f3068119ef718a9402b",
+        "url": "https://api.github.com/repos/noth4m4d/mgu-hamadstools/releases/assets/711907512"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "wazecard",
+      "kind": "app",
+      "title": "Waze Cards service",
+      "description": "Waze Cards service",
+      "version": "1.0.0",
+      "artifact": {
+        "name": "wazecard@1.0.0.tgz",
+        "size": 12552,
+        "sha256": "c424d80f4103a2973d41f6bff08fbe7979f1cc528cfcfcf69f7aa52e6d7a028d",
+        "url": "https://api.github.com/repos/noth4m4d/mgu-hamadstools/releases/assets/711907510"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "wzc_wazecards",
+      "kind": "app",
+      "title": "Waze Cards",
+      "description": "Waze Cards",
+      "version": "1.0.1",
+      "artifact": {
+        "name": "wzc_wazecards@1.0.1.tgz",
+        "size": 801428,
+        "sha256": "88c2db9b826fa0cdfe75db67708fef18a78e658e70f422ae69aaeff05f3440d5",
+        "url": "https://api.github.com/repos/noth4m4d/mgu-hamadstools/releases/assets/711907511"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "drake1804-checks",
+      "kind": "app",
+      "title": "YouTube Checks helper",
+      "description": "YouTube Checks helper",
+      "version": "0.1.2",
+      "artifact": {
+        "name": "drake1804-checks@0.1.2.tgz",
+        "size": 21965,
+        "sha256": "0e4ac3b1a92793908725f697e86f12afcb2436b84a4d4fe24d3f8f9261a61e6d",
+        "url": "https://github.com/Drake1804/bube-releases/releases/download/catalog/drake1804-checks@0.1.2.tgz"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "drake1804-ytplay",
+      "kind": "app",
+      "title": "YouTube player",
+      "description": "YouTube player",
+      "version": "0.1.16",
+      "artifact": {
+        "name": "drake1804-ytplay@0.1.16.tgz",
+        "size": 10005174,
+        "sha256": "97e38def7219c6ed4f360e83f94723c2c2af68b47470af68e943380108a75b93",
+        "url": "https://github.com/Drake1804/bube-releases/releases/download/catalog/drake1804-ytplay@0.1.16.tgz"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "drake1804_checks",
+      "kind": "app",
+      "title": "YouTube Checks",
+      "description": "YouTube Checks",
+      "version": "0.1.0",
+      "artifact": {
+        "name": "drake1804_checks@0.1.0.tgz",
+        "size": 295141,
+        "sha256": "9d6a19dd3a7bcaccf74c607f6216c3546f9d054e686bd6383a5c27e967f85ba5",
+        "url": "https://github.com/Drake1804/bube-releases/releases/download/catalog/drake1804_checks@0.1.0.tgz"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "drake1804_youtube",
+      "kind": "app",
+      "title": "Bube",
+      "description": "Bube",
+      "version": "0.1.10",
+      "artifact": {
+        "name": "drake1804_youtube@0.1.10.tgz",
+        "size": 564961,
+        "sha256": "a9747b0560c6d0bf511de374893376dba9f4e191edf0579e38e23a08a54fc201",
+        "url": "https://github.com/Drake1804/bube-releases/releases/download/catalog/drake1804_youtube@0.1.10.tgz"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "exhaust_flap",
+      "kind": "app",
+      "title": "Exhaust Flap",
+      "description": "Exhaust Flap",
+      "version": "1.4.0",
+      "artifact": {
+        "name": "exhaust_flap@1.4.0.tgz",
+        "size": 747911,
+        "sha256": "f0e76e0caf8a298499a8aff101ae6fdb39cc3dcbb0128b3e29420a8d154d14ce",
+        "url": "https://github.com/evangoyuk/mgu-store-apps/releases/download/v1.5.0/exhaust_flap%401.4.0.tgz"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "gentleman",
+      "kind": "app",
+      "title": "Gentleman",
+      "description": "Gentleman",
+      "version": "2.1.0",
+      "artifact": {
+        "name": "gentleman@2.1.0.tgz",
+        "size": 1316098,
+        "sha256": "8c40843e8a5a3f2137521645f653f90e1140228bf412f50a9d31190546b542c3",
+        "url": "https://github.com/evangoyuk/mgu-store-apps/releases/download/v1.5.0/gentleman%402.1.0.tgz"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "shift_lights",
+      "kind": "app",
+      "title": "Shift Lights",
+      "description": "Shift Lights",
+      "version": "1.6.0",
+      "artifact": {
+        "name": "shift_lights@1.6.0.tgz",
+        "size": 919512,
+        "sha256": "b9faa1a429cc09716a3673d90bb0c77e0361517843224a4a9770a3eb44715693",
+        "url": "https://github.com/evangoyuk/mgu-store-apps/releases/download/v1.5.0/shift_lights%401.6.0.tgz"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "marku-home-bridge",
+      "kind": "app",
+      "title": "X3 Home bridge",
+      "description": "X3 Home bridge",
+      "version": "0.1.0",
+      "artifact": {
+        "name": "marku-home-bridge@0.1.0.tgz",
+        "size": 17858,
+        "sha256": "4c7cd6ac623ba374b29bda9aa78a2f205263324b9880b39f5b3621830948f508",
+        "url": "https://github.com/istt1899/x3/releases/download/marku-home-bridge@0.1.0/marku-home-bridge@0.1.0.tgz"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "marku-kaluga-cameras",
+      "kind": "app",
+      "title": "Сервис камер Атлас",
+      "description": "Сервис камер Атлас",
+      "version": "0.13.10",
+      "artifact": {
+        "name": "marku-kaluga-cameras@0.13.10.tgz",
+        "size": 1847969,
+        "sha256": "a3d6c47ff7b5d06de75d2d2bef8473c4f1e50087567efccdd91e580a7230b491",
+        "url": "https://raw.githubusercontent.com/istt1899/x3/97778f7a6aa14a0dc68da306590478cc57d71770/marku-kaluga-cameras%400.13.10.tgz"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "marku_ambient_studio",
+      "kind": "app",
+      "title": "Студия света",
+      "description": "Студия света",
+      "version": "1.0.6",
+      "artifact": {
+        "name": "marku_ambient_studio@1.0.6.tgz",
+        "size": 1147876,
+        "sha256": "01cff6218706894f7519c74a3446a2fc08db7e4e190db570cd1e86620d3cb6c6",
+        "url": "https://github.com/istt1899/x3/releases/download/catalog/marku_ambient_studio%401.0.6.tgz"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "marku_daily_hud",
+      "kind": "app",
+      "title": "Только важное",
+      "description": "Только важное",
+      "version": "0.2.0",
+      "artifact": {
+        "name": "marku_daily_hud@0.2.0.tgz",
+        "size": 1278328,
+        "sha256": "590535861a44c8ecba5709ec0afe3e8aeae9ebbe0a5689012434d9640bcac577",
+        "url": "https://github.com/istt1899/x3/releases/download/marku_daily_hud@0.2.0/marku_daily_hud@0.2.0.tgz"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "marku_kaluga_cameras",
+      "kind": "app",
+      "title": "Яндекс Стрелка",
+      "description": "Яндекс Стрелка",
+      "version": "0.13.12",
+      "artifact": {
+        "name": "marku_kaluga_cameras@0.13.12.tgz",
+        "size": 920571,
+        "sha256": "5b153a412f1f4de55c9c3d6b202e482bfdc82cf62864bc16dac4eae4eea85392",
+        "url": "https://raw.githubusercontent.com/istt1899/x3/9779ca5b91409b543bfd2625d978378e452a9334/marku_kaluga_cameras%400.13.12.tgz"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "marku_rutube",
+      "kind": "app",
+      "title": "RUTUBE",
+      "description": "RUTUBE",
+      "version": "0.1.8",
+      "artifact": {
+        "name": "marku_rutube@0.1.8.tgz",
+        "size": 1301727,
+        "sha256": "a5436d2744503ca49bdbc855e4ff4e9e55393ca7f6e9856d8ea1057c5c681837",
+        "url": "https://github.com/istt1899/x3/releases/download/media-preview-0.4.5-r4/marku_rutube@0.1.8.tgz"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "marku_vk_video",
+      "kind": "app",
+      "title": "VK Видео",
+      "description": "VK Видео",
+      "version": "0.1.8",
+      "artifact": {
+        "name": "marku_vk_video@0.1.8.tgz",
+        "size": 1302067,
+        "sha256": "cc7a833c197cb69e78393bbfac7edfc5666fb1126e7a36005e7d307df7cd800a",
+        "url": "https://github.com/istt1899/x3/releases/download/media-preview-0.4.5-r4/marku_vk_video@0.1.8.tgz"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "marku_x3_coding",
+      "kind": "app",
+      "title": "Bimmer Code",
+      "description": "Bimmer Code",
+      "version": "0.2.0",
+      "artifact": {
+        "name": "marku_x3_coding@0.2.0.tgz",
+        "size": 1255225,
+        "sha256": "998f30b137e8420d42f1b828d33fc8ac955d11b38f65643b3391063a9451e5b7",
+        "url": "https://github.com/istt1899/x3/releases/download/marku_x3_coding@0.2.0/marku_x3_coding@0.2.0.tgz"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "marku_x3_health",
+      "kind": "app",
+      "title": "Здоровье X3",
+      "description": "Здоровье X3",
+      "version": "0.2.0",
+      "artifact": {
+        "name": "marku_x3_health@0.2.0.tgz",
+        "size": 1279802,
+        "sha256": "9b78c7372b1be0c85a7f512b36b3b0f50e2d19215014f7cd6d32d24d27f8296f",
+        "url": "https://github.com/istt1899/x3/releases/download/marku_x3_health@0.2.0/marku_x3_health@0.2.0.tgz"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "marku_x3_home",
+      "kind": "app",
+      "title": "X3 ↔ Дом",
+      "description": "X3 ↔ Дом",
+      "version": "0.2.0",
+      "artifact": {
+        "name": "marku_x3_home@0.2.0.tgz",
+        "size": 1273540,
+        "sha256": "21ad6b721e2e86eab58ae8fc62db01a6242161c1e3133d1960716faaae89ee1e",
+        "url": "https://github.com/istt1899/x3/releases/download/marku_x3_home@0.2.0/marku_x3_home@0.2.0.tgz"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "marku_x3_trips",
+      "kind": "app",
+      "title": "Поездки и расходы",
+      "description": "Поездки и расходы",
+      "version": "0.2.0",
+      "artifact": {
+        "name": "marku_x3_trips@0.2.0.tgz",
+        "size": 1275932,
+        "sha256": "07308f173d1a26fb6bed6597f244635c3de01eabca9d14fef57874ed352570d2",
+        "url": "https://github.com/istt1899/x3/releases/download/marku_x3_trips@0.2.0/marku_x3_trips@0.2.0.tgz"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "marku_x3_warm",
+      "kind": "app",
+      "title": "Тёплый старт",
+      "description": "Тёплый старт",
+      "version": "0.2.0",
+      "artifact": {
+        "name": "marku_x3_warm@0.2.0.tgz",
+        "size": 1274529,
+        "sha256": "c7677bc4708aabc181b97448431d37e608489fac0da660d5a89f6054bca19710",
+        "url": "https://github.com/istt1899/x3/releases/download/marku_x3_warm@0.2.0/marku_x3_warm@0.2.0.tgz"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
     }
   ]
 }

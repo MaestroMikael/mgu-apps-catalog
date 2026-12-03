@@ -1,0 +1,37 @@
+{
+  "id": "gear_cluster",
+  "title": "Gear Cluster",
+  "kind": "app",
+  "repo": "sergshamiryan/mgu-gear-cluster",
+  "path": "apps/gear_cluster",
+  "layout": "repo-tree",
+  "channel": "main",
+  "category": "other",
+  "license": "не указана",
+  "requires": [],
+  "mguHmi": [
+    "ID7"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "unknown",
+  "testedOn": null,
+  "description_ru": "",
+  "unique_ru": "",
+  "limits_ru": "",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/sergshamiryan/mgu-gear-cluster"
+  },
+  "upstream": {
+    "stars": 5,
+    "pushed_at": "2026-11-06",
+    "archived": false,
+    "license": null
+  },
+  "checked_at": "2026-12-03"
+}

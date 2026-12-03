@@ -1,0 +1,44 @@
+{
+  "id": "jap_cams",
+  "title": "Jap Cams",
+  "kind": "app",
+  "repo": "JustAnotherPU/ridewatch",
+  "path": null,
+  "layout": "releases",
+  "channel": "catalog",
+  "version": "0.3.0",
+  "artifact": {
+    "name": "jap_cams@0.3.0.tgz",
+    "size": 1198035,
+    "sha256": "75009c56d95c07750c5a080e31ecd40e0d0d21950e9f978b6c4cd1284b33698d",
+    "url": "https://github.com/JustAnotherPU/ridewatch/releases/download/catalog/jap_cams%400.3.0.tgz"
+  },
+  "category": "other",
+  "license": "GPL-3.0",
+  "requires": [],
+  "mguHmi": [
+    "ID7"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "unknown",
+  "testedOn": null,
+  "description_ru": "",
+  "unique_ru": "",
+  "limits_ru": "",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/JustAnotherPU/ridewatch"
+  },
+  "upstream": {
+    "stars": 6,
+    "pushed_at": "2026-11-26",
+    "archived": false,
+    "license": "GPL-3.0"
+  },
+  "checked_at": "2026-12-03"
+}

@@ -6,7 +6,7 @@
 Репозиторий не публикует чужие пакеты. Он собирает карточки и ссылки: ставится всё из
 оригинальных источников авторов (или из нашего каталога, где у приложения есть готовый пакет).
 
-Приложений в базе: **57** · с готовым пакетом для установки: **2**
+Приложений в базе: **161** · с готовым пакетом для установки: **36**
 
 **Каталог как источник Store:** добавьте `https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/catalog.json`
 (Store → Settings → Sources → Add source). В нём видны только те приложения, у которых есть
@@ -87,27 +87,131 @@
 | [Active Sound](https://github.com/NamelsMissing/mgu-apps) | Active Sound | ID7 | не проверено | GPL-3.0 |
 | [Active Sound PCM Output](https://github.com/NamelsMissing/mgu-apps) | Active Sound PCM Output | ID7 | не проверено | GPL-3.0 |
 | [Active Sound Phone Port](https://github.com/NamelsMissing/mgu-apps) | Active Sound Phone Port | ID7 | не проверено | GPL-3.0 |
+| [Adam Mtrack](https://github.com/pinguinooo/idrive7-apps) | Adam Mtrack | ID7 | не проверено | MIT |
+| [Adam Shiftlights](https://github.com/pinguinooo/idrive7-apps) | Adam Shiftlights | ID7 | не проверено | MIT |
+| [Adam Vitals](https://github.com/pinguinooo/idrive7-apps) | Adam Vitals | ID7 | не проверено | MIT |
+| [AirPlay](https://github.com/noth4m4d/mgu-hamadstools) | AirPlay | ID7 | не проверено | GPL-3.0 |
+| [AirPlay receiver](https://github.com/noth4m4d/mgu-hamadstools) | AirPlay receiver | ID7 | не проверено | GPL-3.0 |
+| [Aref Ambient](https://github.com/arefahmad/idrive7-apps) | Aref Ambient | ID7 | не проверено | MIT |
+| [Aref Apps](https://github.com/arefahmad/idrive7-apps) | Aref Apps | ID7 | не проверено | MIT |
+| [Aref Carlyrics](https://github.com/arefahmad/idrive7-apps) | Aref Carlyrics | ID7 | не проверено | MIT |
+| [Aref Carwatch](https://github.com/arefahmad/idrive7-apps) | Aref Carwatch | ID7 | не проверено | MIT |
+| [Aref Drivelog](https://github.com/arefahmad/idrive7-apps) | Aref Drivelog | ID7 | не проверено | MIT |
+| [Aref Eta](https://github.com/arefahmad/idrive7-apps) | Aref Eta | ID7 | не проверено | MIT |
+| [Aref Explorer](https://github.com/arefahmad/idrive7-apps) | Aref Explorer | ID7 | не проверено | MIT |
+| [Aref Faultwatch](https://github.com/arefahmad/idrive7-apps) | Aref Faultwatch | ID7 | не проверено | MIT |
+| [Aref Hud](https://github.com/arefahmad/idrive7-apps) | Aref Hud | ID7 | не проверено | MIT |
+| [Aref Misfire](https://github.com/arefahmad/idrive7-apps) | Aref Misfire | ID7 | не проверено | MIT |
+| [Aref Startclimate](https://github.com/arefahmad/idrive7-apps) | Aref Startclimate | ID7 | не проверено | MIT |
+| [Aref Tires](https://github.com/arefahmad/idrive7-apps) | Aref Tires | ID7 | не проверено | MIT |
+| [Aurelm Apex Chase](https://github.com/aurelmarius/bmw-games) | Aurelm Apex Chase | ID7 | не проверено | не указана |
+| [Aurelm Blackjack](https://github.com/aurelmarius/bmw-games) | Aurelm Blackjack | ID7 | не проверено | не указана |
+| [Aurelm Engine Care](https://github.com/aurelmarius/bmw-apps) | Aurelm Engine Care | ID7 | не проверено | не указана |
+| [Aurelm Hybrid Cost](https://github.com/aurelmarius/bmw-apps) | Aurelm Hybrid Cost | ID7 | не проверено | не указана |
+| [Aurelm Lap Record](https://github.com/aurelmarius/bmw-games) | Aurelm Lap Record | ID7 | не проверено | не указана |
+| [Aurelm Lucky Sevens](https://github.com/aurelmarius/bmw-games) | Aurelm Lucky Sevens | ID7 | не проверено | не указана |
+| [Aurelm Myairplay](https://github.com/aurelmarius/bmw-apps) | Aurelm Myairplay | ID7 | не проверено | не указана |
+| [Aurelm Pinball](https://github.com/aurelmarius/bmw-games) | Aurelm Pinball | ID7 | не проверено | не указана |
+| [Aurelm Pit Wall](https://github.com/aurelmarius/bmw-games) | Aurelm Pit Wall | ID7 | не проверено | не указана |
+| [Aurelm Ridge Duel](https://github.com/aurelmarius/bmw-games) | Aurelm Ridge Duel | ID7 | не проверено | не указана |
+| [Aurelm Snake](https://github.com/aurelmarius/bmw-games) | Aurelm Snake | ID7 | не проверено | не указана |
+| [Aurelm Solitaire](https://github.com/aurelmarius/bmw-games) | Aurelm Solitaire | ID7 | не проверено | не указана |
+| [Aurelm Speed Camera Warning](https://github.com/DarkMuse1/idrive7-apps-ru) | Aurelm Speed Camera Warning | ID7 | не проверено | MIT |
+| [Aurelm Street Siege](https://github.com/aurelmarius/bmw-games) | Aurelm Street Siege | ID7 | не проверено | не указана |
+| [Aurelm Track Defender](https://github.com/aurelmarius/bmw-games) | Aurelm Track Defender | ID7 | не проверено | не указана |
+| [Aurelm Tvhplayer](https://github.com/aurelmarius/bmw-apps) | Aurelm Tvhplayer | ID7 | не проверено | не указана |
+| [Aurelm Wheel Heat](https://github.com/aurelmarius/bmw-apps) | Aurelm Wheel Heat | ID7 | не проверено | не указана |
+| [Benspa Vitals](https://github.com/benspa900/mon-vitals-idrive7) | Benspa Vitals | ID7 | не проверено | MIT |
+| [Bimmer Code](https://github.com/istt1899/x3) | Bimmer Code | ID7 | не проверено | не указана |
+| [Bube](https://github.com/Drake1804/bube-releases) | Bube | ID7 | не проверено | GPL-3.0 |
+| [CarPlay Map Mirror](https://github.com/Impossible43/vlad-mgu-apps) | CarPlay Map Mirror | ID7 | не проверено | не указана |
 | [Cluster Lyrics](https://github.com/NamelsMissing/mgu-apps) | Cluster Lyrics | ID7 | не проверено | GPL-3.0 |
 | [Custom Cluster](https://github.com/NamelsMissing/mgu-apps) | Custom Cluster | ID7 | не проверено | GPL-3.0 |
+| [Dimon Battery](https://github.com/DimonPrograms/dimonprograms-apps) | Dimon Battery | ID7 | не проверено | MIT |
+| [Dimon Brake Test](https://github.com/DimonPrograms/dimonprograms-apps) | Dimon Brake Test | ID7 | не проверено | MIT |
+| [Dimon Car Vitals](https://github.com/DimonPrograms/dimonprograms-apps) | Dimon Car Vitals | ID7 | не проверено | MIT |
+| [Dimon Doom](https://github.com/DimonPrograms/dimonprograms-apps) | Dimon Doom | ID7 | не проверено | MIT |
+| [Dimon Draggy](https://github.com/DimonPrograms/dimonprograms-apps) | Dimon Draggy | ID7 | не проверено | MIT |
+| [Dimon Dtc Scanner](https://github.com/DimonPrograms/dimonprograms-apps) | Dimon Dtc Scanner | ID7 | не проверено | MIT |
+| [Dimon Dyno](https://github.com/DimonPrograms/dimonprograms-apps) | Dimon Dyno | ID7 | не проверено | MIT |
+| [Dimon Edrive](https://github.com/DimonPrograms/dimonprograms-apps) | Dimon Edrive | ID7 | не проверено | MIT |
+| [Dimon Gforce](https://github.com/DimonPrograms/dimonprograms-apps) | Dimon Gforce | ID7 | не проверено | MIT |
+| [Dimon Live Adjustments](https://github.com/DimonPrograms/dimonprograms-apps) | Dimon Live Adjustments | ID7 | не проверено | MIT |
+| [Dimon Live Data](https://github.com/DimonPrograms/dimonprograms-apps) | Dimon Live Data | ID7 | не проверено | MIT |
+| [Dimon Redline](https://github.com/DimonPrograms/dimonprograms-apps) | Dimon Redline | ID7 | не проверено | MIT |
+| [Dimon Service](https://github.com/DimonPrograms/dimonprograms-apps) | Dimon Service | ID7 | не проверено | MIT |
+| [Dimon Track Mode](https://github.com/DimonPrograms/dimonprograms-apps) | Dimon Track Mode | ID7 | не проверено | MIT |
+| [Dimon Warmup](https://github.com/DimonPrograms/dimonprograms-apps) | Dimon Warmup | ID7 | не проверено | MIT |
+| [Dimon Zf8Hp](https://github.com/DimonPrograms/dimonprograms-apps) | Dimon Zf8Hp | ID7 | не проверено | MIT |
+| [Doodle Jump](https://github.com/kxrxh/doodle-jump-mgu) | Doodle Jump | ID7 | не проверено | MIT |
 | [DPF Monitor](https://github.com/NamelsMissing/mgu-apps) | DPF Monitor | ID7 | не проверено | GPL-3.0 |
 | [Eco Coach](https://github.com/NamelsMissing/mgu-apps) | Eco Coach | ID7 | не проверено | GPL-3.0 |
 | [Equalizer DSP (experimental)](https://github.com/NamelsMissing/mgu-apps) | Equalizer DSP (experimental) | ID7 | не проверено | GPL-3.0 |
 | [Equalizer PCM DSP](https://github.com/NamelsMissing/mgu-apps) | Equalizer PCM DSP | ID7 | не проверено | GPL-3.0 |
+| [Exhaust Flap](https://github.com/evangoyuk/mgu-store-apps) | Exhaust Flap | ID7 | не проверено | MIT |
+| [F44 Traffic Diag](https://github.com/benspa900/mon-vitals-idrive7) | F44 Traffic Diag | ID7 | не проверено | MIT |
+| [F44-Hud-Bridge](https://github.com/benspa900/mon-vitals-idrive7) | F44-Hud-Bridge | ID7 | не проверено | MIT |
 | [G21 Ambient](https://github.com/NamelsMissing/mgu-apps) | G21 Ambient | ID7 | не проверено | GPL-3.0 |
 | [G21 Heating Comfort](https://github.com/NamelsMissing/mgu-apps) | G21 Heating Comfort | ID7 | не проверено | GPL-3.0 |
 | [GameStation PCM Output](https://github.com/NamelsMissing/mgu-apps) | GameStation PCM Output | ID7 | не проверено | GPL-3.0 |
 | [GameStation Phone Port](https://github.com/NamelsMissing/mgu-apps) | GameStation Phone Port | ID7 | не проверено | GPL-3.0 |
 | [GameStation Retro Cores](https://github.com/NamelsMissing/mgu-apps) | GameStation Retro Cores | ID7 | не проверено | GPL-3.0 |
+| [Gear Cluster](https://github.com/sergshamiryan/mgu-gear-cluster) | Gear Cluster | ID7 | не проверено | не указана |
+| [Gentleman](https://github.com/evangoyuk/mgu-store-apps) | Gentleman | ID7 | не проверено | MIT |
 | [GIF Home](https://github.com/NamelsMissing/mgu-apps) | GIF Home | ID7 | не проверено | GPL-3.0 |
 | [GIF Home Network Bridge](https://github.com/NamelsMissing/mgu-apps) | GIF Home Network Bridge | ID7 | не проверено | GPL-3.0 |
+| [Jap Cams](https://github.com/JustAnotherPU/ridewatch) | Jap Cams | ID7 | не проверено | GPL-3.0 |
+| [Jap Ridetube](https://github.com/pinguinooo/idrive7-apps) | Jap Ridetube | ID7 | не проверено | MIT |
+| [Jap-Cams](https://github.com/JustAnotherPU/ridewatch) | Jap-Cams | ID7 | не проверено | GPL-3.0 |
+| [Jap-Node22](https://github.com/pinguinooo/idrive7-apps) | Jap-Node22 | ID7 | не проверено | MIT |
+| [Jap-Ridetube-D](https://github.com/pinguinooo/idrive7-apps) | Jap-Ridetube-D | ID7 | не проверено | MIT |
+| [Jap-Tailscale](https://github.com/JustAnotherPU/mgu-apps) | Jap-Tailscale | ID7 | не проверено | MIT |
 | [Light Flasher](https://github.com/NamelsMissing/mgu-apps) | Light Flasher | ID7 | не проверено | GPL-3.0 |
 | [Light Show Phone Port](https://github.com/NamelsMissing/mgu-apps) | Light Show Phone Port | ID7 | не проверено | GPL-3.0 |
+| [M Arcade](https://github.com/iAbadia/idrive-games) | M Arcade | ID7 | не проверено | GPL-3.0 |
 | [MGU Audio Diagnostics (read-only)](https://github.com/NamelsMissing/mgu-apps) | MGU Audio Diagnostics (read-only) | ID7 | не проверено | GPL-3.0 |
+| [Mgu Browser](https://github.com/pllanaio/mgu-browser) | Mgu Browser | ID7 | не проверено | MIT |
 | [MGU GameStation](https://github.com/NamelsMissing/mgu-apps) | MGU GameStation | ID7 | не проверено | GPL-3.0 |
+| [Mgu Unified](https://github.com/DarkMuse1/idrive7-apps-ru) | Mgu Unified | ID7 | не проверено | MIT |
 | [MGU Video Hub](https://github.com/NamelsMissing/mgu-apps) | MGU Video Hub | ID7 | не проверено | GPL-3.0 |
+| [Moonride](https://github.com/JustAnotherPU/moonride) | Moonride | ID7 | не проверено | GPL-3.0 |
+| [Moonride streaming service](https://github.com/JustAnotherPU/moonride) | Moonride streaming service | ID7 | не проверено | GPL-3.0 |
+| [Mx Classic Cluster](https://github.com/cruzen991/Cluster) | Mx Classic Cluster | ID7 | не проверено | не указана |
+| [Oap-Driverecorder-Next](https://github.com/DarkMuse1/idrive7-apps-ru) | Oap-Driverecorder-Next | ID7 | не проверено | MIT |
+| [Parked Games](https://github.com/MaxxxFoka/IDRIVE7GAMES) | Parked Games | ID7 | не проверено | MIT |
+| [Perea Cluster Themes](https://github.com/alexpereap/pereaperformance-idrive7-apps) | Perea Cluster Themes | ID7 | не проверено | MIT |
+| [Perea Mhd Flex](https://github.com/alexpereap/pereaperformance-idrive7-apps) | Perea Mhd Flex | ID7 | не проверено | MIT |
 | [Phone Terminal](https://github.com/NamelsMissing/mgu-apps) | Phone Terminal | ID7 | не проверено | GPL-3.0 |
 | [Phone Terminal Bridge](https://github.com/NamelsMissing/mgu-apps) | Phone Terminal Bridge | ID7 | не проверено | GPL-3.0 |
+| [RideWatch](https://github.com/JustAnotherPU/ridewatch) | RideWatch | ID7 | не проверено | GPL-3.0 |
+| [RideWatch service](https://github.com/JustAnotherPU/ridewatch) | RideWatch service | ID7 | не проверено | GPL-3.0 |
+| [Robertn Store](https://github.com/kern4466/mgu-store-ua) | Robertn Store | ID7 | не проверено | GPL-3.0 |
+| [RUTUBE](https://github.com/istt1899/x3) | RUTUBE | ID7 | не проверено | не указана |
+| [Shift Lights](https://github.com/evangoyuk/mgu-store-apps) | Shift Lights | ID7 | не проверено | MIT |
 | [Video Hub Network Bridge](https://github.com/NamelsMissing/mgu-apps) | Video Hub Network Bridge | ID7 | не проверено | GPL-3.0 |
+| [Vizualyse-Steam](https://github.com/Vizualyse/idrive-apps) | Vizualyse-Steam | ID7 | не проверено | GPL-3.0 |
+| [VK Видео](https://github.com/istt1899/x3) | VK Видео | ID7 | не проверено | не указана |
+| [Vlad-Carplay-Mirror](https://github.com/Impossible43/vlad-mgu-apps) | Vlad-Carplay-Mirror | ID7 | не проверено | не указана |
+| [Waze Cards](https://github.com/noth4m4d/mgu-hamadstools) | Waze Cards | ID7 | не проверено | GPL-3.0 |
+| [Waze Cards service](https://github.com/noth4m4d/mgu-hamadstools) | Waze Cards service | ID7 | не проверено | GPL-3.0 |
+| [Waze HUD](https://github.com/JustAnotherPU/waze-hud) | Waze HUD | ID7 | не проверено | GPL-3.0 |
+| [Waze HUD on cluster](https://github.com/JustAnotherPU/waze-hud) | Waze HUD on cluster | ID7 | не проверено | GPL-3.0 |
+| [Waze-On-Cluster](https://github.com/kern4466/mgu-store-ua) | Waze-On-Cluster | ID7 | не проверено | GPL-3.0 |
+| [wireproxy](https://github.com/JustAnotherPU/mgu-apps) | wireproxy | ID7 | не проверено | MIT |
+| [X3 Home bridge](https://github.com/istt1899/x3) | X3 Home bridge | ID7 | не проверено | не указана |
+| [X3 ↔ Дом](https://github.com/istt1899/x3) | X3 ↔ Дом | ID7 | не проверено | не указана |
+| [YouTube Checks](https://github.com/Drake1804/bube-releases) | YouTube Checks | ID7 | не проверено | GPL-3.0 |
+| [YouTube Checks helper](https://github.com/Drake1804/bube-releases) | YouTube Checks helper | ID7 | не проверено | GPL-3.0 |
+| [YouTube player](https://github.com/Drake1804/bube-releases) | YouTube player | ID7 | не проверено | GPL-3.0 |
+| [Здоровье X3](https://github.com/istt1899/x3) | Здоровье X3 | ID7 | не проверено | не указана |
+| [Нарды](https://github.com/mistergahan/mgu-backgammon) | Нарды | ID7 | не проверено | GPL-3.0 |
+| [Поездки и расходы](https://github.com/istt1899/x3) | Поездки и расходы | ID7 | не проверено | не указана |
+| [Сервис камер Атлас](https://github.com/istt1899/x3) | Сервис камер Атлас | ID7 | не проверено | не указана |
+| [Студия света](https://github.com/istt1899/x3) | Студия света | ID7 | не проверено | не указана |
+| [Тетрис](https://github.com/mistergahan/mgu-backgammon) | Тетрис | ID7 | не проверено | GPL-3.0 |
+| [Только важное](https://github.com/istt1899/x3) | Только важное | ID7 | не проверено | не указана |
+| [Тёплый старт](https://github.com/istt1899/x3) | Тёплый старт | ID7 | не проверено | не указана |
+| [Яндекс Стрелка](https://github.com/istt1899/x3) | Яндекс Стрелка | ID7 | не проверено | не указана |
 
 ## Как это выглядит
 
@@ -171,7 +275,41 @@
 - **M-Copilot** — `hexlay/idrive7-custom-apps` (repo-tree, GPL-3.0)
 - **Speed Limit** — `hexlay/idrive7-custom-apps` (repo-tree, GPL-3.0)
 - **Spotify** — `hexlay/idrive7-custom-apps` (repo-tree, GPL-3.0-or-later)
+- **Aref Ambient** — `arefahmad/idrive7-apps` (repo-tree, MIT)
+- **Aref Apps** — `arefahmad/idrive7-apps` (repo-tree, MIT)
 - **Car Care** — `arefahmad/idrive7-apps` (repo-tree, MIT)
+- **Aref Carlyrics** — `arefahmad/idrive7-apps` (repo-tree, MIT)
+- **Aref Carwatch** — `arefahmad/idrive7-apps` (repo-tree, MIT)
+- **Aref Drivelog** — `arefahmad/idrive7-apps` (repo-tree, MIT)
+- **Aref Eta** — `arefahmad/idrive7-apps` (repo-tree, MIT)
+- **Aref Explorer** — `arefahmad/idrive7-apps` (repo-tree, MIT)
+- **Aref Faultwatch** — `arefahmad/idrive7-apps` (repo-tree, MIT)
+- **Aref Hud** — `arefahmad/idrive7-apps` (repo-tree, MIT)
+- **Aref Misfire** — `arefahmad/idrive7-apps` (repo-tree, MIT)
+- **Aref Startclimate** — `arefahmad/idrive7-apps` (repo-tree, MIT)
+- **Aref Tires** — `arefahmad/idrive7-apps` (repo-tree, MIT)
+- **Adam Mtrack** — `pinguinooo/idrive7-apps` (repo-tree, MIT)
+- **Adam Shiftlights** — `pinguinooo/idrive7-apps` (repo-tree, MIT)
+- **Adam Vitals** — `pinguinooo/idrive7-apps` (repo-tree, MIT)
+- **Jap-Node22** — `pinguinooo/idrive7-apps` (repo-tree, MIT)
+- **Jap-Ridetube-D** — `pinguinooo/idrive7-apps` (repo-tree, MIT)
+- **Jap Ridetube** — `pinguinooo/idrive7-apps` (repo-tree, MIT)
+- **Aurelm Engine Care** — `aurelmarius/bmw-apps` (repo-tree, не указана)
+- **Aurelm Hybrid Cost** — `aurelmarius/bmw-apps` (repo-tree, не указана)
+- **Aurelm Myairplay** — `aurelmarius/bmw-apps` (repo-tree, не указана)
+- **Aurelm Tvhplayer** — `aurelmarius/bmw-apps` (repo-tree, не указана)
+- **Aurelm Wheel Heat** — `aurelmarius/bmw-apps` (repo-tree, не указана)
+- **Aurelm Apex Chase** — `aurelmarius/bmw-games` (repo-tree, не указана)
+- **Aurelm Blackjack** — `aurelmarius/bmw-games` (repo-tree, не указана)
+- **Aurelm Lap Record** — `aurelmarius/bmw-games` (repo-tree, не указана)
+- **Aurelm Lucky Sevens** — `aurelmarius/bmw-games` (repo-tree, не указана)
+- **Aurelm Pinball** — `aurelmarius/bmw-games` (repo-tree, не указана)
+- **Aurelm Pit Wall** — `aurelmarius/bmw-games` (repo-tree, не указана)
+- **Aurelm Ridge Duel** — `aurelmarius/bmw-games` (repo-tree, не указана)
+- **Aurelm Snake** — `aurelmarius/bmw-games` (repo-tree, не указана)
+- **Aurelm Solitaire** — `aurelmarius/bmw-games` (repo-tree, не указана)
+- **Aurelm Street Siege** — `aurelmarius/bmw-games` (repo-tree, не указана)
+- **Aurelm Track Defender** — `aurelmarius/bmw-games` (repo-tree, не указана)
 - **Active Sound** — `NamelsMissing/mgu-apps` (repo-tree, GPL-3.0)
 - **Cluster Lyrics** — `NamelsMissing/mgu-apps` (repo-tree, GPL-3.0)
 - **Custom Cluster** — `NamelsMissing/mgu-apps` (repo-tree, GPL-3.0)
@@ -196,7 +334,43 @@
 - **MGU GameStation** — `NamelsMissing/mgu-apps` (repo-tree, GPL-3.0)
 - **Phone Terminal** — `NamelsMissing/mgu-apps` (repo-tree, GPL-3.0)
 - **MGU Video Hub** — `NamelsMissing/mgu-apps` (repo-tree, GPL-3.0)
+- **Benspa Vitals** — `benspa900/mon-vitals-idrive7` (repo-tree, MIT)
+- **F44-Hud-Bridge** — `benspa900/mon-vitals-idrive7` (repo-tree, MIT)
+- **F44 Traffic Diag** — `benspa900/mon-vitals-idrive7` (repo-tree, MIT)
+- **Mx Classic Cluster** — `cruzen991/Cluster` (repo-tree, не указана)
+- **Gear Cluster** — `sergshamiryan/mgu-gear-cluster` (repo-tree, не указана)
+- **Doodle Jump** — `kxrxh/doodle-jump-mgu` (repo-tree, MIT)
+- **M Arcade** — `iAbadia/idrive-games` (repo-tree, GPL-3.0)
+- **Нарды** — `mistergahan/mgu-backgammon` (repo-tree, GPL-3.0)
+- **Тетрис** — `mistergahan/mgu-backgammon` (repo-tree, GPL-3.0)
 - **Cluster Metrics** — `chyiz/mgu-apps` (repo-tree, GPL-3.0)
+- **Mgu Browser** — `pllanaio/mgu-browser` (repo-tree, MIT)
+- **Vlad-Carplay-Mirror** — `Impossible43/vlad-mgu-apps` (repo-tree, не указана)
+- **CarPlay Map Mirror** — `Impossible43/vlad-mgu-apps` (repo-tree, не указана)
+- **Dimon Battery** — `DimonPrograms/dimonprograms-apps` (repo-tree, MIT)
+- **Dimon Brake Test** — `DimonPrograms/dimonprograms-apps` (repo-tree, MIT)
+- **Dimon Car Vitals** — `DimonPrograms/dimonprograms-apps` (repo-tree, MIT)
+- **Dimon Doom** — `DimonPrograms/dimonprograms-apps` (repo-tree, MIT)
+- **Dimon Draggy** — `DimonPrograms/dimonprograms-apps` (repo-tree, MIT)
+- **Dimon Dtc Scanner** — `DimonPrograms/dimonprograms-apps` (repo-tree, MIT)
+- **Dimon Dyno** — `DimonPrograms/dimonprograms-apps` (repo-tree, MIT)
+- **Dimon Edrive** — `DimonPrograms/dimonprograms-apps` (repo-tree, MIT)
+- **Dimon Gforce** — `DimonPrograms/dimonprograms-apps` (repo-tree, MIT)
+- **Dimon Live Adjustments** — `DimonPrograms/dimonprograms-apps` (repo-tree, MIT)
+- **Dimon Live Data** — `DimonPrograms/dimonprograms-apps` (repo-tree, MIT)
+- **Dimon Redline** — `DimonPrograms/dimonprograms-apps` (repo-tree, MIT)
+- **Dimon Service** — `DimonPrograms/dimonprograms-apps` (repo-tree, MIT)
+- **Dimon Track Mode** — `DimonPrograms/dimonprograms-apps` (repo-tree, MIT)
+- **Dimon Warmup** — `DimonPrograms/dimonprograms-apps` (repo-tree, MIT)
+- **Dimon Zf8Hp** — `DimonPrograms/dimonprograms-apps` (repo-tree, MIT)
+- **Parked Games** — `MaxxxFoka/IDRIVE7GAMES` (repo-tree, MIT)
+- **Aurelm Speed Camera Warning** — `DarkMuse1/idrive7-apps-ru` (repo-tree, MIT)
+- **Mgu Unified** — `DarkMuse1/idrive7-apps-ru` (repo-tree, MIT)
+- **Oap-Driverecorder-Next** — `DarkMuse1/idrive7-apps-ru` (repo-tree, MIT)
+- **Perea Cluster Themes** — `alexpereap/pereaperformance-idrive7-apps` (repo-tree, MIT)
+- **Perea Mhd Flex** — `alexpereap/pereaperformance-idrive7-apps` (repo-tree, MIT)
+- **Robertn Store** — `kern4466/mgu-store-ua` (repo-tree, GPL-3.0)
+- **Waze-On-Cluster** — `kern4466/mgu-store-ua` (repo-tree, GPL-3.0)
 
 ## Правила базы
 

@@ -1,0 +1,44 @@
+{
+  "id": "jap-ridetube-d",
+  "title": "MGU Video service",
+  "kind": "app",
+  "repo": "istt1899/x3",
+  "path": null,
+  "layout": "catalog",
+  "channel": "main",
+  "version": "0.4.7",
+  "artifact": {
+    "name": "jap-ridetube-d@0.4.7.tgz",
+    "size": 10695578,
+    "sha256": "298ffc2a0aedff378509a2e449af7de5d72d70b645018a023d8cb760ebd77c97",
+    "url": "https://github.com/istt1899/x3/releases/download/media-preview-0.4.7/jap-ridetube-d@0.4.7.tgz"
+  },
+  "category": "other",
+  "license": "не указана",
+  "requires": [],
+  "mguHmi": [
+    "ID7"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "unknown",
+  "testedOn": null,
+  "description_ru": "",
+  "unique_ru": "",
+  "limits_ru": "",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/istt1899/x3"
+  },
+  "upstream": {
+    "stars": 3,
+    "pushed_at": "2026-11-29",
+    "archived": false,
+    "license": null
+  },
+  "checked_at": "2026-12-03"
+}

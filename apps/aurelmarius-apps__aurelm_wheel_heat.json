@@ -1,0 +1,37 @@
+{
+  "id": "aurelm_wheel_heat",
+  "title": "Aurelm Wheel Heat",
+  "kind": "app",
+  "repo": "aurelmarius/bmw-apps",
+  "path": "apps/aurelm_wheel_heat",
+  "layout": "repo-tree",
+  "channel": "main",
+  "category": "other",
+  "license": "не указана",
+  "requires": [],
+  "mguHmi": [
+    "ID7"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "unknown",
+  "testedOn": null,
+  "description_ru": "",
+  "unique_ru": "",
+  "limits_ru": "",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/aurelmarius/bmw-apps"
+  },
+  "upstream": {
+    "stars": 35,
+    "pushed_at": "2026-11-22",
+    "archived": false,
+    "license": null
+  },
+  "checked_at": "2026-12-03"
+}

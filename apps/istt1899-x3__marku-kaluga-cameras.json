@@ -1,0 +1,44 @@
+{
+  "id": "marku-kaluga-cameras",
+  "title": "Сервис камер Атлас",
+  "kind": "app",
+  "repo": "istt1899/x3",
+  "path": null,
+  "layout": "catalog",
+  "channel": "main",
+  "version": "0.13.10",
+  "artifact": {
+    "name": "marku-kaluga-cameras@0.13.10.tgz",
+    "size": 1847969,
+    "sha256": "a3d6c47ff7b5d06de75d2d2bef8473c4f1e50087567efccdd91e580a7230b491",
+    "url": "https://raw.githubusercontent.com/istt1899/x3/97778f7a6aa14a0dc68da306590478cc57d71770/marku-kaluga-cameras%400.13.10.tgz"
+  },
+  "category": "other",
+  "license": "не указана",
+  "requires": [],
+  "mguHmi": [
+    "ID7"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "unknown",
+  "testedOn": null,
+  "description_ru": "",
+  "unique_ru": "",
+  "limits_ru": "",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/istt1899/x3"
+  },
+  "upstream": {
+    "stars": 3,
+    "pushed_at": "2026-11-29",
+    "archived": false,
+    "license": null
+  },
+  "checked_at": "2026-12-03"
+}

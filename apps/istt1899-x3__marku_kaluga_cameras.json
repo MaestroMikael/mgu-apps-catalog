@@ -1,0 +1,44 @@
+{
+  "id": "marku_kaluga_cameras",
+  "title": "Яндекс Стрелка",
+  "kind": "app",
+  "repo": "istt1899/x3",
+  "path": null,
+  "layout": "catalog",
+  "channel": "main",
+  "version": "0.13.12",
+  "artifact": {
+    "name": "marku_kaluga_cameras@0.13.12.tgz",
+    "size": 920571,
+    "sha256": "5b153a412f1f4de55c9c3d6b202e482bfdc82cf62864bc16dac4eae4eea85392",
+    "url": "https://raw.githubusercontent.com/istt1899/x3/9779ca5b91409b543bfd2625d978378e452a9334/marku_kaluga_cameras%400.13.12.tgz"
+  },
+  "category": "other",
+  "license": "не указана",
+  "requires": [],
+  "mguHmi": [
+    "ID7"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "unknown",
+  "testedOn": null,
+  "description_ru": "",
+  "unique_ru": "",
+  "limits_ru": "",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/istt1899/x3"
+  },
+  "upstream": {
+    "stars": 3,
+    "pushed_at": "2026-11-29",
+    "archived": false,
+    "license": null
+  },
+  "checked_at": "2026-12-03"
+}

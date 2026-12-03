@@ -1,0 +1,37 @@
+{
+  "id": "vlad-carplay-mirror",
+  "title": "Vlad-Carplay-Mirror",
+  "kind": "app",
+  "repo": "Impossible43/vlad-mgu-apps",
+  "path": "tools/vlad-carplay-mirror",
+  "layout": "repo-tree",
+  "channel": "main",
+  "category": "other",
+  "license": "не указана",
+  "requires": [],
+  "mguHmi": [
+    "ID7"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "unknown",
+  "testedOn": null,
+  "description_ru": "",
+  "unique_ru": "",
+  "limits_ru": "",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/Impossible43/vlad-mgu-apps"
+  },
+  "upstream": {
+    "stars": 2,
+    "pushed_at": "2026-11-04",
+    "archived": false,
+    "license": null
+  },
+  "checked_at": "2026-12-03"
+}

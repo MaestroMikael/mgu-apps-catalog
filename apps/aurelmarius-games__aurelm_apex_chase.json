@@ -1,0 +1,37 @@
+{
+  "id": "aurelm_apex_chase",
+  "title": "Aurelm Apex Chase",
+  "kind": "app",
+  "repo": "aurelmarius/bmw-games",
+  "path": "apps/aurelm_apex_chase",
+  "layout": "repo-tree",
+  "channel": "main",
+  "category": "other",
+  "license": "не указана",
+  "requires": [],
+  "mguHmi": [
+    "ID7"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "unknown",
+  "testedOn": null,
+  "description_ru": "",
+  "unique_ru": "",
+  "limits_ru": "",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/aurelmarius/bmw-games"
+  },
+  "upstream": {
+    "stars": 34,
+    "pushed_at": "2026-11-08",
+    "archived": false,
+    "license": null
+  },
+  "checked_at": "2026-12-03"
+}

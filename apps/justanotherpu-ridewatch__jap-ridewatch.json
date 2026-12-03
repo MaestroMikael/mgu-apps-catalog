@@ -1,0 +1,44 @@
+{
+  "id": "jap-ridewatch",
+  "title": "RideWatch service",
+  "kind": "app",
+  "repo": "JustAnotherPU/ridewatch",
+  "path": null,
+  "layout": "releases",
+  "channel": "catalog",
+  "version": "0.3.2",
+  "artifact": {
+    "name": "jap-ridewatch@0.3.2.tgz",
+    "size": 387348,
+    "sha256": "be1111a4ade9e183d2b8e5221f84fb49d24e8aa49ecc56eb0a687dcb0a531515",
+    "url": "https://github.com/JustAnotherPU/ridewatch/releases/download/catalog/jap-ridewatch@0.3.2.tgz"
+  },
+  "category": "other",
+  "license": "GPL-3.0",
+  "requires": [],
+  "mguHmi": [
+    "ID7"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "unknown",
+  "testedOn": null,
+  "description_ru": "",
+  "unique_ru": "",
+  "limits_ru": "",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/JustAnotherPU/ridewatch"
+  },
+  "upstream": {
+    "stars": 6,
+    "pushed_at": "2026-11-26",
+    "archived": false,
+    "license": "GPL-3.0"
+  },
+  "checked_at": "2026-12-03"
+}

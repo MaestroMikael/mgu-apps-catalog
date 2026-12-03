@@ -1,0 +1,44 @@
+{
+  "id": "marku_kaluga_cameras",
+  "title": "Waze Стрелка",
+  "kind": "app",
+  "repo": "istt1899/bmw-kaluga-cameras",
+  "path": null,
+  "layout": "catalog",
+  "channel": "main",
+  "version": "0.8.0",
+  "artifact": {
+    "name": "marku_kaluga_cameras@0.8.0.tgz",
+    "size": 135310,
+    "sha256": "cc5f3b4d3f5910fe9be58a5c9b7382925e053cde20591e82c730dad2192fd759",
+    "url": "https://raw.githubusercontent.com/istt1899/bmw-kaluga-cameras/fab6a5d5af34af6b815bf84107e06eaedba9b877/marku_kaluga_cameras%400.8.0.tgz"
+  },
+  "category": "other",
+  "license": "GPL-3.0",
+  "requires": [],
+  "mguHmi": [
+    "ID7"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "unknown",
+  "testedOn": null,
+  "description_ru": "",
+  "unique_ru": "",
+  "limits_ru": "",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/istt1899/bmw-kaluga-cameras"
+  },
+  "upstream": {
+    "stars": 5,
+    "pushed_at": "2026-11-09",
+    "archived": false,
+    "license": "GPL-3.0"
+  },
+  "checked_at": "2026-12-03"
+}

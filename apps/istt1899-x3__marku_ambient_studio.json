@@ -1,0 +1,44 @@
+{
+  "id": "marku_ambient_studio",
+  "title": "Студия света",
+  "kind": "app",
+  "repo": "istt1899/x3",
+  "path": null,
+  "layout": "catalog",
+  "channel": "main",
+  "version": "1.0.6",
+  "artifact": {
+    "name": "marku_ambient_studio@1.0.6.tgz",
+    "size": 1147876,
+    "sha256": "01cff6218706894f7519c74a3446a2fc08db7e4e190db570cd1e86620d3cb6c6",
+    "url": "https://github.com/istt1899/x3/releases/download/catalog/marku_ambient_studio%401.0.6.tgz"
+  },
+  "category": "other",
+  "license": "не указана",
+  "requires": [],
+  "mguHmi": [
+    "ID7"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "unknown",
+  "testedOn": null,
+  "description_ru": "",
+  "unique_ru": "",
+  "limits_ru": "",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/istt1899/x3"
+  },
+  "upstream": {
+    "stars": 3,
+    "pushed_at": "2026-11-29",
+    "archived": false,
+    "license": null
+  },
+  "checked_at": "2026-12-03"
+}

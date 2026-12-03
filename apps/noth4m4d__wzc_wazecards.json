@@ -1,0 +1,44 @@
+{
+  "id": "wzc_wazecards",
+  "title": "Waze Cards",
+  "kind": "app",
+  "repo": "noth4m4d/mgu-hamadstools",
+  "path": null,
+  "layout": "releases",
+  "channel": "catalog",
+  "version": "1.0.1",
+  "artifact": {
+    "name": "wzc_wazecards@1.0.1.tgz",
+    "size": 801428,
+    "sha256": "88c2db9b826fa0cdfe75db67708fef18a78e658e70f422ae69aaeff05f3440d5",
+    "url": "https://api.github.com/repos/noth4m4d/mgu-hamadstools/releases/assets/711907511"
+  },
+  "category": "other",
+  "license": "GPL-3.0",
+  "requires": [],
+  "mguHmi": [
+    "ID7"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "unknown",
+  "testedOn": null,
+  "description_ru": "",
+  "unique_ru": "",
+  "limits_ru": "",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/noth4m4d/mgu-hamadstools"
+  },
+  "upstream": {
+    "stars": 11,
+    "pushed_at": "2026-11-05",
+    "archived": false,
+    "license": "GPL-3.0"
+  },
+  "checked_at": "2026-12-03"
+}

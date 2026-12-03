@@ -1,0 +1,44 @@
+{
+  "id": "jap-moonride",
+  "title": "Moonride streaming service",
+  "kind": "app",
+  "repo": "JustAnotherPU/moonride",
+  "path": null,
+  "layout": "releases",
+  "channel": "catalog",
+  "version": "0.3.4",
+  "artifact": {
+    "name": "jap-moonride@0.3.4.tgz",
+    "size": 588700,
+    "sha256": "ef426b9b367c170becf76899306d584d899e34be4ef879aee71de04898dd24fb",
+    "url": "https://github.com/JustAnotherPU/moonride/releases/download/catalog/jap-moonride@0.3.4.tgz"
+  },
+  "category": "other",
+  "license": "GPL-3.0",
+  "requires": [],
+  "mguHmi": [
+    "ID7"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "unknown",
+  "testedOn": null,
+  "description_ru": "",
+  "unique_ru": "",
+  "limits_ru": "",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/JustAnotherPU/moonride"
+  },
+  "upstream": {
+    "stars": 9,
+    "pushed_at": "2026-11-26",
+    "archived": false,
+    "license": "GPL-3.0"
+  },
+  "checked_at": "2026-12-03"
+}

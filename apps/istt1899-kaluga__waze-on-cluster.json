@@ -1,0 +1,44 @@
+{
+  "id": "waze-on-cluster",
+  "title": "Waze on cluster",
+  "kind": "app",
+  "repo": "istt1899/bmw-kaluga-cameras",
+  "path": null,
+  "layout": "catalog",
+  "channel": "main",
+  "version": "0.9.0",
+  "artifact": {
+    "name": "waze-on-cluster@0.9.0.tgz",
+    "size": 2183446,
+    "sha256": "8403fffc1c842cd228602c19ebd3481eb55b5f85ecf919b3534e3a213b325c4c",
+    "url": "https://github.com/robertnisipeanu/idrive-apps/releases/download/waze-on-cluster%400.9.0/waze-on-cluster%400.9.0.tgz"
+  },
+  "category": "other",
+  "license": "GPL-3.0",
+  "requires": [],
+  "mguHmi": [
+    "ID7"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "unknown",
+  "testedOn": null,
+  "description_ru": "",
+  "unique_ru": "",
+  "limits_ru": "",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/istt1899/bmw-kaluga-cameras"
+  },
+  "upstream": {
+    "stars": 5,
+    "pushed_at": "2026-11-09",
+    "archived": false,
+    "license": "GPL-3.0"
+  },
+  "checked_at": "2026-12-03"
+}

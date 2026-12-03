@@ -1,0 +1,44 @@
+{
+  "id": "drake1804_checks",
+  "title": "YouTube Checks",
+  "kind": "app",
+  "repo": "Drake1804/bube-releases",
+  "path": null,
+  "layout": "releases",
+  "channel": "catalog",
+  "version": "0.1.0",
+  "artifact": {
+    "name": "drake1804_checks@0.1.0.tgz",
+    "size": 295141,
+    "sha256": "9d6a19dd3a7bcaccf74c607f6216c3546f9d054e686bd6383a5c27e967f85ba5",
+    "url": "https://github.com/Drake1804/bube-releases/releases/download/catalog/drake1804_checks@0.1.0.tgz"
+  },
+  "category": "other",
+  "license": "GPL-3.0",
+  "requires": [],
+  "mguHmi": [
+    "ID7"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "unknown",
+  "testedOn": null,
+  "description_ru": "",
+  "unique_ru": "",
+  "limits_ru": "",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/Drake1804/bube-releases"
+  },
+  "upstream": {
+    "stars": 9,
+    "pushed_at": "2026-11-03",
+    "archived": false,
+    "license": "GPL-3.0"
+  },
+  "checked_at": "2026-12-03"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "jap-node22",
+  "title": "Node.js 22",
+  "kind": "app",
+  "repo": "JustAnotherPU/mgu-apps",
+  "path": null,
+  "layout": "releases",
+  "channel": "catalog",
+  "version": "22.23.4",
+  "artifact": {
+    "name": "jap-node22@22.23.4.tgz",
+    "size": 49203293,
+    "sha256": "c62a8e2a3803b858b4d1020cb19746c8bd9ae8b753145f80c5adf7d781692743",
+    "url": "https://github.com/JustAnotherPU/mgu-apps/releases/download/catalog/jap-node22@22.23.4.tgz"
+  },
+  "category": "other",
+  "license": "MIT",
+  "requires": [],
+  "mguHmi": [
+    "ID7"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "unknown",
+  "testedOn": null,
+  "description_ru": "",
+  "unique_ru": "",
+  "limits_ru": "",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/JustAnotherPU/mgu-apps"
+  },
+  "upstream": {
+    "stars": 14,
+    "pushed_at": "2026-11-26",
+    "archived": false,
+    "license": "MIT"
+  },
+  "checked_at": "2026-12-03"
+}
