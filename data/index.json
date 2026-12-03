@@ -259,21 +259,21 @@
  },
  {
   "id": "adam_mtrack",
-  "title": "Adam Mtrack",
-  "category": "performance",
-  "manual": false
+  "title": "M Track Cluster",
+  "category": "cluster",
+  "manual": true
  },
  {
   "id": "adam_shiftlights",
-  "title": "Adam Shiftlights",
+  "title": "Shift Lights (adam)",
   "category": "cluster",
-  "manual": false
+  "manual": true
  },
  {
   "id": "adam_vitals",
-  "title": "Adam Vitals",
-  "category": "performance",
-  "manual": false
+  "title": "Engine Vitals",
+  "category": "data",
+  "manual": true
  },
  {
   "id": "jap-node22",
@@ -289,9 +289,9 @@
  },
  {
   "id": "jap_ridetube",
-  "title": "Jap Ridetube",
+  "title": "RideTube",
   "category": "fun",
-  "manual": false
+  "manual": true
  },
  {
   "id": "aurelm_engine_care",
@@ -399,43 +399,43 @@
   "id": "cluster_lyrics",
   "title": "Cluster Lyrics",
   "category": "cluster",
-  "manual": false
+  "manual": true
  },
  {
   "id": "custom_cluster",
   "title": "Custom Cluster",
   "category": "cluster",
-  "manual": false
+  "manual": true
  },
  {
   "id": "dpf_monitor",
   "title": "DPF Monitor",
   "category": "diagnostics",
-  "manual": false
+  "manual": true
  },
  {
   "id": "eco_coach",
   "title": "Eco Coach",
-  "category": "other",
-  "manual": false
+  "category": "data",
+  "manual": true
  },
  {
   "id": "equalizer",
-  "title": "Equalizer DSP (experimental)",
+  "title": "Equalizer DSP",
   "category": "system",
-  "manual": false
+  "manual": true
  },
  {
   "id": "g21_ambient",
   "title": "G21 Ambient",
   "category": "comfort",
-  "manual": false
+  "manual": true
  },
  {
   "id": "g21_wheelheat",
   "title": "G21 Heating Comfort",
   "category": "comfort",
-  "manual": false
+  "manual": true
  },
  {
   "id": "gif_home",
@@ -519,19 +519,19 @@
   "id": "mgu_gamestation",
   "title": "MGU GameStation",
   "category": "fun",
-  "manual": false
+  "manual": true
  },
  {
   "id": "mgu_phone_terminal",
   "title": "Phone Terminal",
   "category": "system",
-  "manual": false
+  "manual": true
  },
  {
   "id": "mgu_video_hub",
   "title": "MGU Video Hub",
   "category": "fun",
-  "manual": false
+  "manual": true
  },
  {
   "id": "benspa_vitals",
@@ -561,31 +561,31 @@
   "id": "gear_cluster",
   "title": "Gear Cluster",
   "category": "cluster",
-  "manual": false
+  "manual": true
  },
  {
   "id": "kxrxh_doodle_jump",
   "title": "Doodle Jump",
   "category": "fun",
-  "manual": false
+  "manual": true
  },
  {
   "id": "iabadia_m_arcade",
   "title": "M Arcade",
   "category": "fun",
-  "manual": false
+  "manual": true
  },
  {
   "id": "dk_backgammon",
   "title": "Нарды",
   "category": "fun",
-  "manual": false
+  "manual": true
  },
  {
   "id": "dk_tetris",
   "title": "Тетрис",
   "category": "fun",
-  "manual": false
+  "manual": true
  },
  {
   "id": "cluster_metrics",
@@ -595,9 +595,9 @@
  },
  {
   "id": "mgu_browser",
-  "title": "Mgu Browser",
+  "title": "MGU Browser",
   "category": "system",
-  "manual": false
+  "manual": true
  },
  {
   "id": "vlad-carplay-mirror",
@@ -711,7 +711,7 @@
   "id": "parked_games",
   "title": "Parked Games",
   "category": "fun",
-  "manual": false
+  "manual": true
  },
  {
   "id": "aurelm_speed_camera_warning",
@@ -751,9 +751,9 @@
  },
  {
   "id": "waze-on-cluster",
-  "title": "Waze-On-Cluster",
+  "title": "Waze on cluster (служба)",
   "category": "cluster",
-  "manual": false
+  "manual": true
  },
  {
   "id": "jap-tailscale",
@@ -787,9 +787,9 @@
  },
  {
   "id": "jap_cams",
-  "title": "Jap Cams",
+  "title": "RideWatch",
   "category": "system",
-  "manual": false
+  "manual": true
  },
  {
   "id": "jap_ridewatch",
@@ -807,7 +807,7 @@
   "id": "jap_moonride",
   "title": "Moonride",
   "category": "fun",
-  "manual": false
+  "manual": true
  },
  {
   "id": "jap-waze-on-cluster",
@@ -819,13 +819,13 @@
   "id": "jap_waze_cluster",
   "title": "Waze HUD",
   "category": "cluster",
-  "manual": false
+  "manual": true
  },
  {
   "id": "vizualyse-steam",
-  "title": "Vizualyse-Steam",
+  "title": "Vizualyse Steam",
   "category": "fun",
-  "manual": false
+  "manual": true
  },
  {
   "id": "airplay-rx",
@@ -879,25 +879,25 @@
   "id": "exhaust_flap",
   "title": "Exhaust Flap",
   "category": "performance",
-  "manual": false
+  "manual": true
  },
  {
   "id": "gentleman",
   "title": "Gentleman",
   "category": "comfort",
-  "manual": false
+  "manual": true
  },
  {
   "id": "shift_lights",
   "title": "Shift Lights",
   "category": "cluster",
-  "manual": false
+  "manual": true
  },
  {
   "id": "marku-home-bridge",
   "title": "X3 Home bridge",
   "category": "system",
-  "manual": false
+  "manual": true
  },
  {
   "id": "marku-kaluga-cameras",
@@ -909,60 +909,60 @@
   "id": "marku_ambient_studio",
   "title": "Студия света",
   "category": "comfort",
-  "manual": false
+  "manual": true
  },
  {
   "id": "marku_daily_hud",
   "title": "Только важное",
   "category": "cluster",
-  "manual": false
+  "manual": true
  },
  {
   "id": "marku_kaluga_cameras",
   "title": "Яндекс Стрелка",
   "category": "system",
-  "manual": false
+  "manual": true
  },
  {
   "id": "marku_rutube",
   "title": "RUTUBE",
   "category": "fun",
-  "manual": false
+  "manual": true
  },
  {
   "id": "marku_vk_video",
   "title": "VK Видео",
   "category": "fun",
-  "manual": false
+  "manual": true
  },
  {
   "id": "marku_x3_coding",
   "title": "Bimmer Code",
   "category": "other",
-  "manual": false
+  "manual": true
  },
  {
   "id": "marku_x3_health",
   "title": "Здоровье X3",
   "category": "diagnostics",
-  "manual": false
+  "manual": true
  },
  {
   "id": "marku_x3_home",
   "title": "X3 ↔ Дом",
   "category": "other",
-  "manual": false
+  "manual": true
  },
  {
   "id": "marku_x3_trips",
   "title": "Поездки и расходы",
-  "category": "other",
-  "manual": false
+  "category": "data",
+  "manual": true
  },
  {
   "id": "marku_x3_warm",
   "title": "Тёплый старт",
   "category": "diagnostics",
-  "manual": false
+  "manual": true
  }
 ]

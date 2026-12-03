@@ -16,31 +16,32 @@
 
 | Приложение | Что делает | HMI | Статус | Лицензия |
 |---|---|---|---|---|
-| [Adam Shiftlights](https://github.com/pinguinooo/idrive7-apps) | Adam Shiftlights | ID7 | не проверено | MIT |
 | [Aref HUD](https://github.com/arefahmad/idrive7-apps) | Свои показания на лобовом стекле из набора arefahmad. | ID7 | не проверено | MIT |
 | [Cluster Centre](https://github.com/eroobeeroo/idrive7-cluster-info) | Штатная приборка остаётся, но её центр занимают страницы живых данных: температуры, топливо и наддув, прогрев, турбо-кулдаун, eDrive, таймер 0–100 и свои страницы. | ID7 | проверено на машине | PolyForm NC |
 | [Cluster Info](https://github.com/eroobeeroo/idrive7-cluster-info) | Небольшая панель до трёх живых значений поверх карты Waze в приборке или на HUD, плюс стрелки поворотников на HUD. | ID7 | проверено на машине | PolyForm NC |
 | [Cluster Layouts](https://github.com/eroobeeroo/idrive7-cluster-info) | Своя раскладка на всю приборку: восемь вариантов, каждый в трёх наборах цветов и с тремя вариантами центра — показания, Waze поверх или штатный вид. | ID7 | проверено на машине | PolyForm NC |
-| [Cluster Lyrics](https://github.com/NamelsMissing/mgu-apps) | Cluster Lyrics | ID7 | не проверено | GPL-3.0 |
+| [Cluster Lyrics](https://github.com/NamelsMissing/mgu-apps) | Текст играющей песни на приборке и в HUD. | ID7 | не проверено | GPL-3.0 |
 | [Cluster Metrics](https://github.com/chyiz/mgu-apps) | «Stock+» для приборки и HUD: штатные шкалы, карта и HUD остаются, но добавляются расход и живая мощность под скоростью, передача рядом с D, реальное торможение колодками (отдельно от рекуперации), температуры по углам. | ID7 | проверено на машине | GPL-3.0 |
 | [Cluster Themes](https://github.com/bimmer-lab/apps) | Полностью перерисовывает приборку: 13 тем — GT3, M, M view, Sport, Vector, Minimal, Track, Drag (0–100), Rally (G-метр), Retro 80s, Cruise, Dyno, Ribbon. Тема может следовать за кнопками SPORT / COMFORT / ECO PRO. | ID7 | проверено на машине | MIT |
 | [Cluster Themes (Perea)](https://github.com/alexpereap/pereaperformance-idrive7-apps) | Темы приборки bimmer-lab с исправлением установки: та же GT3/M/Sport и остальные, плюс правка HmiMediaState на HMI_CID. | ID7 | не проверено | MIT |
-| [Custom Cluster](https://github.com/NamelsMissing/mgu-apps) | Custom Cluster | ID7 | не проверено | GPL-3.0 |
+| [Custom Cluster](https://github.com/NamelsMissing/mgu-apps) | Своя приборка из набора NamelsMissing: собственные раскладки и виджеты. | ID7 | не проверено | GPL-3.0 |
 | [ETA Bar](https://github.com/arefahmad/idrive7-apps) | Время прибытия, остаток времени и дистанция из Apple Maps на нижней полосе приборки во время маршрута в CarPlay. | ID7 | не проверено | MIT |
-| [Gear Cluster](https://github.com/sergshamiryan/mgu-gear-cluster) | Gear Cluster | ID7 | не проверено | не указана |
+| [Gear Cluster](https://github.com/sergshamiryan/mgu-gear-cluster) | Показывает передачу D1–D8 на приборке. | ID7 | не проверено | не указана |
 | [HUD Widgets](https://github.com/bimmer-lab/apps) | Свои показания на лобовом стекле: передача, лампы переключения, наддув, температуры масла, ОЖ и впуска, G-метр и поездка — десять раскладок в Classic, M и Night. | ID7 | проверено на машине | MIT |
+| [M Track Cluster](https://github.com/pinguinooo/idrive7-apps) | Крышка приборки в стиле M Track на Sport+: тахометр с брекетами, передача, боковые панели, лампы переключения. | ID7 | не проверено | MIT |
 | [Maps on cluster](https://github.com/robertnisipeanu/idrive-apps) | Показывает карту CarPlay или Android Auto на приборной панели, по желанию — и на HUD. На поддерживаемых машинах включается сам после установки и перезагрузки головы. | ID7 | проверено на машине | GPL-3.0 |
 | [MX Classic Cluster](https://github.com/cruzen991/Cluster) | Классические круглые шкалы поверх штатных: спидометр, тахометр с наддувом и температурой масла, окно передачи, три стиля и лампы переключения. | ID7 | не проверено | не указана |
 | [Redline](https://github.com/cauliflowermossgrape/idrive7-apps) | Полноэкранный тахометр с лампами переключения, передачей, оценкой переключений и защитой от раскрутки на холодном моторе; HUD от @biscotit. | ID7/ID8 | проверено на машине | MIT |
-| [Shift Lights](https://github.com/evangoyuk/mgu-store-apps) | Shift Lights | ID7 | не проверено | MIT |
+| [Shift Lights](https://github.com/evangoyuk/mgu-store-apps) | Лампы переключения на приборке и HUD с настраиваемым порогом. | ID7 | не проверено | MIT |
+| [Shift Lights (adam)](https://github.com/pinguinooo/idrive7-apps) | Лампы переключения на приборке и HUD с порогами по режимам движения и защитой холодного мотора. | ID7 | не проверено | MIT |
 | [Speed Limit](https://github.com/hexlay/idrive7-custom-apps) | Знак ограничения скорости на лобовом стекле и на приборке — по офлайн-карте OpenStreetMap, без интернета и без карт BMW. | ID7 | только стенд/эмулятор | GPL-3.0 |
 | [Turn View](https://github.com/IterioDev/car-apps) | Камера переднего вида в приборке, плюс карточка поворота и синие шевроны у поворота — из BMW-навигации, CarPlay или Android Auto. Камера показывается и без маршрута. | ID7/ID8 | проверено на машине | PolyForm Strict |
 | [Waze Cards](https://github.com/noth4m4d/mgu-hamadstools) | Waze Cards | ID7 | не проверено | GPL-3.0 |
 | [Waze Cards service](https://github.com/noth4m4d/mgu-hamadstools) | Waze Cards service | ID7 | не проверено | GPL-3.0 |
-| [Waze HUD](https://github.com/JustAnotherPU/waze-hud) | Waze HUD | ID7 | не проверено | GPL-3.0 |
+| [Waze HUD](https://github.com/JustAnotherPU/waze-hud) | Стрелки Waze и карта на HUD и приборке от JustAnotherPU. | ID7 | не проверено | GPL-3.0 |
 | [Waze HUD on cluster](https://github.com/JustAnotherPU/waze-hud) | Waze HUD on cluster | ID7 | не проверено | GPL-3.0 |
-| [Waze-On-Cluster](https://github.com/kern4466/mgu-store-ua) | Waze-On-Cluster | ID7 | не проверено | GPL-3.0 |
-| [Только важное](https://github.com/istt1899/x3) | Только важное | ID7 | не проверено | не указана |
+| [Waze on cluster (служба)](https://github.com/kern4466/mgu-store-ua) | Фоновый демон, который держит карту CarPlay/AA на приборке: его запускает приложение Maps on cluster. | ID7 | не проверено | GPL-3.0 |
+| [Только важное](https://github.com/istt1899/x3) | Минималистичный HUD: на лобовом остаётся только то, что нужно в дороге. | ID7 | не проверено | не указана |
 
 ## Диагностика и сервис
 
@@ -51,7 +52,7 @@
 | [Car Care](https://github.com/arefahmad/idrive7-apps) | Свои интервалы ТО по одометру машины: масло каждые 5 000 км, свечи, катушки, жидкости, фильтры — отдельно от штатного CBS. | ID7 | только стенд/эмулятор | MIT |
 | [Dimon Dtc Scanner](https://github.com/DimonPrograms/dimonprograms-apps) | Dimon Dtc Scanner | ID7 | не проверено | MIT |
 | [Dimon Warmup](https://github.com/DimonPrograms/dimonprograms-apps) | Dimon Warmup | ID7 | не проверено | MIT |
-| [DPF Monitor](https://github.com/NamelsMissing/mgu-apps) | DPF Monitor | ID7 | не проверено | GPL-3.0 |
+| [DPF Monitor](https://github.com/NamelsMissing/mgu-apps) | Сажевый фильтр дизеля: загрузка сажи, регенерации, интервалы и история, плюс живые данные по регенерации. | ID7 | не проверено | GPL-3.0 |
 | [F44 Traffic Diag](https://github.com/benspa900/mon-vitals-idrive7) | F44 Traffic Diag | ID7 | не проверено | MIT |
 | [Fault Scanner](https://github.com/cauliflowermossgrape/idrive7-apps) | Читает и стирает память ошибок во всех блоках управления машины, показывает активные сообщения Check Control. | ID7/ID8 | проверено на машине | MIT |
 | [Fault Watch](https://github.com/arefahmad/idrive7-apps) | Фоновые сканирования памяти ошибок и таймлайн изменений: какая ошибка появилась, на какой скорости, передаче, оборотах и температуре. | ID7 | не проверено | MIT |
@@ -62,15 +63,13 @@
 | [Service](https://github.com/cauliflowermossgrape/idrive7-apps) | Сервисные интервалы из приборки: масло, тормоза, тормозная жидкость, vehicle check, инспекции — остаток по километрам и дате; сброс тормозной жидкости и vehicle check. | ID7 | не проверено | MIT |
 | [Tire Setup](https://github.com/arefahmad/idrive7-apps) | Монитор давления в шинах человеческим языком: почему не проходит автодетект, список колёс, последний сброс, плюс действия шинного меню iDrive. | ID7 | не проверено | MIT |
 | [Warm-Up](https://github.com/cauliflowermossgrape/idrive7-apps) | Калькулятор прогрева: время до «готов», безопасный лимит оборотов, турбо-кулдаун и счётчик холодных пусков. | ID7 | не проверено | MIT |
-| [Здоровье X3](https://github.com/istt1899/x3) | Здоровье X3 | ID7 | не проверено | не указана |
-| [Тёплый старт](https://github.com/istt1899/x3) | Тёплый старт | ID7 | не проверено | не указана |
+| [Здоровье X3](https://github.com/istt1899/x3) | Сводка состояния машины из набора istt1899: ошибки, сервис, ключевые параметры. | ID7 | не проверено | не указана |
+| [Тёплый старт](https://github.com/istt1899/x3) | Подготовка машины к поездке: прогрев и климат по расписанию. | ID7 | не проверено | не указана |
 
 ## Замеры и телеметрия
 
 | Приложение | Что делает | HMI | Статус | Лицензия |
 |---|---|---|---|---|
-| [Adam Mtrack](https://github.com/pinguinooo/idrive7-apps) | Adam Mtrack | ID7 | не проверено | MIT |
-| [Adam Vitals](https://github.com/pinguinooo/idrive7-apps) | Adam Vitals | ID7 | не проверено | MIT |
 | [Aurelm Lap Record](https://github.com/aurelmarius/bmw-games) | Aurelm Lap Record | ID7 | не проверено | не указана |
 | [Aurelm Track Defender](https://github.com/aurelmarius/bmw-games) | Aurelm Track Defender | ID7 | не проверено | не указана |
 | [Brake Test](https://github.com/cauliflowermossgrape/idrive7-apps) | Тормозной путь 100–0 и 200–0, пиковое замедление и отслеживание фейдинга тормозов. | ID7 | проверено на машине | MIT |
@@ -84,7 +83,7 @@
 | [Drag Timer](https://github.com/cauliflowermossgrape/idrive7-apps) | Таймер 0–100, 100–200 и 1/4 мили с сохранением лучших результатов. | ID7 | проверено на машине | MIT |
 | [Drive Log](https://github.com/arefahmad/idrive7-apps) | Каждая поездка в фоне: дистанция, максимальная скорость, 0–60, пиковые g и температуры; калибруется по Dragy и потом считает 0–60 «как Dragy» без него. | ID7 | не проверено | MIT |
 | [Engine Config](https://github.com/cauliflowermossgrape/idrive7-apps) | Закрылок выпуска OEM / OPEN / CLOSE через штатную диагностику или по режиму движения; с BM3 или MHD — переключение карт, burbles, ASD и Max Cooling; экспериментально — отключение xDrive. | ID7 | проверено на машине | MIT |
-| [Exhaust Flap](https://github.com/evangoyuk/mgu-store-apps) | Exhaust Flap | ID7 | не проверено | MIT |
+| [Exhaust Flap](https://github.com/evangoyuk/mgu-store-apps) | Закрылок выпуска: открыть, закрыть, вернуть штатный режим. | ID7 | не проверено | MIT |
 | [G-Force](https://github.com/cauliflowermossgrape/idrive7-apps) | Круг трения с огибающей сцепления, пиковые g по направлениям и рекорды сессии. | ID7 | проверено на машине | MIT |
 | [Track Mode](https://github.com/DimonPrograms/dimonprograms-apps) | Лаптаймер: сектора, лучший круг и дельта к нему в реальном времени. | ID7 | не проверено | MIT |
 | [Virtual Dyno](https://github.com/cauliflowermossgrape/idrive7-apps) | Кривая мощности и момента по одному полному разгону, с сохранением и сравнением с прошлыми. | ID7 | проверено на машине | MIT |
@@ -94,13 +93,16 @@
 | Приложение | Что делает | HMI | Статус | Лицензия |
 |---|---|---|---|---|
 | [Benspa Vitals](https://github.com/benspa900/mon-vitals-idrive7) | Личная приборка на базе M Vitals: те же группы двигателя и температур, но со своими экранами и демо-данными. | ID7 | не проверено | MIT |
+| [Eco Coach](https://github.com/NamelsMissing/mgu-apps) | Тренажёр экономии: расход, советы по педали и оценка поездки. | ID7 | не проверено | GPL-3.0 |
 | [eDrive](https://github.com/cauliflowermossgrape/idrive7-apps) | Реальный электро-запас хода, мощность батареи, ячейки, климат, SOH и энергия ВВ-батареи, журнал зарядок, 12 В батарея и виджет; на 48 В мягком гибриде — его батарея и DC/DC. | ID7 | не проверено | MIT |
 | [eDrive Live](https://github.com/eroobeeroo/idrive7-apps) | Делится зарядом, мощностью и температурой ВВ-батареи с кластерными приложениями: из него Cluster Layouts и Cluster Centre берут данные гибрида. | ID7 | не проверено | PolyForm NC |
+| [Engine Vitals](https://github.com/pinguinooo/idrive7-apps) | Наддув, мощность, момент, передача и температуры с «перехватом» экрана до прогрева и вкладкой турбо-кулдауна. | ID7 | не проверено | MIT |
 | [Flex Fuel](https://github.com/alexpereap/pereaperformance-idrive7-apps) | Этанол в баке на MHD-прошитом DME: две шкалы — сколько этанола использует прошивка и что показывает датчик, плюс калькулятор смешивания под целевую долю. | ID7 | не проверено | MIT |
 | [Live Data](https://github.com/cauliflowermossgrape/idrive7-apps) | Read-only поток значений с машины и блоков, бортовой компьютер с расходом и стоимостью топлива, свои экраны приборов — один можно вывести виджетом. | ID7 | не проверено | MIT |
 | [M Vitals](https://github.com/cauliflowermossgrape/idrive7-apps) | Приборка на экране: двигатель, температуры, впуск, топливо, зажигание, шины и шасси — готовыми группами. | ID7 | не проверено | MIT |
 | [M-Copilot](https://github.com/hexlay/idrive7-custom-apps) | ИИ-штурман: отвечает на вопросы данными самой машины — живые значения, сообщения, сервисный лист, память ошибок с расшифровками BMW, быстрый опрос ЭБУ. | ID7 | не проверено | GPL-3.0 |
 | [Transmission Config](https://github.com/cauliflowermossgrape/idrive7-apps) | Экспериментальный монитор ZF 8HP: живые данные, адаптации заполнения пакетов, карты переключений и история температур. | ID7 | не проверено | MIT |
+| [Поездки и расходы](https://github.com/istt1899/x3) | Журнал поездок с расходом и стоимостью топлива. | ID7 | не проверено | не указана |
 
 ## Музыка, видео, игры
 
@@ -112,27 +114,27 @@
 | [Aurelm Solitaire](https://github.com/aurelmarius/bmw-games) | Aurelm Solitaire | ID7 | не проверено | не указана |
 | [Car Lyrics](https://github.com/arefahmad/idrive7-apps) | Полноэкранный синхронный текст песен для Apple Music через CarPlay, Bluetooth или USB, с обложкой альбома. | ID7 | не проверено | MIT |
 | [Dimon Doom](https://github.com/DimonPrograms/dimonprograms-apps) | Dimon Doom | ID7 | не проверено | MIT |
-| [Doodle Jump](https://github.com/kxrxh/doodle-jump-mgu) | Doodle Jump | ID7 | не проверено | MIT |
+| [Doodle Jump](https://github.com/kxrxh/doodle-jump-mgu) | Doodle Jump на экране головы. | ID7 | не проверено | MIT |
 | [Doom](https://github.com/cauliflowermossgrape/idrive7-apps) | Doom (Freedoom: Phase 1) на экране iDrive: меню со всеми настройками, игра на весь экран, управление контроллером, BACK — выход в меню с сохранением. | ID7/ID8 | проверено на машине | MIT |
 | [GameStation PCM Output](https://github.com/NamelsMissing/mgu-apps) | GameStation PCM Output | ID7 | не проверено | GPL-3.0 |
 | [GameStation Retro Cores](https://github.com/NamelsMissing/mgu-apps) | GameStation Retro Cores | ID7 | не проверено | GPL-3.0 |
-| [Jap Ridetube](https://github.com/pinguinooo/idrive7-apps) | Jap Ridetube | ID7 | не проверено | MIT |
 | [Light Show](https://github.com/eroobeeroo/idrive7-apps) | Проигрывает световые сцены наружными фарами и подсветкой через ламповые тесты блока кузова. | ID7 | не проверено | PolyForm NC |
-| [M Arcade](https://github.com/iAbadia/idrive-games) | M Arcade | ID7 | не проверено | GPL-3.0 |
-| [MGU GameStation](https://github.com/NamelsMissing/mgu-apps) | MGU GameStation | ID7 | не проверено | GPL-3.0 |
-| [MGU Video Hub](https://github.com/NamelsMissing/mgu-apps) | MGU Video Hub | ID7 | не проверено | GPL-3.0 |
-| [Moonride](https://github.com/JustAnotherPU/moonride) | Moonride | ID7 | не проверено | GPL-3.0 |
-| [Parked Games](https://github.com/MaxxxFoka/IDRIVE7GAMES) | Parked Games | ID7 | не проверено | MIT |
-| [RUTUBE](https://github.com/istt1899/x3) | RUTUBE | ID7 | не проверено | не указана |
+| [M Arcade](https://github.com/iAbadia/idrive-games) | Аркада под iDrive: 2048 с анимацией, сохранением и рекордами. | ID7 | не проверено | GPL-3.0 |
+| [MGU GameStation](https://github.com/NamelsMissing/mgu-apps) | Ретро-игровая станция: запуск эмуляторов на голове, управление штурвалом и геймпадом. | ID7 | не проверено | GPL-3.0 |
+| [MGU Video Hub](https://github.com/NamelsMissing/mgu-apps) | Видеохаб: локальные файлы и сетевые потоки на центральном экране. | ID7 | не проверено | GPL-3.0 |
+| [Moonride](https://github.com/JustAnotherPU/moonride) | Moonlight-стриминг игр с ПК на экран головы, со звуком машины и USB-геймпадами. | ID7 | не проверено | GPL-3.0 |
+| [Parked Games](https://github.com/MaxxxFoka/IDRIVE7GAMES) | Восемь игр в одном приложении: Lane Runner, Paddle Duel, Canyon Glide, Rev Keeper, Brick Breaker, Block Drop, Sketchpad и шахматы. | ID7 | не проверено | MIT |
+| [RideTube](https://github.com/pinguinooo/idrive7-apps) | Неофициальный YouTube-клиент: вход по TV-коду, подписки, Watch later; на ходу переключается в режим подкаста. | ID7 | не проверено | MIT |
+| [RUTUBE](https://github.com/istt1899/x3) | Клиент RUTUBE из набора istt1899 (X3). | ID7 | не проверено | не указана |
 | [Spotify](https://github.com/hexlay/idrive7-custom-apps) | Spotify Connect на центральном экране: паринг QR-кодом с телефона, очередь, лайки, переключение между устройствами Spotify. | ID7 | не проверено | GPL-3.0-or-later |
-| [Vizualyse-Steam](https://github.com/Vizualyse/idrive-apps) | Vizualyse-Steam | ID7 | не проверено | GPL-3.0 |
-| [VK Видео](https://github.com/istt1899/x3) | VK Видео | ID7 | не проверено | не указана |
+| [Vizualyse Steam](https://github.com/Vizualyse/idrive-apps) | Стриминг Steam-игр и трансляция телефона на приборку, HUD или центральный экран. | ID7 | не проверено | GPL-3.0 |
+| [VK Видео](https://github.com/istt1899/x3) | Клиент VK Видео из набора istt1899. | ID7 | не проверено | не указана |
 | [YouTube Checks](https://github.com/Drake1804/bube-releases) | YouTube Checks | ID7 | не проверено | GPL-3.0 |
 | [YouTube Checks helper](https://github.com/Drake1804/bube-releases) | YouTube Checks helper | ID7 | не проверено | GPL-3.0 |
 | [YouTube player](https://github.com/Drake1804/bube-releases) | YouTube player | ID7 | не проверено | GPL-3.0 |
 | [YouTube player](https://github.com/Drake1804/bube-releases) | Личный YouTube-плеер для головы: поиск и воспроизведение через свой сервис. | ID7 | не проверено | GPL-3.0 |
-| [Нарды](https://github.com/mistergahan/mgu-backgammon) | Нарды | ID7 | не проверено | GPL-3.0 |
-| [Тетрис](https://github.com/mistergahan/mgu-backgammon) | Тетрис | ID7 | не проверено | GPL-3.0 |
+| [Нарды](https://github.com/mistergahan/mgu-backgammon) | Длинные и короткие нарды: два игрока или против компьютера. | ID7 | не проверено | GPL-3.0 |
+| [Тетрис](https://github.com/mistergahan/mgu-backgammon) | Тетрис под штурвал iDrive. | ID7 | не проверено | GPL-3.0 |
 
 ## Комфорт и салон
 
@@ -141,13 +143,13 @@
 | [Ambient (aref)](https://github.com/arefahmad/idrive7-apps) | Подсветка салона из набора arefahmad: цвет и режимы. | ID7 | не проверено | MIT |
 | [Ambient config](https://github.com/cauliflowermossgrape/idrive7-apps) | Любой цвет подсветки салона, анимации и отдельный «вид» под каждый режим движения. | ID7 | не проверено | MIT |
 | [Aurelm Wheel Heat](https://github.com/aurelmarius/bmw-apps) | Aurelm Wheel Heat | ID7 | не проверено | не указана |
-| [G21 Ambient](https://github.com/NamelsMissing/mgu-apps) | G21 Ambient | ID7 | не проверено | GPL-3.0 |
-| [G21 Heating Comfort](https://github.com/NamelsMissing/mgu-apps) | G21 Heating Comfort | ID7 | не проверено | GPL-3.0 |
-| [Gentleman](https://github.com/evangoyuk/mgu-store-apps) | Gentleman | ID7 | не проверено | MIT |
+| [G21 Ambient](https://github.com/NamelsMissing/mgu-apps) | Подсветка салона для G21: цвет и режимы, привязанные к кузову. | ID7 | не проверено | GPL-3.0 |
+| [G21 Heating Comfort](https://github.com/NamelsMissing/mgu-apps) | Обогрев руля и сидений с экрана для G21. | ID7 | не проверено | GPL-3.0 |
+| [Gentleman](https://github.com/evangoyuk/mgu-store-apps) | Джентльмен-функция: пассажирское сиденье отъезжает назад и возвращается по команде. | ID7 | не проверено | MIT |
 | [Light Flasher](https://github.com/NamelsMissing/mgu-apps) | Light Flasher | ID7 | не проверено | GPL-3.0 |
 | [Seats](https://github.com/IterioDev/car-apps) | Движение сидений водителя и пассажира с центрального экрана, в том числе на ходу: каждое сиденье сбоку со своими кнопками, по три памяти на сиденье, «джентльмен-функция» и easy exit по открытию двери. | ID7/ID8 | проверено на машине | PolyForm Strict |
 | [Start Climate](https://github.com/arefahmad/idrive7-apps) | Прогрев и климат с экрана: запуск подготовки салона перед поездкой. | ID7 | не проверено | MIT |
-| [Студия света](https://github.com/istt1899/x3) | Студия света | ID7 | не проверено | не указана |
+| [Студия света](https://github.com/istt1899/x3) | Редактор подсветки: сцены и цвета по зонам. | ID7 | не проверено | не указана |
 
 ## Система и сеть
 
@@ -164,28 +166,28 @@
 | [CarPlay Map Mirror](https://github.com/Impossible43/vlad-mgu-apps) | CarPlay Map Mirror | ID7 | не проверено | не указана |
 | [Cluster renderer](https://github.com/robertnisipeanu/idrive-apps) | Общий рендерер приборки и HUD: через него рисуют карты, темы, камеры и виджеты. | ID7 | не проверено | GPL-3.0 |
 | [Dimon Service](https://github.com/DimonPrograms/dimonprograms-apps) | Dimon Service | ID7 | не проверено | MIT |
-| [Equalizer DSP (experimental)](https://github.com/NamelsMissing/mgu-apps) | Equalizer DSP (experimental) | ID7 | не проверено | GPL-3.0 |
+| [Equalizer DSP](https://github.com/NamelsMissing/mgu-apps) | Эквалайзер: правка АЧХ звука головы через DSP. | ID7 | не проверено | GPL-3.0 |
 | [Equalizer PCM DSP](https://github.com/NamelsMissing/mgu-apps) | Equalizer PCM DSP | ID7 | не проверено | GPL-3.0 |
 | [F44-Hud-Bridge](https://github.com/benspa900/mon-vitals-idrive7) | F44-Hud-Bridge | ID7 | не проверено | MIT |
 | [GameStation Phone Port](https://github.com/NamelsMissing/mgu-apps) | GameStation Phone Port | ID7 | не проверено | GPL-3.0 |
 | [GIF Home Network Bridge](https://github.com/NamelsMissing/mgu-apps) | GIF Home Network Bridge | ID7 | не проверено | GPL-3.0 |
 | [iDrive Monitor](https://github.com/JustAnotherPU/mgu-apps) | Монитор самой головы: свободная память, история нагрузки, каждый процесс и приложение с потреблением RAM и CPU. | ID7 | проверено на машине | MIT |
-| [Jap Cams](https://github.com/JustAnotherPU/ridewatch) | Jap Cams | ID7 | не проверено | GPL-3.0 |
 | [Jap-Cams](https://github.com/JustAnotherPU/ridewatch) | Jap-Cams | ID7 | не проверено | GPL-3.0 |
 | [Jap-Node22](https://github.com/pinguinooo/idrive7-apps) | Jap-Node22 | ID7 | не проверено | MIT |
 | [Jap-Ridetube-D](https://github.com/pinguinooo/idrive7-apps) | Jap-Ridetube-D | ID7 | не проверено | MIT |
 | [Jap-Tailscale](https://github.com/JustAnotherPU/mgu-apps) | Jap-Tailscale | ID7 | не проверено | MIT |
 | [Light Show Phone Port](https://github.com/NamelsMissing/mgu-apps) | Light Show Phone Port | ID7 | не проверено | GPL-3.0 |
-| [Mgu Browser](https://github.com/pllanaio/mgu-browser) | Mgu Browser | ID7 | не проверено | MIT |
-| [Phone Terminal](https://github.com/NamelsMissing/mgu-apps) | Phone Terminal | ID7 | не проверено | GPL-3.0 |
+| [MGU Browser](https://github.com/pllanaio/mgu-browser) | Экспериментальный Chromium с навигацией штурвалом и вкладками. | ID7 | не проверено | MIT |
+| [Phone Terminal](https://github.com/NamelsMissing/mgu-apps) | Терминал на голове: подключение к машине с телефона и вывод команд в реальном времени. | ID7 | не проверено | GPL-3.0 |
 | [Phone Terminal Bridge](https://github.com/NamelsMissing/mgu-apps) | Phone Terminal Bridge | ID7 | не проверено | GPL-3.0 |
+| [RideWatch](https://github.com/JustAnotherPU/ridewatch) | Камеры дома (UniFi Protect или любой RTSP) на центральном экране. | ID7 | не проверено | GPL-3.0 |
 | [System Monitor](https://github.com/hexlay/idrive7-system-monitor) | Что занимает память и процессор головы: свободная RAM, история нагрузки и каждый процесс с потреблением. | ID7 | не проверено | GPL-3.0 |
 | [Video Hub Network Bridge](https://github.com/NamelsMissing/mgu-apps) | Video Hub Network Bridge | ID7 | не проверено | GPL-3.0 |
 | [Vlad-Carplay-Mirror](https://github.com/Impossible43/vlad-mgu-apps) | Vlad-Carplay-Mirror | ID7 | не проверено | не указана |
 | [wireproxy](https://github.com/JustAnotherPU/mgu-apps) | wireproxy | ID7 | не проверено | MIT |
-| [X3 Home bridge](https://github.com/istt1899/x3) | X3 Home bridge | ID7 | не проверено | не указана |
+| [X3 Home bridge](https://github.com/istt1899/x3) | Служебный мост между головой и домашним сервером для X3 ↔ Дом. | ID7 | не проверено | не указана |
 | [Сервис камер Атлас](https://github.com/istt1899/x3) | Сервис камер Атлас | ID7 | не проверено | не указана |
-| [Яндекс Стрелка](https://github.com/istt1899/x3) | Яндекс Стрелка | ID7 | не проверено | не указана |
+| [Яндекс Стрелка](https://github.com/istt1899/x3) | Офлайн-предупреждения о камерах по Калужской области. | ID7 | не проверено | не указана |
 
 ## Прочее
 
@@ -200,18 +202,16 @@
 | [Aurelm Ridge Duel](https://github.com/aurelmarius/bmw-games) | Aurelm Ridge Duel | ID7 | не проверено | не указана |
 | [Aurelm Street Siege](https://github.com/aurelmarius/bmw-games) | Aurelm Street Siege | ID7 | не проверено | не указана |
 | [Aurelm Tvhplayer](https://github.com/aurelmarius/bmw-apps) | Aurelm Tvhplayer | ID7 | не проверено | не указана |
-| [Bimmer Code](https://github.com/istt1899/x3) | Bimmer Code | ID7 | не проверено | не указана |
+| [Bimmer Code](https://github.com/istt1899/x3) | Кодирование функций X3 из машины: список опций и их включение. | ID7 | не проверено | не указана |
 | [Dimon Edrive](https://github.com/DimonPrograms/dimonprograms-apps) | Dimon Edrive | ID7 | не проверено | MIT |
 | [Dimon Live Adjustments](https://github.com/DimonPrograms/dimonprograms-apps) | Dimon Live Adjustments | ID7 | не проверено | MIT |
 | [Dimon Zf8Hp](https://github.com/DimonPrograms/dimonprograms-apps) | Dimon Zf8Hp | ID7 | не проверено | MIT |
-| [Eco Coach](https://github.com/NamelsMissing/mgu-apps) | Eco Coach | ID7 | не проверено | GPL-3.0 |
 | [GIF Home](https://github.com/NamelsMissing/mgu-apps) | GIF Home | ID7 | не проверено | GPL-3.0 |
 | [Mgu Unified](https://github.com/DarkMuse1/idrive7-apps-ru) | Mgu Unified | ID7 | не проверено | MIT |
 | [Oap-Driverecorder-Next](https://github.com/DarkMuse1/idrive7-apps-ru) | Oap-Driverecorder-Next | ID7 | не проверено | MIT |
 | [RideWatch](https://github.com/JustAnotherPU/ridewatch) | RideWatch | ID7 | не проверено | GPL-3.0 |
 | [Robertn Store](https://github.com/kern4466/mgu-store-ua) | Robertn Store | ID7 | не проверено | GPL-3.0 |
-| [X3 ↔ Дом](https://github.com/istt1899/x3) | X3 ↔ Дом | ID7 | не проверено | не указана |
-| [Поездки и расходы](https://github.com/istt1899/x3) | Поездки и расходы | ID7 | не проверено | не указана |
+| [X3 ↔ Дом](https://github.com/istt1899/x3) | Связка машины с умным домом: события машины и команды дому. | ID7 | не проверено | не указана |
 
 ## Как это выглядит
 
@@ -288,12 +288,12 @@
 - **Misfire Watch** — `arefahmad/idrive7-apps` (repo-tree, MIT)
 - **Start Climate** — `arefahmad/idrive7-apps` (repo-tree, MIT)
 - **Tire Setup** — `arefahmad/idrive7-apps` (repo-tree, MIT)
-- **Adam Mtrack** — `pinguinooo/idrive7-apps` (repo-tree, MIT)
-- **Adam Shiftlights** — `pinguinooo/idrive7-apps` (repo-tree, MIT)
-- **Adam Vitals** — `pinguinooo/idrive7-apps` (repo-tree, MIT)
+- **M Track Cluster** — `pinguinooo/idrive7-apps` (repo-tree, MIT)
+- **Shift Lights (adam)** — `pinguinooo/idrive7-apps` (repo-tree, MIT)
+- **Engine Vitals** — `pinguinooo/idrive7-apps` (repo-tree, MIT)
 - **Jap-Node22** — `pinguinooo/idrive7-apps` (repo-tree, MIT)
 - **Jap-Ridetube-D** — `pinguinooo/idrive7-apps` (repo-tree, MIT)
-- **Jap Ridetube** — `pinguinooo/idrive7-apps` (repo-tree, MIT)
+- **RideTube** — `pinguinooo/idrive7-apps` (repo-tree, MIT)
 - **Aurelm Engine Care** — `aurelmarius/bmw-apps` (repo-tree, не указана)
 - **Aurelm Hybrid Cost** — `aurelmarius/bmw-apps` (repo-tree, не указана)
 - **Aurelm Myairplay** — `aurelmarius/bmw-apps` (repo-tree, не указана)
@@ -315,7 +315,7 @@
 - **Custom Cluster** — `NamelsMissing/mgu-apps` (repo-tree, GPL-3.0)
 - **DPF Monitor** — `NamelsMissing/mgu-apps` (repo-tree, GPL-3.0)
 - **Eco Coach** — `NamelsMissing/mgu-apps` (repo-tree, GPL-3.0)
-- **Equalizer DSP (experimental)** — `NamelsMissing/mgu-apps` (repo-tree, GPL-3.0)
+- **Equalizer DSP** — `NamelsMissing/mgu-apps` (repo-tree, GPL-3.0)
 - **G21 Ambient** — `NamelsMissing/mgu-apps` (repo-tree, GPL-3.0)
 - **G21 Heating Comfort** — `NamelsMissing/mgu-apps` (repo-tree, GPL-3.0)
 - **GIF Home** — `NamelsMissing/mgu-apps` (repo-tree, GPL-3.0)
@@ -344,7 +344,7 @@
 - **Нарды** — `mistergahan/mgu-backgammon` (repo-tree, GPL-3.0)
 - **Тетрис** — `mistergahan/mgu-backgammon` (repo-tree, GPL-3.0)
 - **Cluster Metrics** — `chyiz/mgu-apps` (repo-tree, GPL-3.0)
-- **Mgu Browser** — `pllanaio/mgu-browser` (repo-tree, MIT)
+- **MGU Browser** — `pllanaio/mgu-browser` (repo-tree, MIT)
 - **Vlad-Carplay-Mirror** — `Impossible43/vlad-mgu-apps` (repo-tree, не указана)
 - **CarPlay Map Mirror** — `Impossible43/vlad-mgu-apps` (repo-tree, не указана)
 - **Battery & Electrical** — `DimonPrograms/dimonprograms-apps` (repo-tree, MIT)
@@ -370,7 +370,7 @@
 - **Cluster Themes (Perea)** — `alexpereap/pereaperformance-idrive7-apps` (repo-tree, MIT)
 - **Flex Fuel** — `alexpereap/pereaperformance-idrive7-apps` (repo-tree, MIT)
 - **Robertn Store** — `kern4466/mgu-store-ua` (repo-tree, GPL-3.0)
-- **Waze-On-Cluster** — `kern4466/mgu-store-ua` (repo-tree, GPL-3.0)
+- **Waze on cluster (служба)** — `kern4466/mgu-store-ua` (repo-tree, GPL-3.0)
 
 ## Правила базы
 

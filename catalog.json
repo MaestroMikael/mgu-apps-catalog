@@ -108,8 +108,8 @@
     {
       "id": "jap_cams",
       "kind": "app",
-      "title": "Jap Cams",
-      "description": "Jap Cams",
+      "title": "RideWatch",
+      "description": "Камеры дома (UniFi Protect или любой RTSP) на центральном экране.",
       "version": "0.3.0",
       "artifact": {
         "name": "jap_cams@0.3.0.tgz",
@@ -160,7 +160,7 @@
       "id": "jap_moonride",
       "kind": "app",
       "title": "Moonride",
-      "description": "Moonride",
+      "description": "Moonlight-стриминг игр с ПК на экран головы, со звуком машины и USB-геймпадами.",
       "version": "0.3.4",
       "artifact": {
         "name": "jap_moonride@0.3.4.tgz",
@@ -194,7 +194,7 @@
       "id": "jap_waze_cluster",
       "kind": "app",
       "title": "Waze HUD",
-      "description": "Waze HUD",
+      "description": "Стрелки Waze и карта на HUD и приборке от JustAnotherPU.",
       "version": "1.0.2",
       "artifact": {
         "name": "jap_waze_cluster@1.0.2.tgz",
@@ -210,8 +210,8 @@
     {
       "id": "vizualyse-steam",
       "kind": "app",
-      "title": "Vizualyse-Steam",
-      "description": "Vizualyse-Steam",
+      "title": "Vizualyse Steam",
+      "description": "Стриминг Steam-игр и трансляция телефона на приборку, HUD или центральный экран.",
       "version": "0.4.0",
       "artifact": {
         "name": "vizualyse-steam@0.4.0.tgz",
@@ -364,7 +364,7 @@
       "id": "exhaust_flap",
       "kind": "app",
       "title": "Exhaust Flap",
-      "description": "Exhaust Flap",
+      "description": "Закрылок выпуска: открыть, закрыть, вернуть штатный режим.",
       "version": "1.4.0",
       "artifact": {
         "name": "exhaust_flap@1.4.0.tgz",
@@ -381,7 +381,7 @@
       "id": "gentleman",
       "kind": "app",
       "title": "Gentleman",
-      "description": "Gentleman",
+      "description": "Джентльмен-функция: пассажирское сиденье отъезжает назад и возвращается по команде.",
       "version": "2.1.0",
       "artifact": {
         "name": "gentleman@2.1.0.tgz",
@@ -398,7 +398,7 @@
       "id": "shift_lights",
       "kind": "app",
       "title": "Shift Lights",
-      "description": "Shift Lights",
+      "description": "Лампы переключения на приборке и HUD с настраиваемым порогом.",
       "version": "1.6.0",
       "artifact": {
         "name": "shift_lights@1.6.0.tgz",
@@ -415,7 +415,7 @@
       "id": "marku-home-bridge",
       "kind": "app",
       "title": "X3 Home bridge",
-      "description": "X3 Home bridge",
+      "description": "Служебный мост между головой и домашним сервером для X3 ↔ Дом.",
       "version": "0.1.0",
       "artifact": {
         "name": "marku-home-bridge@0.1.0.tgz",
@@ -449,7 +449,7 @@
       "id": "marku_ambient_studio",
       "kind": "app",
       "title": "Студия света",
-      "description": "Студия света",
+      "description": "Редактор подсветки: сцены и цвета по зонам.",
       "version": "1.0.6",
       "artifact": {
         "name": "marku_ambient_studio@1.0.6.tgz",
@@ -466,7 +466,7 @@
       "id": "marku_daily_hud",
       "kind": "app",
       "title": "Только важное",
-      "description": "Только важное",
+      "description": "Минималистичный HUD: на лобовом остаётся только то, что нужно в дороге.",
       "version": "0.2.0",
       "artifact": {
         "name": "marku_daily_hud@0.2.0.tgz",
@@ -483,7 +483,7 @@
       "id": "marku_kaluga_cameras",
       "kind": "app",
       "title": "Яндекс Стрелка",
-      "description": "Яндекс Стрелка",
+      "description": "Офлайн-предупреждения о камерах по Калужской области.",
       "version": "0.13.12",
       "artifact": {
         "name": "marku_kaluga_cameras@0.13.12.tgz",
@@ -500,7 +500,7 @@
       "id": "marku_rutube",
       "kind": "app",
       "title": "RUTUBE",
-      "description": "RUTUBE",
+      "description": "Клиент RUTUBE из набора istt1899 (X3).",
       "version": "0.1.8",
       "artifact": {
         "name": "marku_rutube@0.1.8.tgz",
@@ -517,7 +517,7 @@
       "id": "marku_vk_video",
       "kind": "app",
       "title": "VK Видео",
-      "description": "VK Видео",
+      "description": "Клиент VK Видео из набора istt1899.",
       "version": "0.1.8",
       "artifact": {
         "name": "marku_vk_video@0.1.8.tgz",
@@ -534,7 +534,7 @@
       "id": "marku_x3_coding",
       "kind": "app",
       "title": "Bimmer Code",
-      "description": "Bimmer Code",
+      "description": "Кодирование функций X3 из машины: список опций и их включение.",
       "version": "0.2.0",
       "artifact": {
         "name": "marku_x3_coding@0.2.0.tgz",
@@ -551,7 +551,7 @@
       "id": "marku_x3_health",
       "kind": "app",
       "title": "Здоровье X3",
-      "description": "Здоровье X3",
+      "description": "Сводка состояния машины из набора istt1899: ошибки, сервис, ключевые параметры.",
       "version": "0.2.0",
       "artifact": {
         "name": "marku_x3_health@0.2.0.tgz",
@@ -568,7 +568,7 @@
       "id": "marku_x3_home",
       "kind": "app",
       "title": "X3 ↔ Дом",
-      "description": "X3 ↔ Дом",
+      "description": "Связка машины с умным домом: события машины и команды дому.",
       "version": "0.2.0",
       "artifact": {
         "name": "marku_x3_home@0.2.0.tgz",
@@ -585,7 +585,7 @@
       "id": "marku_x3_trips",
       "kind": "app",
       "title": "Поездки и расходы",
-      "description": "Поездки и расходы",
+      "description": "Журнал поездок с расходом и стоимостью топлива.",
       "version": "0.2.0",
       "artifact": {
         "name": "marku_x3_trips@0.2.0.tgz",
@@ -602,7 +602,7 @@
       "id": "marku_x3_warm",
       "kind": "app",
       "title": "Тёплый старт",
-      "description": "Тёплый старт",
+      "description": "Подготовка машины к поездке: прогрев и климат по расписанию.",
       "version": "0.2.0",
       "artifact": {
         "name": "marku_x3_warm@0.2.0.tgz",
