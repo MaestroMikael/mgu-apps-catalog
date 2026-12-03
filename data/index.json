@@ -180,9 +180,213 @@
   "manual": false
  },
  {
+  "id": "aref_ambient",
+  "title": "Ambient (aref)",
+  "category": "comfort",
+  "manual": true
+ },
+ {
+  "id": "aref_apps",
+  "title": "Aref Apps",
+  "category": "other",
+  "manual": true
+ },
+ {
   "id": "aref_carcare",
   "title": "Car Care",
   "category": "diagnostics",
+  "manual": false
+ },
+ {
+  "id": "aref_carlyrics",
+  "title": "Car Lyrics",
+  "category": "fun",
+  "manual": true
+ },
+ {
+  "id": "aref_carwatch",
+  "title": "Aref Carwatch",
+  "category": "other",
+  "manual": false
+ },
+ {
+  "id": "aref_drivelog",
+  "title": "Drive Log",
+  "category": "performance",
+  "manual": true
+ },
+ {
+  "id": "aref_eta",
+  "title": "ETA Bar",
+  "category": "cluster",
+  "manual": true
+ },
+ {
+  "id": "aref_explorer",
+  "title": "Car Explorer",
+  "category": "system",
+  "manual": true
+ },
+ {
+  "id": "aref_faultwatch",
+  "title": "Fault Watch",
+  "category": "diagnostics",
+  "manual": true
+ },
+ {
+  "id": "aref_hud",
+  "title": "Aref HUD",
+  "category": "cluster",
+  "manual": true
+ },
+ {
+  "id": "aref_misfire",
+  "title": "Misfire Watch",
+  "category": "diagnostics",
+  "manual": true
+ },
+ {
+  "id": "aref_startclimate",
+  "title": "Start Climate",
+  "category": "comfort",
+  "manual": true
+ },
+ {
+  "id": "aref_tires",
+  "title": "Tire Setup",
+  "category": "diagnostics",
+  "manual": true
+ },
+ {
+  "id": "adam_mtrack",
+  "title": "Adam Mtrack",
+  "category": "performance",
+  "manual": false
+ },
+ {
+  "id": "adam_shiftlights",
+  "title": "Adam Shiftlights",
+  "category": "cluster",
+  "manual": false
+ },
+ {
+  "id": "adam_vitals",
+  "title": "Adam Vitals",
+  "category": "performance",
+  "manual": false
+ },
+ {
+  "id": "jap-node22",
+  "title": "Jap-Node22",
+  "category": "system",
+  "manual": false
+ },
+ {
+  "id": "jap-ridetube-d",
+  "title": "Jap-Ridetube-D",
+  "category": "system",
+  "manual": false
+ },
+ {
+  "id": "jap_ridetube",
+  "title": "Jap Ridetube",
+  "category": "fun",
+  "manual": false
+ },
+ {
+  "id": "aurelm_engine_care",
+  "title": "Aurelm Engine Care",
+  "category": "diagnostics",
+  "manual": false
+ },
+ {
+  "id": "aurelm_hybrid_cost",
+  "title": "Aurelm Hybrid Cost",
+  "category": "other",
+  "manual": false
+ },
+ {
+  "id": "aurelm_myairplay",
+  "title": "Aurelm Myairplay",
+  "category": "system",
+  "manual": false
+ },
+ {
+  "id": "aurelm_tvhplayer",
+  "title": "Aurelm Tvhplayer",
+  "category": "other",
+  "manual": false
+ },
+ {
+  "id": "aurelm_wheel_heat",
+  "title": "Aurelm Wheel Heat",
+  "category": "comfort",
+  "manual": false
+ },
+ {
+  "id": "aurelm_apex_chase",
+  "title": "Aurelm Apex Chase",
+  "category": "other",
+  "manual": false
+ },
+ {
+  "id": "aurelm_blackjack",
+  "title": "Aurelm Blackjack",
+  "category": "fun",
+  "manual": false
+ },
+ {
+  "id": "aurelm_lap_record",
+  "title": "Aurelm Lap Record",
+  "category": "performance",
+  "manual": false
+ },
+ {
+  "id": "aurelm_lucky_sevens",
+  "title": "Aurelm Lucky Sevens",
+  "category": "other",
+  "manual": false
+ },
+ {
+  "id": "aurelm_pinball",
+  "title": "Aurelm Pinball",
+  "category": "fun",
+  "manual": false
+ },
+ {
+  "id": "aurelm_pit_wall",
+  "title": "Aurelm Pit Wall",
+  "category": "other",
+  "manual": false
+ },
+ {
+  "id": "aurelm_ridge_duel",
+  "title": "Aurelm Ridge Duel",
+  "category": "other",
+  "manual": false
+ },
+ {
+  "id": "aurelm_snake",
+  "title": "Aurelm Snake",
+  "category": "fun",
+  "manual": false
+ },
+ {
+  "id": "aurelm_solitaire",
+  "title": "Aurelm Solitaire",
+  "category": "fun",
+  "manual": false
+ },
+ {
+  "id": "aurelm_street_siege",
+  "title": "Aurelm Street Siege",
+  "category": "other",
+  "manual": false
+ },
+ {
+  "id": "aurelm_track_defender",
+  "title": "Aurelm Track Defender",
+  "category": "performance",
   "manual": false
  },
  {
@@ -330,15 +534,435 @@
   "manual": false
  },
  {
+  "id": "benspa_vitals",
+  "title": "Benspa Vitals",
+  "category": "data",
+  "manual": true
+ },
+ {
+  "id": "f44-hud-bridge",
+  "title": "F44-Hud-Bridge",
+  "category": "system",
+  "manual": false
+ },
+ {
+  "id": "f44_traffic_diag",
+  "title": "F44 Traffic Diag",
+  "category": "diagnostics",
+  "manual": false
+ },
+ {
+  "id": "mx_classic_cluster",
+  "title": "MX Classic Cluster",
+  "category": "cluster",
+  "manual": true
+ },
+ {
+  "id": "gear_cluster",
+  "title": "Gear Cluster",
+  "category": "cluster",
+  "manual": false
+ },
+ {
+  "id": "kxrxh_doodle_jump",
+  "title": "Doodle Jump",
+  "category": "fun",
+  "manual": false
+ },
+ {
+  "id": "iabadia_m_arcade",
+  "title": "M Arcade",
+  "category": "fun",
+  "manual": false
+ },
+ {
+  "id": "dk_backgammon",
+  "title": "Нарды",
+  "category": "fun",
+  "manual": false
+ },
+ {
+  "id": "dk_tetris",
+  "title": "Тетрис",
+  "category": "fun",
+  "manual": false
+ },
+ {
   "id": "cluster_metrics",
   "title": "Cluster Metrics",
   "category": "cluster",
   "manual": false
  },
  {
+  "id": "mgu_browser",
+  "title": "Mgu Browser",
+  "category": "system",
+  "manual": false
+ },
+ {
+  "id": "vlad-carplay-mirror",
+  "title": "Vlad-Carplay-Mirror",
+  "category": "system",
+  "manual": false
+ },
+ {
+  "id": "vlad_carplay_mirror",
+  "title": "CarPlay Map Mirror",
+  "category": "system",
+  "manual": false
+ },
+ {
+  "id": "dimon_battery",
+  "title": "Battery & Electrical",
+  "category": "diagnostics",
+  "manual": true
+ },
+ {
+  "id": "dimon_brake_test",
+  "title": "Dimon Brake Test",
+  "category": "performance",
+  "manual": false
+ },
+ {
+  "id": "dimon_car_vitals",
+  "title": "Dimon Car Vitals",
+  "category": "performance",
+  "manual": false
+ },
+ {
+  "id": "dimon_doom",
+  "title": "Dimon Doom",
+  "category": "fun",
+  "manual": false
+ },
+ {
+  "id": "dimon_draggy",
+  "title": "Dimon Draggy",
+  "category": "performance",
+  "manual": false
+ },
+ {
+  "id": "dimon_dtc_scanner",
+  "title": "Dimon Dtc Scanner",
+  "category": "diagnostics",
+  "manual": false
+ },
+ {
+  "id": "dimon_dyno",
+  "title": "Dimon Dyno",
+  "category": "performance",
+  "manual": false
+ },
+ {
+  "id": "dimon_edrive",
+  "title": "Dimon Edrive",
+  "category": "other",
+  "manual": false
+ },
+ {
+  "id": "dimon_gforce",
+  "title": "Dimon Gforce",
+  "category": "performance",
+  "manual": false
+ },
+ {
+  "id": "dimon_live_adjustments",
+  "title": "Dimon Live Adjustments",
+  "category": "other",
+  "manual": false
+ },
+ {
+  "id": "dimon_live_data",
+  "title": "Dimon Live Data",
+  "category": "performance",
+  "manual": false
+ },
+ {
+  "id": "dimon_redline",
+  "title": "Dimon Redline",
+  "category": "performance",
+  "manual": false
+ },
+ {
+  "id": "dimon_service",
+  "title": "Dimon Service",
+  "category": "system",
+  "manual": false
+ },
+ {
+  "id": "dimon_track_mode",
+  "title": "Track Mode",
+  "category": "performance",
+  "manual": true
+ },
+ {
+  "id": "dimon_warmup",
+  "title": "Dimon Warmup",
+  "category": "diagnostics",
+  "manual": false
+ },
+ {
+  "id": "dimon_zf8hp",
+  "title": "Dimon Zf8Hp",
+  "category": "other",
+  "manual": false
+ },
+ {
+  "id": "parked_games",
+  "title": "Parked Games",
+  "category": "fun",
+  "manual": false
+ },
+ {
+  "id": "aurelm_speed_camera_warning",
+  "title": "Aurelm Speed Camera Warning",
+  "category": "system",
+  "manual": false
+ },
+ {
+  "id": "mgu_unified",
+  "title": "Mgu Unified",
+  "category": "other",
+  "manual": false
+ },
+ {
+  "id": "oap-driverecorder-next",
+  "title": "Oap-Driverecorder-Next",
+  "category": "other",
+  "manual": false
+ },
+ {
+  "id": "perea_cluster_themes",
+  "title": "Cluster Themes (Perea)",
+  "category": "cluster",
+  "manual": true
+ },
+ {
+  "id": "perea_mhd_flex",
+  "title": "Flex Fuel",
+  "category": "data",
+  "manual": true
+ },
+ {
+  "id": "robertn_store",
+  "title": "Robertn Store",
+  "category": "other",
+  "manual": false
+ },
+ {
+  "id": "waze-on-cluster",
+  "title": "Waze-On-Cluster",
+  "category": "cluster",
+  "manual": false
+ },
+ {
+  "id": "jap-tailscale",
+  "title": "Jap-Tailscale",
+  "category": "system",
+  "manual": false
+ },
+ {
+  "id": "jap-wireproxy",
+  "title": "wireproxy",
+  "category": "system",
+  "manual": false
+ },
+ {
   "id": "jap_sysmon",
   "title": "iDrive Monitor",
   "category": "system",
+  "manual": false
+ },
+ {
+  "id": "jap-cams",
+  "title": "Jap-Cams",
+  "category": "system",
+  "manual": false
+ },
+ {
+  "id": "jap-ridewatch",
+  "title": "RideWatch service",
+  "category": "diagnostics",
+  "manual": false
+ },
+ {
+  "id": "jap_cams",
+  "title": "Jap Cams",
+  "category": "system",
+  "manual": false
+ },
+ {
+  "id": "jap_ridewatch",
+  "title": "RideWatch",
+  "category": "other",
+  "manual": false
+ },
+ {
+  "id": "jap-moonride",
+  "title": "Moonride streaming service",
+  "category": "diagnostics",
+  "manual": false
+ },
+ {
+  "id": "jap_moonride",
+  "title": "Moonride",
+  "category": "fun",
+  "manual": false
+ },
+ {
+  "id": "jap-waze-on-cluster",
+  "title": "Waze HUD on cluster",
+  "category": "cluster",
+  "manual": false
+ },
+ {
+  "id": "jap_waze_cluster",
+  "title": "Waze HUD",
+  "category": "cluster",
+  "manual": false
+ },
+ {
+  "id": "vizualyse-steam",
+  "title": "Vizualyse-Steam",
+  "category": "fun",
+  "manual": false
+ },
+ {
+  "id": "airplay-rx",
+  "title": "AirPlay receiver",
+  "category": "system",
+  "manual": false
+ },
+ {
+  "id": "apm_airplay",
+  "title": "AirPlay",
+  "category": "system",
+  "manual": false
+ },
+ {
+  "id": "wazecard",
+  "title": "Waze Cards service",
+  "category": "cluster",
+  "manual": false
+ },
+ {
+  "id": "wzc_wazecards",
+  "title": "Waze Cards",
+  "category": "cluster",
+  "manual": false
+ },
+ {
+  "id": "drake1804-checks",
+  "title": "YouTube Checks helper",
+  "category": "fun",
+  "manual": false
+ },
+ {
+  "id": "drake1804-ytplay",
+  "title": "YouTube player",
+  "category": "fun",
+  "manual": false
+ },
+ {
+  "id": "drake1804_checks",
+  "title": "YouTube Checks",
+  "category": "fun",
+  "manual": false
+ },
+ {
+  "id": "drake1804_youtube",
+  "title": "YouTube player",
+  "category": "fun",
+  "manual": true
+ },
+ {
+  "id": "exhaust_flap",
+  "title": "Exhaust Flap",
+  "category": "performance",
+  "manual": false
+ },
+ {
+  "id": "gentleman",
+  "title": "Gentleman",
+  "category": "comfort",
+  "manual": false
+ },
+ {
+  "id": "shift_lights",
+  "title": "Shift Lights",
+  "category": "cluster",
+  "manual": false
+ },
+ {
+  "id": "marku-home-bridge",
+  "title": "X3 Home bridge",
+  "category": "system",
+  "manual": false
+ },
+ {
+  "id": "marku-kaluga-cameras",
+  "title": "Сервис камер Атлас",
+  "category": "system",
+  "manual": false
+ },
+ {
+  "id": "marku_ambient_studio",
+  "title": "Студия света",
+  "category": "comfort",
+  "manual": false
+ },
+ {
+  "id": "marku_daily_hud",
+  "title": "Только важное",
+  "category": "cluster",
+  "manual": false
+ },
+ {
+  "id": "marku_kaluga_cameras",
+  "title": "Яндекс Стрелка",
+  "category": "system",
+  "manual": false
+ },
+ {
+  "id": "marku_rutube",
+  "title": "RUTUBE",
+  "category": "fun",
+  "manual": false
+ },
+ {
+  "id": "marku_vk_video",
+  "title": "VK Видео",
+  "category": "fun",
+  "manual": false
+ },
+ {
+  "id": "marku_x3_coding",
+  "title": "Bimmer Code",
+  "category": "other",
+  "manual": false
+ },
+ {
+  "id": "marku_x3_health",
+  "title": "Здоровье X3",
+  "category": "diagnostics",
+  "manual": false
+ },
+ {
+  "id": "marku_x3_home",
+  "title": "X3 ↔ Дом",
+  "category": "other",
+  "manual": false
+ },
+ {
+  "id": "marku_x3_trips",
+  "title": "Поездки и расходы",
+  "category": "other",
+  "manual": false
+ },
+ {
+  "id": "marku_x3_warm",
+  "title": "Тёплый старт",
+  "category": "diagnostics",
   "manual": false
  }
 ]

@@ -346,8 +346,8 @@
     {
       "id": "drake1804_youtube",
       "kind": "app",
-      "title": "Bube",
-      "description": "Bube",
+      "title": "YouTube player",
+      "description": "Личный YouTube-плеер для головы: поиск и воспроизведение через свой сервис.",
       "version": "0.1.10",
       "artifact": {
         "name": "drake1804_youtube@0.1.10.tgz",
