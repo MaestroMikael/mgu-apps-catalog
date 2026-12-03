@@ -1,0 +1,37 @@
+{
+  "id": "mgu-gif-net",
+  "title": "GIF Home Network Bridge",
+  "kind": "app",
+  "repo": "NamelsMissing/mgu-apps",
+  "path": "native/gif-net",
+  "layout": "repo-tree",
+  "channel": "main",
+  "category": "other",
+  "license": "GPL-3.0",
+  "requires": [],
+  "mguHmi": [
+    "ID7"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "unknown",
+  "testedOn": null,
+  "description_ru": "",
+  "unique_ru": "",
+  "limits_ru": "",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/NamelsMissing/mgu-apps"
+  },
+  "upstream": {
+    "stars": 37,
+    "pushed_at": "2026-12-02",
+    "archived": false,
+    "license": "GPL-3.0"
+  },
+  "checked_at": "2026-12-03"
+}

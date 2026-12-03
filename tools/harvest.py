@@ -62,6 +62,14 @@ def http(url, raw=False, retries=2):
             if exc.code == 403 and "rate limit" in body.lower():
                 raise SystemExit("лимит GitHub API исчерпан — запустите с GITHUB_TOKEN")
             raise
+        except (urllib.error.URLError, TimeoutError, OSError) as exc:
+            # обрыв сети/DNS/таймаут на одном запросе не должен ронять весь обход
+            if attempt < retries:
+                print(f"… сеть: {exc}, повтор через 3 с", file=sys.stderr)
+                time.sleep(3)
+                continue
+            print(f"… сеть: {exc}, запрос пропущен", file=sys.stderr)
+            return None
     return None
 
 
@@ -184,52 +192,67 @@ def merge_card(source, repo_info, component_id, path, extra, artifact):
     return filename, fresh
 
 
+def process_source(source, report, stats):
+    """Один источник. Ошибки наружу не пробрасываются: обход продолжается."""
+    repo = source["repo"]
+    info = api_json(f"/repos/{repo}")
+    if info is None:
+        report.append({"source": source["id"], "repo": repo, "status": "404"})
+        stats["failed"] += 1
+        return
+    ref = info.get("default_branch", "main")
+    if source["layout"] == "repo-tree":
+        manifest = raw_json(repo, source.get("channel") or ref, "mgu-repo.json")
+        if not manifest:
+            report.append({"source": source["id"], "repo": repo, "status": "нет mgu-repo.json"})
+            stats["failed"] += 1
+            return
+        found = [(cid, path, extra, None) for cid, path, extra in
+                 components_from_repo_tree(repo, ref, manifest)]
+    elif source["layout"] == "releases":
+        comps, _tag = components_from_release(repo, source.get("channel", "catalog"))
+        found = [(cid, None, extra, art) for cid, art, extra in comps]
+    elif source["layout"] == "catalog":
+        found = [(cid, None, extra, art) for cid, art, extra in
+                 components_from_catalog(repo, source.get("channel") or ref)]
+    else:
+        report.append({"source": source["id"], "repo": repo,
+                       "status": f"неизвестная раскладка {source['layout']}"})
+        stats["failed"] += 1
+        return
+
+    for cid, path, extra, art in found:
+        _, fresh = merge_card(source, info, cid, path, extra, art)
+        stats["created" if fresh else "updated"] += 1
+    report.append({"source": source["id"], "repo": repo, "status": "ok",
+                   "components": len(found), "stars": info.get("stargazers_count"),
+                   "pushed_at": (info.get("pushed_at") or "")[:10]})
+
+
 def harvest(only=None):
     config = json.loads(SOURCES.read_text(encoding="utf-8"))
     STATE.mkdir(exist_ok=True)
-    report, created, updated, failed = [], 0, 0, 0
+    report = []
+    stats = {"created": 0, "updated": 0, "failed": 0, "errors": 0}
 
     for source in config["sources"]:
         if only and source["id"] not in only:
             continue
-        repo = source["repo"]
-        info = api_json(f"/repos/{repo}")
-        if info is None:
-            report.append({"source": source["id"], "repo": repo, "status": "404"})
-            failed += 1
-            continue
-        ref = info.get("default_branch", "main")
-        if source["layout"] == "repo-tree":
-            manifest = raw_json(repo, source.get("channel") or ref, "mgu-repo.json")
-            if not manifest:
-                report.append({"source": source["id"], "repo": repo, "status": "нет mgu-repo.json"})
-                failed += 1
-                continue
-            found = [(cid, path, extra, None) for cid, path, extra in
-                     components_from_repo_tree(repo, ref, manifest)]
-        elif source["layout"] == "releases":
-            comps, tag = components_from_release(repo, source.get("channel", "catalog"))
-            found = [(cid, None, extra, art) for cid, art, extra in comps]
-        elif source["layout"] == "catalog":
-            found = [(cid, None, extra, art) for cid, art, extra in
-                     components_from_catalog(repo, source.get("channel") or ref)]
-        else:
-            raise SystemExit(f"{source['id']}: неизвестная раскладка {source['layout']}")
-
-        for cid, path, extra, art in found:
-            _, fresh = merge_card(source, info, cid, path, extra, art)
-            created += fresh
-            updated += (not fresh)
-        report.append({"source": source["id"], "repo": repo, "status": "ok",
-                       "components": len(found), "stars": info.get("stargazers_count"),
-                       "pushed_at": (info.get("pushed_at") or "")[:10]})
+        try:
+            process_source(source, report, stats)
+        except Exception as exc:  # один упавший источник не должен убивать обход
+            stats["errors"] += 1
+            report.append({"source": source["id"], "repo": source["repo"],
+                           "status": f"ошибка: {type(exc).__name__}: {exc}"})
+            print(f"ошибка  {source['id']}: {type(exc).__name__}: {exc}", file=sys.stderr)
 
     (STATE / "upstream.json").write_text(
         json.dumps({"checked_at": time.strftime("%Y-%m-%dT%H:%M:%S"), "api_calls": CALLS["api"],
                     "sources": report}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"источников: {len(report)}, новых карточек: {created}, обновлено: {updated}, "
-          f"ошибок: {failed}, вызовов API: {CALLS['api']}")
-    return 0 if failed == 0 else 2
+    print(f"источников: {len(report)}, новых карточек: {stats['created']}, "
+          f"обновлено: {stats['updated']}, пропущено: {stats['failed']}, "
+          f"ошибок: {stats['errors']}, вызовов API: {CALLS['api']}")
+    return 0 if stats["errors"] == 0 or stats["created"] or stats["updated"] else 2
 
 
 # ---------- самопроверка без сети ----------

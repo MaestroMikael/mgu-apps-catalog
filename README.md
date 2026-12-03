@@ -6,7 +6,7 @@
 Репозиторий не публикует чужие пакеты. Он собирает карточки и ссылки: ставится всё из
 оригинальных источников авторов (или из нашего каталога, где у приложения есть готовый пакет).
 
-Приложений в базе: **33** · с готовым пакетом для установки: **2**
+Приложений в базе: **57** · с готовым пакетом для установки: **2**
 
 **Каталог как источник Store:** добавьте `https://raw.githubusercontent.com/MaestroMikael/mgu-apps-catalog/main/catalog.json`
 (Store → Settings → Sources → Add source). В нём видны только те приложения, у которых есть
@@ -80,6 +80,35 @@
 | [iDrive Monitor](https://github.com/JustAnotherPU/mgu-apps) | Монитор самой головы: свободная память, история нагрузки, каждый процесс и приложение с потреблением RAM и CPU. | ID7 | проверено на машине | MIT |
 | [System Monitor](https://github.com/hexlay/idrive7-system-monitor) | Что занимает память и процессор головы: свободная RAM, история нагрузки и каждый процесс с потреблением. | ID7 | не проверено | GPL-3.0 |
 
+## Прочее
+
+| Приложение | Что делает | HMI | Статус | Лицензия |
+|---|---|---|---|---|
+| [Active Sound](https://github.com/NamelsMissing/mgu-apps) | Active Sound | ID7 | не проверено | GPL-3.0 |
+| [Active Sound PCM Output](https://github.com/NamelsMissing/mgu-apps) | Active Sound PCM Output | ID7 | не проверено | GPL-3.0 |
+| [Active Sound Phone Port](https://github.com/NamelsMissing/mgu-apps) | Active Sound Phone Port | ID7 | не проверено | GPL-3.0 |
+| [Cluster Lyrics](https://github.com/NamelsMissing/mgu-apps) | Cluster Lyrics | ID7 | не проверено | GPL-3.0 |
+| [Custom Cluster](https://github.com/NamelsMissing/mgu-apps) | Custom Cluster | ID7 | не проверено | GPL-3.0 |
+| [DPF Monitor](https://github.com/NamelsMissing/mgu-apps) | DPF Monitor | ID7 | не проверено | GPL-3.0 |
+| [Eco Coach](https://github.com/NamelsMissing/mgu-apps) | Eco Coach | ID7 | не проверено | GPL-3.0 |
+| [Equalizer DSP (experimental)](https://github.com/NamelsMissing/mgu-apps) | Equalizer DSP (experimental) | ID7 | не проверено | GPL-3.0 |
+| [Equalizer PCM DSP](https://github.com/NamelsMissing/mgu-apps) | Equalizer PCM DSP | ID7 | не проверено | GPL-3.0 |
+| [G21 Ambient](https://github.com/NamelsMissing/mgu-apps) | G21 Ambient | ID7 | не проверено | GPL-3.0 |
+| [G21 Heating Comfort](https://github.com/NamelsMissing/mgu-apps) | G21 Heating Comfort | ID7 | не проверено | GPL-3.0 |
+| [GameStation PCM Output](https://github.com/NamelsMissing/mgu-apps) | GameStation PCM Output | ID7 | не проверено | GPL-3.0 |
+| [GameStation Phone Port](https://github.com/NamelsMissing/mgu-apps) | GameStation Phone Port | ID7 | не проверено | GPL-3.0 |
+| [GameStation Retro Cores](https://github.com/NamelsMissing/mgu-apps) | GameStation Retro Cores | ID7 | не проверено | GPL-3.0 |
+| [GIF Home](https://github.com/NamelsMissing/mgu-apps) | GIF Home | ID7 | не проверено | GPL-3.0 |
+| [GIF Home Network Bridge](https://github.com/NamelsMissing/mgu-apps) | GIF Home Network Bridge | ID7 | не проверено | GPL-3.0 |
+| [Light Flasher](https://github.com/NamelsMissing/mgu-apps) | Light Flasher | ID7 | не проверено | GPL-3.0 |
+| [Light Show Phone Port](https://github.com/NamelsMissing/mgu-apps) | Light Show Phone Port | ID7 | не проверено | GPL-3.0 |
+| [MGU Audio Diagnostics (read-only)](https://github.com/NamelsMissing/mgu-apps) | MGU Audio Diagnostics (read-only) | ID7 | не проверено | GPL-3.0 |
+| [MGU GameStation](https://github.com/NamelsMissing/mgu-apps) | MGU GameStation | ID7 | не проверено | GPL-3.0 |
+| [MGU Video Hub](https://github.com/NamelsMissing/mgu-apps) | MGU Video Hub | ID7 | не проверено | GPL-3.0 |
+| [Phone Terminal](https://github.com/NamelsMissing/mgu-apps) | Phone Terminal | ID7 | не проверено | GPL-3.0 |
+| [Phone Terminal Bridge](https://github.com/NamelsMissing/mgu-apps) | Phone Terminal Bridge | ID7 | не проверено | GPL-3.0 |
+| [Video Hub Network Bridge](https://github.com/NamelsMissing/mgu-apps) | Video Hub Network Bridge | ID7 | не проверено | GPL-3.0 |
+
 ## Как это выглядит
 
 ### Cluster Themes
@@ -143,6 +172,30 @@
 - **Speed Limit** — `hexlay/idrive7-custom-apps` (repo-tree, GPL-3.0)
 - **Spotify** — `hexlay/idrive7-custom-apps` (repo-tree, GPL-3.0-or-later)
 - **Car Care** — `arefahmad/idrive7-apps` (repo-tree, MIT)
+- **Active Sound** — `NamelsMissing/mgu-apps` (repo-tree, GPL-3.0)
+- **Cluster Lyrics** — `NamelsMissing/mgu-apps` (repo-tree, GPL-3.0)
+- **Custom Cluster** — `NamelsMissing/mgu-apps` (repo-tree, GPL-3.0)
+- **DPF Monitor** — `NamelsMissing/mgu-apps` (repo-tree, GPL-3.0)
+- **Eco Coach** — `NamelsMissing/mgu-apps` (repo-tree, GPL-3.0)
+- **Equalizer DSP (experimental)** — `NamelsMissing/mgu-apps` (repo-tree, GPL-3.0)
+- **G21 Ambient** — `NamelsMissing/mgu-apps` (repo-tree, GPL-3.0)
+- **G21 Heating Comfort** — `NamelsMissing/mgu-apps` (repo-tree, GPL-3.0)
+- **GIF Home** — `NamelsMissing/mgu-apps` (repo-tree, GPL-3.0)
+- **Light Flasher** — `NamelsMissing/mgu-apps` (repo-tree, GPL-3.0)
+- **Equalizer PCM DSP** — `NamelsMissing/mgu-apps` (repo-tree, GPL-3.0)
+- **GameStation Phone Port** — `NamelsMissing/mgu-apps` (repo-tree, GPL-3.0)
+- **GameStation PCM Output** — `NamelsMissing/mgu-apps` (repo-tree, GPL-3.0)
+- **GameStation Retro Cores** — `NamelsMissing/mgu-apps` (repo-tree, GPL-3.0)
+- **GIF Home Network Bridge** — `NamelsMissing/mgu-apps` (repo-tree, GPL-3.0)
+- **Light Show Phone Port** — `NamelsMissing/mgu-apps` (repo-tree, GPL-3.0)
+- **Phone Terminal Bridge** — `NamelsMissing/mgu-apps` (repo-tree, GPL-3.0)
+- **Active Sound Phone Port** — `NamelsMissing/mgu-apps` (repo-tree, GPL-3.0)
+- **Active Sound PCM Output** — `NamelsMissing/mgu-apps` (repo-tree, GPL-3.0)
+- **Video Hub Network Bridge** — `NamelsMissing/mgu-apps` (repo-tree, GPL-3.0)
+- **MGU Audio Diagnostics (read-only)** — `NamelsMissing/mgu-apps` (repo-tree, GPL-3.0)
+- **MGU GameStation** — `NamelsMissing/mgu-apps` (repo-tree, GPL-3.0)
+- **Phone Terminal** — `NamelsMissing/mgu-apps` (repo-tree, GPL-3.0)
+- **MGU Video Hub** — `NamelsMissing/mgu-apps` (repo-tree, GPL-3.0)
 - **Cluster Metrics** — `chyiz/mgu-apps` (repo-tree, GPL-3.0)
 
 ## Правила базы
