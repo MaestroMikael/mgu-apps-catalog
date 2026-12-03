@@ -1,0 +1,177 @@
+{
+ "perea_cluster_themes": [
+  "https://raw.githubusercontent.com/alexpereap/pereaperformance-idrive7-apps/main/docs/images/page-cluster-themes.png",
+  "https://raw.githubusercontent.com/alexpereap/pereaperformance-idrive7-apps/main/docs/images/cluster-gt3.png",
+  "https://raw.githubusercontent.com/alexpereap/pereaperformance-idrive7-apps/main/docs/images/cluster-gt3-map.png"
+ ],
+ "perea_mhd_flex": [
+  "https://raw.githubusercontent.com/alexpereap/pereaperformance-idrive7-apps/main/docs/screens/perea_mhd_flex.png"
+ ],
+ "aref_carcare": [
+  "https://raw.githubusercontent.com/arefahmad/idrive7-apps/main/docs/screenshots/aref_carcare/items.png",
+  "https://raw.githubusercontent.com/arefahmad/idrive7-apps/main/docs/screenshots/aref_carcare/done-earlier.png",
+  "https://raw.githubusercontent.com/arefahmad/idrive7-apps/main/docs/screenshots/aref_carcare/widget.png"
+ ],
+ "aref_carlyrics": [
+  "https://raw.githubusercontent.com/arefahmad/idrive7-apps/main/docs/screenshots/aref_carlyrics/lyrics.png",
+  "https://raw.githubusercontent.com/arefahmad/idrive7-apps/main/docs/screenshots/aref_carlyrics/probe.png",
+  "https://raw.githubusercontent.com/arefahmad/idrive7-apps/main/docs/screenshots/aref_carlyrics/widget.png"
+ ],
+ "aref_drivelog": [
+  "https://raw.githubusercontent.com/arefahmad/idrive7-apps/main/docs/screenshots/aref_drivelog/this-drive.png",
+  "https://raw.githubusercontent.com/arefahmad/idrive7-apps/main/docs/screenshots/aref_drivelog/history.png",
+  "https://raw.githubusercontent.com/arefahmad/idrive7-apps/main/docs/screenshots/aref_drivelog/runs.png"
+ ],
+ "aref_explorer": [
+  "https://raw.githubusercontent.com/arefahmad/idrive7-apps/main/docs/screenshots/aref_explorer/ambient.png",
+  "https://raw.githubusercontent.com/arefahmad/idrive7-apps/main/docs/screenshots/aref_explorer/details.png"
+ ],
+ "aref_faultwatch": [
+  "https://raw.githubusercontent.com/arefahmad/idrive7-apps/main/docs/screenshots/aref_faultwatch/timeline.png",
+  "https://raw.githubusercontent.com/arefahmad/idrive7-apps/main/docs/screenshots/aref_faultwatch/current.png",
+  "https://raw.githubusercontent.com/arefahmad/idrive7-apps/main/docs/screenshots/aref_faultwatch/widget.png"
+ ],
+ "aref_misfire": [
+  "https://raw.githubusercontent.com/arefahmad/idrive7-apps/main/docs/screenshots/aref_misfire/overview.png",
+  "https://raw.githubusercontent.com/arefahmad/idrive7-apps/main/docs/screenshots/aref_misfire/log.png",
+  "https://raw.githubusercontent.com/arefahmad/idrive7-apps/main/docs/screenshots/aref_misfire/drives.png"
+ ],
+ "aurelm_myairplay": [
+  "https://raw.githubusercontent.com/aurelmarius/bmw-apps/main/docs/screenshots/aurelm_myairplay-ready.png",
+  "https://raw.githubusercontent.com/aurelmarius/bmw-apps/main/docs/screenshots/aurelm_myairplay-video.png"
+ ],
+ "aurelm_tvhplayer": [
+  "https://raw.githubusercontent.com/aurelmarius/bmw-apps/main/docs/screenshots/aurelm_tvhplayer-tv.png",
+  "https://raw.githubusercontent.com/aurelmarius/bmw-apps/main/docs/screenshots/aurelm_tvhplayer-guide.png",
+  "https://raw.githubusercontent.com/aurelmarius/bmw-apps/main/docs/screenshots/aurelm_tvhplayer-list.png"
+ ],
+ "aurelm_wheel_heat": [
+  "https://raw.githubusercontent.com/aurelmarius/bmw-apps/main/docs/screenshots/aurelm_wheel_heat-status.png",
+  "https://raw.githubusercontent.com/aurelmarius/bmw-apps/main/docs/screenshots/aurelm_wheel_heat-details.png"
+ ],
+ "cluster_themes": [
+  "https://raw.githubusercontent.com/bimmer-lab/apps/main/docs/images/page-cluster-themes.png",
+  "https://raw.githubusercontent.com/bimmer-lab/apps/main/docs/images/cluster-gt3.png",
+  "https://raw.githubusercontent.com/bimmer-lab/apps/main/docs/images/cluster-gt3-map.png"
+ ],
+ "idrive_hud_widgets": [
+  "https://raw.githubusercontent.com/bimmer-lab/apps/main/docs/images/page-hud-layouts.png",
+  "https://raw.githubusercontent.com/bimmer-lab/apps/main/docs/images/hud-daily.png",
+  "https://raw.githubusercontent.com/bimmer-lab/apps/main/docs/images/hud-sport.png"
+ ],
+ "iteriodev_seats": [
+  "https://raw.githubusercontent.com/IterioDev/car-apps/main/apps/iteriodev_seats/screenshots/seats-driving.png",
+  "https://raw.githubusercontent.com/IterioDev/car-apps/main/apps/iteriodev_seats/screenshots/seats.png",
+  "https://raw.githubusercontent.com/IterioDev/car-apps/main/apps/iteriodev_seats/screenshots/seats-moving.png"
+ ],
+ "iteriodev_turnview": [
+  "https://raw.githubusercontent.com/IterioDev/car-apps/main/apps/iteriodev_turnview/screenshots/home.png",
+  "https://raw.githubusercontent.com/IterioDev/car-apps/main/apps/iteriodev_turnview/screenshots/home-id7.png",
+  "https://raw.githubusercontent.com/IterioDev/car-apps/main/apps/iteriodev_turnview/screenshots/calib.png"
+ ],
+ "edrive2": [
+  "https://raw.githubusercontent.com/eroobeeroo/idrive7-apps/main/docs/screens/edrive2.png",
+  "https://raw.githubusercontent.com/eroobeeroo/idrive7-apps/main/docs/screens/edrive2_battery.png"
+ ],
+ "cluster_centre": [
+  "https://raw.githubusercontent.com/eroobeeroo/idrive7-cluster-info/main/docs/centre/temps.png",
+  "https://raw.githubusercontent.com/eroobeeroo/idrive7-cluster-info/main/docs/centre/fuel.png",
+  "https://raw.githubusercontent.com/eroobeeroo/idrive7-cluster-info/main/docs/centre/warmup.png"
+ ],
+ "cluster_layouts": [
+  "https://raw.githubusercontent.com/eroobeeroo/idrive7-cluster-info/main/docs/analog_sport.png",
+  "https://raw.githubusercontent.com/eroobeeroo/idrive7-cluster-info/main/docs/analog_sport_sport.png",
+  "https://raw.githubusercontent.com/eroobeeroo/idrive7-cluster-info/main/docs/analog_sport_map.png"
+ ],
+ "m_copilot": [
+  "https://raw.githubusercontent.com/hexlay/idrive7-custom-apps/main/docs/screenshots/m_copilot.png",
+  "https://raw.githubusercontent.com/hexlay/idrive7-custom-apps/main/docs/screenshots/m_copilot_topics.png",
+  "https://raw.githubusercontent.com/hexlay/idrive7-custom-apps/main/docs/screenshots/m_copilot_keyboard.png"
+ ],
+ "speed_limit": [
+  "https://raw.githubusercontent.com/hexlay/idrive7-custom-apps/main/docs/screenshots/speed_limit.png",
+  "https://raw.githubusercontent.com/hexlay/idrive7-custom-apps/main/docs/screenshots/speed_limit_show_on.png",
+  "https://raw.githubusercontent.com/hexlay/idrive7-custom-apps/main/docs/screenshots/speed_limit_overspeed.png"
+ ],
+ "spotify": [
+  "https://raw.githubusercontent.com/hexlay/idrive7-custom-apps/main/docs/screenshots/spotify.png",
+  "https://raw.githubusercontent.com/hexlay/idrive7-custom-apps/main/docs/screenshots/spotify_now_playing.png",
+  "https://raw.githubusercontent.com/hexlay/idrive7-custom-apps/main/docs/screenshots/spotify_liked.png"
+ ],
+ "iabadia_m_arcade": [
+  "https://raw.githubusercontent.com/iAbadia/idrive-games/main/apps/iabadia_m_arcade/preview/carousel.gif",
+  "https://raw.githubusercontent.com/iAbadia/idrive-games/main/apps/iabadia_m_arcade/assets/games/2048.png",
+  "https://raw.githubusercontent.com/iAbadia/idrive-games/main/apps/iabadia_m_arcade/assets/games/minesweeper.png"
+ ],
+ "robertn_waze_cluster": [
+  "https://raw.githubusercontent.com/robertnisipeanu/idrive-apps/main/docs/hud/cluster-map.jpg",
+  "https://raw.githubusercontent.com/robertnisipeanu/idrive-apps/main/apps/robertn_waze_cluster/docs/main-carplay.png",
+  "https://raw.githubusercontent.com/robertnisipeanu/idrive-apps/main/apps/robertn_waze_cluster/docs/logs-page.png"
+ ],
+ "ambient_config": [
+  "https://raw.githubusercontent.com/cauliflowermossgrape/idrive7-apps/main/docs/screens/ambient_config.png"
+ ],
+ "brake_test": [
+  "https://raw.githubusercontent.com/cauliflowermossgrape/idrive7-apps/main/docs/media/brake_test.gif"
+ ],
+ "doom": [
+  "https://raw.githubusercontent.com/cauliflowermossgrape/idrive7-apps/main/docs/screens/doom.png"
+ ],
+ "draggy": [
+  "https://raw.githubusercontent.com/cauliflowermossgrape/idrive7-apps/main/docs/media/draggy.gif"
+ ],
+ "dtc_scanner": [
+  "https://raw.githubusercontent.com/cauliflowermossgrape/idrive7-apps/main/docs/screens/dtc_scanner.png"
+ ],
+ "dyno": [
+  "https://raw.githubusercontent.com/cauliflowermossgrape/idrive7-apps/main/docs/screens/dyno.png"
+ ],
+ "edrive": [
+  "https://raw.githubusercontent.com/cauliflowermossgrape/idrive7-apps/main/docs/screens/edrive.png",
+  "https://raw.githubusercontent.com/cauliflowermossgrape/idrive7-apps/main/docs/screens/edrive_log.png",
+  "https://raw.githubusercontent.com/cauliflowermossgrape/idrive7-apps/main/docs/screens/edrive2.png"
+ ],
+ "gforce": [
+  "https://raw.githubusercontent.com/cauliflowermossgrape/idrive7-apps/main/docs/media/gforce.gif"
+ ],
+ "live_adjustments": [
+  "https://raw.githubusercontent.com/cauliflowermossgrape/idrive7-apps/main/docs/screens/live_adjustments.png",
+  "https://raw.githubusercontent.com/cauliflowermossgrape/idrive7-apps/main/docs/screens/live_adjustments_closed.png",
+  "https://raw.githubusercontent.com/cauliflowermossgrape/idrive7-apps/main/docs/screens/live_adjustments_map.png"
+ ],
+ "live_data": [
+  "https://raw.githubusercontent.com/cauliflowermossgrape/idrive7-apps/main/docs/screens/live_data.png",
+  "https://raw.githubusercontent.com/cauliflowermossgrape/idrive7-apps/main/docs/screens/live_data_dial.png",
+  "https://raw.githubusercontent.com/cauliflowermossgrape/idrive7-apps/main/docs/screens/live_data_signals.png"
+ ],
+ "redline": [
+  "https://raw.githubusercontent.com/cauliflowermossgrape/idrive7-apps/main/docs/media/redline-hud.webp",
+  "https://raw.githubusercontent.com/cauliflowermossgrape/idrive7-apps/main/docs/screens/redline.png",
+  "https://raw.githubusercontent.com/cauliflowermossgrape/idrive7-apps/main/docs/screens/redline_hud.png"
+ ],
+ "service": [
+  "https://raw.githubusercontent.com/cauliflowermossgrape/idrive7-apps/main/docs/screens/service.png"
+ ],
+ "warmup": [
+  "https://raw.githubusercontent.com/cauliflowermossgrape/idrive7-apps/main/docs/media/warmup.gif"
+ ],
+ "zf8hp": [
+  "https://raw.githubusercontent.com/cauliflowermossgrape/idrive7-apps/main/docs/screens/zf8hp.png",
+  "https://raw.githubusercontent.com/cauliflowermossgrape/idrive7-apps/main/docs/screens/zf8hp_clutches.png"
+ ],
+ "sys_monitor": [
+  "https://raw.githubusercontent.com/hexlay/idrive7-system-monitor/main/docs/screenshots/sys_monitor.png",
+  "https://raw.githubusercontent.com/hexlay/idrive7-system-monitor/main/docs/screenshots/sys_monitor_processor.png",
+  "https://raw.githubusercontent.com/hexlay/idrive7-system-monitor/main/docs/screenshots/sys_monitor_processes.png"
+ ],
+ "parked_games": [
+  "https://raw.githubusercontent.com/MaxxxFoka/IDRIVE7GAMES/main/docs/media/parked-games/menu.png",
+  "https://raw.githubusercontent.com/MaxxxFoka/IDRIVE7GAMES/main/docs/media/parked-games/lane-runner-result.png",
+  "https://raw.githubusercontent.com/MaxxxFoka/IDRIVE7GAMES/main/docs/media/parked-games/sketchpad.png"
+ ],
+ "adam_shiftlights": [
+  "https://raw.githubusercontent.com/pinguinooo/idrive7-apps/main/docs/ui/home.png",
+  "https://raw.githubusercontent.com/pinguinooo/idrive7-apps/main/docs/ui/hud.png",
+  "https://raw.githubusercontent.com/pinguinooo/idrive7-apps/main/docs/ui/cluster.png"
+ ]
+}

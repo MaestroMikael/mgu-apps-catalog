@@ -28,6 +28,9 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 tools/harvest.py
 
+      - name: найти скриншоты в README авторов
+        run: python3 tools/shots_find.py
+
       - name: скачать скриншоты
         run: python3 tools/shots.py
 

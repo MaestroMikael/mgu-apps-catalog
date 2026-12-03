@@ -143,14 +143,30 @@ CATEGORIES = [
 ]
 
 
+def extra_shots():
+    """Кадры, найденные tools/shots_find.py (наш файл, не трогается harvest)."""
+    global _EXTRA
+    if _EXTRA is None:
+        _EXTRA = {}
+        path = ROOT / "data" / "screenshots.json"
+        if path.exists():
+            _EXTRA = json.loads(path.read_text(encoding="utf-8"))
+    return _EXTRA
+
+
+_EXTRA = None
+
+
 def local_shots(card):
     """Скриншоты, скачанные tools/shots.py, важнее внешних ссылок."""
     folder = ROOT / "screens" / card["id"]
     if folder.is_dir():
-        files = sorted(p for p in folder.iterdir() if p.suffix.lower() in (".png", ".jpg", ".jpeg", ".webp"))
+        files = sorted(p for p in folder.iterdir() if p.suffix.lower() in (".png", ".jpg", ".jpeg", ".webp", ".gif"))
         if files:
             return [f"{(ROOT / 'screens' / card['id'] / f.name).relative_to(ROOT).as_posix()}" for f in files]
-    return card.get("screenshots") or []
+    urls = list(card.get("screenshots") or [])
+    urls += [u for u in (extra_shots().get(card["id"]) or []) if u not in urls]
+    return urls
 
 
 def render_readme(cards):
@@ -202,12 +218,15 @@ def render_readme(cards):
     with_shots = [c for c in cards if local_shots(c)]
     if with_shots:
         lines += ["## Как это выглядит", ""]
-        for card in with_shots:
+        for card in sorted(with_shots, key=lambda c: c["title"].lower()):
+            shots = local_shots(card)
             lines += [f"### {card['title']}", ""]
-            for shot in local_shots(card)[:3]:
-                lines += [f"![{card['title']}]({shot})", ""]
+            lines += [f"![{card['title']}]({shots[0]})", ""]
             if card.get("unique_ru"):
                 lines += [card["unique_ru"], ""]
+            if len(shots) > 1:
+                folder = shots[0].rsplit("/", 1)[0]
+                lines += [f"Ещё {len(shots) - 1}: [{'/'.join(folder.split('/')[-2:])}]({folder})", ""]
 
     pending = [c for c in cards if not artifact_ready(c)]
     if pending:

@@ -41,12 +41,18 @@ def download(url, target_dir, index):
 
 def run(only=None, limit=3):
     SCREENS.mkdir(exist_ok=True)
+    extra = {}
+    extra_file = ROOT / "data" / "screenshots.json"
+    if extra_file.exists():
+        extra = json.loads(extra_file.read_text(encoding="utf-8"))
     total = saved = failed = 0
     for card_file in sorted(APPS.glob("*.json")):
         card = json.loads(card_file.read_text(encoding="utf-8"))
         if only and card["id"] not in only:
             continue
-        urls = (card.get("screenshots") or [])[:limit]
+        urls = list(card.get("screenshots") or [])
+        urls += [u for u in (extra.get(card["id"]) or []) if u not in urls]
+        urls = urls[:limit]
         if not urls:
             continue
         target = SCREENS / card["id"]
