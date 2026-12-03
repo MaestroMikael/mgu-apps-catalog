@@ -1,5 +1,5 @@
 {
-  "id": "chyiz_cluster_metrics",
+  "id": "cluster_metrics",
   "title": "Cluster Metrics",
   "kind": "app",
   "repo": "chyiz/mgu-apps",

@@ -31,6 +31,10 @@ STATUS_RU = {
 
 def load_cards():
     cards, errors, warnings = [], [], []
+    overrides = {}
+    desc_file = ROOT / "data" / "descriptions.ru.json"
+    if desc_file.exists():
+        overrides = json.loads(desc_file.read_text(encoding="utf-8"))
     for path in sorted(APPS.glob("*.json")):
         if path.name.startswith("_"):
             continue
@@ -39,6 +43,10 @@ def load_cards():
         except json.JSONDecodeError as exc:
             errors.append(f"{path.name}: невалидный JSON — {exc}")
             continue
+        # Ручные описания лежат отдельно от карточек: harvest их не затирает.
+        fix = overrides.get(card.get("id"))
+        if fix:
+            card.update({k: v for k, v in fix.items() if not k.startswith("_")})
         card["_file"] = path.name
         cards.append(card)
 
@@ -110,6 +118,7 @@ def to_catalog(card):
 CATEGORIES = [
     ("cluster", "Приборка и HUD"),
     ("diagnostics", "Диагностика и сервис"),
+    ("performance", "Замеры и телеметрия"),
     ("data", "Данные с машины"),
     ("fun", "Музыка, видео, игры"),
     ("comfort", "Комфорт и салон"),

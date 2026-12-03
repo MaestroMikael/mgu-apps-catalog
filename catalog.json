@@ -4,8 +4,8 @@
     {
       "id": "cluster-render",
       "kind": "tool",
-      "title": "Cluster-Render",
-      "description": "Cluster-Render",
+      "title": "Cluster renderer",
+      "description": "Общий рендерер приборки и HUD: через него рисуют карты, темы, камеры и виджеты.",
       "version": "0.8.22",
       "artifact": {
         "name": "cluster-render@0.8.22.tgz",

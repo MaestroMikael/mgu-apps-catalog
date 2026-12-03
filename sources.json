@@ -51,7 +51,7 @@
       "repo": "eroobeeroo/idrive7-cluster-info",
       "layout": "repo-tree",
       "channel": "main",
-      "license": "PolyForm NC",
+      "license": "PolyForm Noncommercial",
       "mirror": false
     },
     {
@@ -59,7 +59,7 @@
       "repo": "eroobeeroo/idrive7-apps",
       "layout": "repo-tree",
       "channel": "main",
-      "license": "PolyForm NC",
+      "license": "PolyForm Noncommercial",
       "mirror": false
     },
     {
