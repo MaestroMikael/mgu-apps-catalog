@@ -1,0 +1,46 @@
+{
+  "id": "jap_sysmon",
+  "title": "iDrive Monitor",
+  "kind": "app",
+  "repo": "JustAnotherPU/mgu-apps",
+  "path": null,
+  "layout": "releases",
+  "channel": "catalog",
+  "version": "1.0.6",
+  "build": null,
+  "pinned": {
+    "commit": null,
+    "tag": "catalog"
+  },
+  "artifact": {
+    "name": "jap_sysmon@1.0.6.tgz",
+    "size": 1127671,
+    "sha256": "8942dc1e87cf271eb07b028566c2c67fa947b546407727c3a3b464918b0d6114",
+    "url": "https://github.com/JustAnotherPU/mgu-apps/releases/download/catalog/jap_sysmon%401.0.6.tgz"
+  },
+  "icon": "https://github.com/JustAnotherPU/mgu-apps/releases/download/catalog/jap_sysmon.png",
+  "iconSha256": "a18bce2ddb06421caa29fcdd3fff0599819956e41eb7c9231f8e0adf653e16ef",
+  "mguHmi": [
+    "ID7"
+  ],
+  "license": "MIT",
+  "requires": [],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "car-tested",
+  "testedOn": "X5 xDrive45e G05 (автор)",
+  "description_ru": "Монитор самой головы: свободная память, история нагрузки, каждый процесс и приложение с потреблением RAM и CPU.",
+  "unique_ru": "Единственное приложение «про саму голову»: по нему видно, какое приложение течёт по памяти и почему тормозит HMI.",
+  "limits_ru": "Только чтение (/proc, /sys). Ставится из релиза `catalog` как готовый пакет; в этом же источнике лежат Tailscale и Node.js 22.",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/JustAnotherPU/mgu-apps",
+    "readme": "https://github.com/JustAnotherPU/mgu-apps/blob/main/README.md"
+  },
+  "checked_at": "2026-12-03",
+  "category": "system"
+}

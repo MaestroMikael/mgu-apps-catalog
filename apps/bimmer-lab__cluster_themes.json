@@ -1,0 +1,50 @@
+{
+  "id": "bimmerlab_cluster_themes",
+  "title": "Cluster Themes",
+  "kind": "app",
+  "repo": "bimmer-lab/apps",
+  "path": "apps/cluster_themes",
+  "layout": "repo-tree",
+  "channel": "main",
+  "version": null,
+  "pinned": {
+    "commit": null,
+    "tag": null
+  },
+  "artifact": null,
+  "mguHmi": [
+    "ID7"
+  ],
+  "license": "MIT",
+  "requires": [
+    "cluster-render>=0.5.1"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "car-tested",
+  "testedOn": "2020 X3 M40i (автор), GT3 и Dyno",
+  "description_ru": "Полностью перерисовывает приборку: 13 тем — GT3, M, M view, Sport, Vector, Minimal, Track, Drag (0–100), Rally (G-метр), Retro 80s, Cruise, Dyno, Ribbon. Тема может следовать за кнопками SPORT / COMFORT / ECO PRO.",
+  "unique_ru": "Умеет вставлять карту Waze внутрь темы (hosting, cluster-render ≥0.8.2) и работать одновременно с HUD-раскладкой (≥0.5.1).",
+  "limits_ru": "Версия 0.19.0 у части машин падает при установке (generateSomeipInterfaces, issue #26) — рабочая копия 0.19.1 есть у alexpereap. Штатная буква передачи BMW остаётся открытой, иначе BMW рисует чёрный квадрат поверх темы.",
+  "screenshots": [
+    "https://raw.githubusercontent.com/bimmer-lab/apps/main/docs/images/cluster-gt3.png",
+    "https://raw.githubusercontent.com/bimmer-lab/apps/main/docs/images/cluster-m.png",
+    "https://raw.githubusercontent.com/bimmer-lab/apps/main/docs/images/cluster-sport.png"
+  ],
+  "links": {
+    "repo": "https://github.com/bimmer-lab/apps",
+    "readme": "https://github.com/bimmer-lab/apps/blob/main/apps/cluster_themes/README.md"
+  },
+  "checked_at": "2026-12-03",
+  "category": "cluster",
+  "upstream": {
+    "stars": 161,
+    "pushed_at": "2026-11-28",
+    "archived": false,
+    "license": "MIT"
+  }
+}

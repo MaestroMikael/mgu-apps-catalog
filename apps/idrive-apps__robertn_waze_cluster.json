@@ -1,0 +1,41 @@
+{
+  "id": "robertn_waze_cluster",
+  "title": "Maps on cluster",
+  "kind": "app",
+  "repo": "robertnisipeanu/idrive-apps",
+  "path": "apps/robertn_waze_cluster",
+  "layout": "releases",
+  "channel": "releases",
+  "version": null,
+  "pinned": {
+    "commit": null,
+    "tag": null
+  },
+  "artifact": null,
+  "mguHmi": [
+    "ID7"
+  ],
+  "license": "GPL-3.0",
+  "requires": [
+    "cluster-render",
+    "waze-on-cluster"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": false,
+    "commands": true,
+    "root": true
+  },
+  "status": "car-tested",
+  "testedOn": "iDrive 7 (массово)",
+  "description_ru": "Показывает карту CarPlay или Android Auto на приборной панели, по желанию — и на HUD. На поддерживаемых машинах включается сам после установки и перезагрузки головы.",
+  "unique_ru": "Единственный способ видеть карту в приборке без телефона на кронштейне: работает и с CarPlay, и с Android Auto.",
+  "limits_ru": "Патчит программу CarPlay (root, с бэкапом и восстановлением при загрузке). Конфликтует с Waze-HUD и «Turn View» на кластере: на приборке одновременно показывается максимум два видео — кластер и HUD.",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/robertnisipeanu/idrive-apps",
+    "readme": "https://github.com/robertnisipeanu/idrive-apps/tree/main/apps/robertn_waze_cluster"
+  },
+  "checked_at": "2026-12-03",
+  "category": "cluster"
+}

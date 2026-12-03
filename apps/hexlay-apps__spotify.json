@@ -1,0 +1,49 @@
+{
+  "id": "hexlay_spotify",
+  "title": "Spotify",
+  "kind": "app",
+  "repo": "hexlay/idrive7-custom-apps",
+  "path": "apps/spotify",
+  "layout": "repo-tree",
+  "channel": "main",
+  "version": null,
+  "pinned": {
+    "commit": null,
+    "tag": null
+  },
+  "artifact": null,
+  "mguHmi": [
+    "ID7"
+  ],
+  "license": "GPL-3.0-or-later",
+  "requires": [
+    "renderer"
+  ],
+  "internet": true,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "unknown",
+  "testedOn": null,
+  "description_ru": "Spotify Connect на центральном экране: паринг QR-кодом с телефона, очередь, лайки, переключение между устройствами Spotify.",
+  "unique_ru": "Единственный способ управлять Spotify с головы без CarPlay — работает поверх любого источника звука.",
+  "limits_ru": "Управление воспроизведением требует Spotify Premium. Нужен интернет-аплинк Store (Wi-Fi, телефон в режиме модема, LTE-свисток), иначе приложение показывает offline.",
+  "screenshots": [
+    "https://raw.githubusercontent.com/hexlay/idrive7-custom-apps/main/docs/screenshots/spotify.png",
+    "https://raw.githubusercontent.com/hexlay/idrive7-custom-apps/main/docs/screenshots/spotify_now_playing.png"
+  ],
+  "links": {
+    "repo": "https://github.com/hexlay/idrive7-custom-apps",
+    "readme": "https://github.com/hexlay/idrive7-custom-apps/blob/main/README.md"
+  },
+  "checked_at": "2026-12-03",
+  "category": "fun",
+  "upstream": {
+    "stars": 33,
+    "pushed_at": "2026-11-25",
+    "archived": false,
+    "license": "GPL-3.0"
+  }
+}

@@ -1,0 +1,236 @@
+#!/usr/bin/env python3
+"""Собирает catalog.json (schema 2) и README.md из карточек apps/*.json.
+
+Запуск:
+    python3 tools/build.py            # собрать catalog.json + README.md
+    python3 tools/build.py --check    # только проверить карточки (для CI)
+
+Карточка = один JSON в apps/. Схема описана в apps/_schema.md.
+В catalog.json попадают только карточки с заполненным artifact: остальные
+остаются в README как «ещё не собрано» — Store не умеет ставить компонент
+без artifact{name,size,sha256,url}.
+"""
+import json
+import pathlib
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+APPS = ROOT / "apps"
+CATALOG = ROOT / "catalog.json"
+README = ROOT / "README.md"
+
+REQUIRED = ("id", "title", "kind", "repo", "layout", "status", "license")
+STATUSES = ("car-tested", "not-car-tested", "unknown", "broken")
+STATUS_RU = {
+    "car-tested": "проверено на машине",
+    "not-car-tested": "только стенд/эмулятор",
+    "unknown": "не проверено",
+    "broken": "не работает",
+}
+
+
+def load_cards():
+    cards, errors, warnings = [], [], []
+    for path in sorted(APPS.glob("*.json")):
+        if path.name.startswith("_"):
+            continue
+        try:
+            card = json.loads(path.read_text(encoding="utf-8"))
+        except json.JSONDecodeError as exc:
+            errors.append(f"{path.name}: невалидный JSON — {exc}")
+            continue
+        card["_file"] = path.name
+        cards.append(card)
+
+    # Источники, у которых один id публикуют несколько авторов: приоритет — порядок
+    # в sources.json (штатные первыми), затем имя файла.
+    rank = {}
+    if (ROOT / "sources.json").exists():
+        for index, source in enumerate(json.loads((ROOT / "sources.json").read_text(encoding="utf-8"))["sources"]):
+            rank[source["id"]] = index
+    cards.sort(key=lambda c: (rank.get(c["_file"].split("__")[0], 999), c["_file"]))
+
+    seen = {}
+    for card in cards:
+        name = card["_file"]
+        for field in REQUIRED:
+            if not card.get(field):
+                errors.append(f"{name}: нет поля {field}")
+        if not card.get("description_ru"):
+            warnings.append(f"{name}: нет description_ru — в каталог пойдёт заголовок")
+        if card.get("status") not in STATUSES:
+            errors.append(f"{name}: status={card.get('status')!r}, допустимо {STATUSES}")
+        if card.get("kind") not in ("app", "tool"):
+            errors.append(f"{name}: kind={card.get('kind')!r}, допустимо app/tool")
+        if card.get("id") in seen:
+            warnings.append(f"{name}: дубль id {card.get('id')} (уже {seen[card['id']]}) — пропущен")
+            card["_skip"] = True
+            continue
+        seen[card.get("id")] = name
+    return cards, errors, warnings
+
+
+def artifact_ready(card):
+    art = card.get("artifact") or {}
+    return all(art.get(k) for k in ("name", "size", "sha256", "url"))
+
+
+def to_catalog(card):
+    """Карточка -> компонент catalog.json (schema 2)."""
+    requires = {}
+    for item in card.get("requires") or []:
+        if ">=" in item:
+            dep, ver = item.split(">=", 1)
+            requires[dep.strip()] = ver.strip()
+        # capability вроде "renderer" в requirements каталога не выражается
+    component = {
+        "id": card["id"],
+        "kind": card["kind"],
+        "title": card["title"],
+        "description": card.get("description_ru") or card["title"],
+        "version": card["version"],
+        "artifact": card["artifact"],
+        "uninstallable": True,
+        "mguHmi": card["mguHmi"],
+    }
+    # "build": "unit" — только для source-пакетов (их собирает голова);
+    # готовый пакет из релизов идёт без build.
+    if card.get("build") == "unit":
+        component["build"] = "unit"
+    if requires:
+        component["requires"] = requires
+    if card.get("author"):
+        component["author"] = card["author"]
+    if card.get("icon"):
+        component["icon"] = card["icon"]
+        component["iconSha256"] = card["iconSha256"]
+    return component
+
+
+CATEGORIES = [
+    ("cluster", "Приборка и HUD"),
+    ("diagnostics", "Диагностика и сервис"),
+    ("data", "Данные с машины"),
+    ("fun", "Музыка, видео, игры"),
+    ("comfort", "Комфорт и салон"),
+    ("system", "Система и сеть"),
+    ("other", "Прочее"),
+]
+
+
+def local_shots(card):
+    """Скриншоты, скачанные tools/shots.py, важнее внешних ссылок."""
+    folder = ROOT / "screens" / card["id"]
+    if folder.is_dir():
+        files = sorted(p for p in folder.iterdir() if p.suffix.lower() in (".png", ".jpg", ".jpeg", ".webp"))
+        if files:
+            return [f"{(ROOT / 'screens' / card['id'] / f.name).relative_to(ROOT).as_posix()}" for f in files]
+    return card.get("screenshots") or []
+
+
+def render_readme(cards):
+    ready = [c for c in cards if artifact_ready(c)]
+    site = json.loads((ROOT / "site.json").read_text(encoding="utf-8")) if (ROOT / "site.json").exists() else {}
+    raw_url = "https://raw.githubusercontent.com/{repo}/{branch}/{path}catalog.json".format(
+        repo=site.get("repo", "<owner>/<repo>"), branch=site.get("branch", "main"), path=site.get("path", ""))
+
+    lines = [
+        "# Приложения для BMW MGU — база",
+        "",
+        "Все известные сторонние приложения, которые запускаются на головных устройствах BMW MGU",
+        "(iDrive 7 / iDrive 8): что делает, чем уникально, где грабли, как выглядит и откуда ставится.",
+        "",
+        "Репозиторий не публикует чужие пакеты. Он собирает карточки и ссылки: ставится всё из",
+        "оригинальных источников авторов (или из нашего каталога, где у приложения есть готовый пакет).",
+        "",
+        f"Приложений в базе: **{len(cards)}** · с готовым пакетом для установки: **{len(ready)}**",
+        "",
+        "**Каталог как источник Store:** добавьте `" + raw_url + "`",
+        "(Store → Settings → Sources → Add source). В нём видны только те приложения, у которых есть",
+        "собранный пакет; остальные ставятся из источника автора — он указан в карточке.",
+        "",
+    ]
+
+    for key, title in CATEGORIES:
+        group = [c for c in cards if (c.get("category") or "other") == key]
+        if not group:
+            continue
+        lines += [
+            f"## {title}",
+            "",
+            "| Приложение | Что делает | HMI | Статус | Лицензия |",
+            "|---|---|---|---|---|",
+        ]
+        for card in sorted(group, key=lambda c: c["title"].lower()):
+            lines.append(
+                "| [{title}]({repo}) | {desc} | {hmi} | {status} | {lic} |".format(
+                    title=card["title"],
+                    repo=card["links"]["repo"],
+                    desc=card.get("description_ru") or card["title"],
+                    hmi="/".join(card["mguHmi"]),
+                    status=STATUS_RU[card["status"]],
+                    lic=card["license"],
+                )
+            )
+        lines.append("")
+
+    with_shots = [c for c in cards if local_shots(c)]
+    if with_shots:
+        lines += ["## Как это выглядит", ""]
+        for card in with_shots:
+            lines += [f"### {card['title']}", ""]
+            for shot in local_shots(card)[:3]:
+                lines += [f"![{card['title']}]({shot})", ""]
+            if card.get("unique_ru"):
+                lines += [card["unique_ru"], ""]
+
+    pending = [c for c in cards if not artifact_ready(c)]
+    if pending:
+        lines += [
+            "## Без готового пакета",
+            "",
+            "Карточки есть, но пакет не собран — приложение ставится из источника автора",
+            "(ссылка в таблице выше):",
+            "",
+        ]
+        for card in pending:
+            lines.append(f"- **{card['title']}** — `{card['repo']}` ({card['layout']}, {card['license']})")
+        lines.append("")
+
+    lines += [
+        "## Правила базы",
+        "",
+        "- В репозитории нет ни BMW SDK, ни собранных `javascript/app.js` — только карточки, описания и ссылки.",
+        "- Версия фиксируется коммитом и sha256; «последняя» версия без пина в каталог не попадает.",
+        "- Лицензия указывается всегда; PolyForm Noncommercial/Strict и «пакеты без исходников» не зеркалируются.",
+        "- Статус «проверено на машине» ставится только после запуска на реальной голове.",
+        "",
+    ]
+    return "\n".join(lines)
+
+
+def main():
+    check_only = "--check" in sys.argv
+    cards, errors, warnings = load_cards()
+    for warning in warnings:
+        print(f"ВНИМАНИЕ  {warning}", file=sys.stderr)
+    for error in errors:
+        print(f"ОШИБКА  {error}", file=sys.stderr)
+    if errors:
+        return 1
+
+    active = [c for c in cards if not c.get("_skip")]
+    ready = [c for c in active if artifact_ready(c)]
+    catalog = {"schema": 2, "components": [to_catalog(c) for c in ready]}
+    print(f"карточек: {len(active)}, в каталоге: {len(ready)}, ждут сборки: {len(active) - len(ready)}")
+    if check_only:
+        return 0
+
+    CATALOG.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    README.write_text(render_readme(active), encoding="utf-8")
+    print(f"записано: {CATALOG.name}, {README.name}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

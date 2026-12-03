@@ -1,0 +1,42 @@
+{
+  "id": "iteriodev_seats",
+  "title": "Seats",
+  "kind": "app",
+  "repo": "IterioDev/car-apps",
+  "path": "apps/iteriodev_seats",
+  "layout": "repo-tree",
+  "channel": "tags",
+  "version": null,
+  "pinned": {
+    "commit": null,
+    "tag": null
+  },
+  "artifact": null,
+  "mguHmi": [
+    "ID7",
+    "ID8"
+  ],
+  "license": "PolyForm Strict",
+  "requires": [
+    "renderer",
+    "iteriodev-comfort"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": false,
+    "commands": true,
+    "root": false
+  },
+  "status": "car-tested",
+  "testedOn": "ID7 / ID8 (автор)",
+  "description_ru": "Движение сидений водителя и пассажира с центрального экрана, в том числе на ходу: каждое сиденье сбоку со своими кнопками, по три памяти на сиденье, «джентльмен-функция» и easy exit по открытию двери.",
+  "unique_ru": "Сиденья, которые в штатном меню спрятаны на три уровня вглубь, вынесены на одну страницу с наглядной схемой.",
+  "limits_ru": "Двигает сиденья реальными командами в блоки — не для экспериментов на ходу. Easy exit и «джентльмен» работают только на стоянке.",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/IterioDev/car-apps",
+    "readme": "https://github.com/IterioDev/car-apps/tree/main/apps/iteriodev_seats"
+  },
+  "checked_at": "2026-12-03",
+  "category": "comfort"
+}

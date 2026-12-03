@@ -1,0 +1,7 @@
+{
+  "repo": "MaestroMikael/mgu-apps-catalog",
+  "branch": "main",
+  "path": "",
+  "private": false,
+  "note": "Каталог сторонних приложений для MGU. Свой репозиторий из него не публикуется: live_params живёт отдельно в MaestroMikael/Mgu_apps."
+}

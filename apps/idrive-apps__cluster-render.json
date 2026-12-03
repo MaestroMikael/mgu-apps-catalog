@@ -1,0 +1,44 @@
+{
+  "id": "cluster-render",
+  "title": "Cluster-Render",
+  "kind": "tool",
+  "repo": "robertnisipeanu/idrive-apps",
+  "path": null,
+  "layout": "releases",
+  "channel": "releases",
+  "version": "0.8.22",
+  "artifact": {
+    "name": "cluster-render@0.8.22.tgz",
+    "size": 1076521,
+    "sha256": "3f9ce10b63ba268eaaa632e6783a3024f907e7f6e0300da004090b4019dbf0d4",
+    "url": "https://github.com/robertnisipeanu/idrive-apps/releases/download/cluster-render%400.8.22/cluster-render%400.8.22.tgz"
+  },
+  "license": "GPL-3.0",
+  "requires": [],
+  "mguHmi": [
+    "ID7"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "unknown",
+  "testedOn": null,
+  "description_ru": "",
+  "unique_ru": "",
+  "limits_ru": "",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/robertnisipeanu/idrive-apps"
+  },
+  "upstream": {
+    "stars": 537,
+    "pushed_at": "2026-12-03",
+    "archived": false,
+    "license": "GPL-3.0"
+  },
+  "checked_at": "2026-12-03",
+  "category": "system"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "cluster_info",
+  "title": "Cluster Info",
+  "kind": "app",
+  "repo": "eroobeeroo/idrive7-apps",
+  "path": "apps/cluster_info",
+  "layout": "repo-tree",
+  "channel": "main",
+  "license": "PolyForm NC",
+  "requires": [],
+  "mguHmi": [
+    "ID7"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "unknown",
+  "testedOn": null,
+  "description_ru": "",
+  "unique_ru": "",
+  "limits_ru": "",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/eroobeeroo/idrive7-apps"
+  },
+  "upstream": {
+    "stars": 8,
+    "pushed_at": "2026-12-01",
+    "archived": false,
+    "license": "NOASSERTION"
+  },
+  "checked_at": "2026-12-03"
+}

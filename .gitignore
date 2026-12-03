@@ -1,0 +1,4 @@
+# отчёт обхода источников (генерируется tools/harvest.py)
+state/
+__pycache__/
+*.pyc

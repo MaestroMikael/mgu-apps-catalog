@@ -1,0 +1,41 @@
+{
+  "schema": 2,
+  "components": [
+    {
+      "id": "cluster-render",
+      "kind": "tool",
+      "title": "Cluster-Render",
+      "description": "Cluster-Render",
+      "version": "0.8.22",
+      "artifact": {
+        "name": "cluster-render@0.8.22.tgz",
+        "size": 1076521,
+        "sha256": "3f9ce10b63ba268eaaa632e6783a3024f907e7f6e0300da004090b4019dbf0d4",
+        "url": "https://github.com/robertnisipeanu/idrive-apps/releases/download/cluster-render%400.8.22/cluster-render%400.8.22.tgz"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "jap_sysmon",
+      "kind": "app",
+      "title": "iDrive Monitor",
+      "description": "Монитор самой головы: свободная память, история нагрузки, каждый процесс и приложение с потреблением RAM и CPU.",
+      "version": "1.0.6",
+      "artifact": {
+        "name": "jap_sysmon@1.0.6.tgz",
+        "size": 1127671,
+        "sha256": "8942dc1e87cf271eb07b028566c2c67fa947b546407727c3a3b464918b0d6114",
+        "url": "https://github.com/JustAnotherPU/mgu-apps/releases/download/catalog/jap_sysmon%401.0.6.tgz"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "https://github.com/JustAnotherPU/mgu-apps/releases/download/catalog/jap_sysmon.png",
+      "iconSha256": "a18bce2ddb06421caa29fcdd3fff0599819956e41eb7c9231f8e0adf653e16ef"
+    }
+  ]
+}

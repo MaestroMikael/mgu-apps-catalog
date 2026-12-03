@@ -1,0 +1,43 @@
+{
+  "id": "iteriodev_turnview",
+  "title": "Turn View",
+  "kind": "app",
+  "repo": "IterioDev/car-apps",
+  "path": "apps/iteriodev_turnview",
+  "layout": "repo-tree",
+  "channel": "tags",
+  "version": null,
+  "pinned": {
+    "commit": null,
+    "tag": null
+  },
+  "artifact": null,
+  "mguHmi": [
+    "ID7",
+    "ID8"
+  ],
+  "license": "PolyForm Strict",
+  "requires": [
+    "renderer",
+    "cluster-render",
+    "iteriodev-turnview"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "car-tested",
+  "testedOn": "ID8 (в основном), ID7",
+  "description_ru": "Камера переднего вида в приборке, плюс карточка поворота и синие шевроны у поворота — из BMW-навигации, CarPlay или Android Auto. Камера показывается и без маршрута.",
+  "unique_ru": "Заполняет приборку тем, что раньше было только в штатной навигации: кадр камеры + подсказка поворота в одном месте.",
+  "limits_ru": "На ID8 после установки надо выбрать «Turn View AR» в меню виджетов кластера; на ID7 после каждого старта включается заново. Не совмещать с Maps on cluster на кластере — на приборке максимум два видео.",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/IterioDev/car-apps",
+    "readme": "https://github.com/IterioDev/car-apps/tree/main/apps/iteriodev_turnview"
+  },
+  "checked_at": "2026-12-03",
+  "category": "cluster"
+}

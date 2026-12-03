@@ -1,0 +1,325 @@
+{
+  "schema": 1,
+  "note": "Источники сторонних приложений для MGU (проверены 03.12.2026). layout: repo-tree (mgu-repo.json в корне), releases (<id>@<ver>.tgz в GitHub Releases), catalog (catalog.json по URL). mirror: можно ли перезаливать пакеты (по лицензии).",
+  "sources": [
+    {
+      "id": "idrive7-apps",
+      "repo": "cauliflowermossgrape/idrive7-apps",
+      "layout": "repo-tree",
+      "channel": "main",
+      "license": "MIT",
+      "mirror": true,
+      "builtin": true
+    },
+    {
+      "id": "idrive-apps",
+      "repo": "robertnisipeanu/idrive-apps",
+      "layout": "releases",
+      "channel": "releases",
+      "license": "GPL-3.0",
+      "mirror": true,
+      "builtin": true
+    },
+    {
+      "id": "car-apps",
+      "repo": "IterioDev/car-apps",
+      "layout": "repo-tree",
+      "channel": "tags",
+      "license": "PolyForm Strict",
+      "mirror": false,
+      "builtin": true
+    },
+    {
+      "id": "idrive7-system-monitor",
+      "repo": "hexlay/idrive7-system-monitor",
+      "layout": "repo-tree",
+      "channel": "main",
+      "license": "GPL-3.0",
+      "mirror": true,
+      "builtin": true
+    },
+    {
+      "id": "bimmer-lab",
+      "repo": "bimmer-lab/apps",
+      "layout": "repo-tree",
+      "channel": "main",
+      "license": "MIT",
+      "mirror": true
+    },
+    {
+      "id": "eroobeeroo-cluster",
+      "repo": "eroobeeroo/idrive7-cluster-info",
+      "layout": "repo-tree",
+      "channel": "main",
+      "license": "PolyForm NC",
+      "mirror": false
+    },
+    {
+      "id": "eroobeeroo-apps",
+      "repo": "eroobeeroo/idrive7-apps",
+      "layout": "repo-tree",
+      "channel": "main",
+      "license": "PolyForm NC",
+      "mirror": false
+    },
+    {
+      "id": "hexlay-apps",
+      "repo": "hexlay/idrive7-custom-apps",
+      "layout": "repo-tree",
+      "channel": "main",
+      "license": "GPL-3.0",
+      "mirror": true
+    },
+    {
+      "id": "arefahmad",
+      "repo": "arefahmad/idrive7-apps",
+      "layout": "repo-tree",
+      "channel": "main",
+      "license": "MIT",
+      "mirror": true
+    },
+    {
+      "id": "pinguinooo",
+      "repo": "pinguinooo/idrive7-apps",
+      "layout": "repo-tree",
+      "channel": "main",
+      "license": "MIT",
+      "mirror": true
+    },
+    {
+      "id": "aurelmarius-apps",
+      "repo": "aurelmarius/bmw-apps",
+      "layout": "repo-tree",
+      "channel": "main",
+      "license": "не указана",
+      "mirror": false
+    },
+    {
+      "id": "aurelmarius-games",
+      "repo": "aurelmarius/bmw-games",
+      "layout": "repo-tree",
+      "channel": "main",
+      "license": "не указана",
+      "mirror": false
+    },
+    {
+      "id": "namelsmissing",
+      "repo": "NamelsMissing/mgu-apps",
+      "layout": "repo-tree",
+      "channel": "main",
+      "license": "GPL-3.0",
+      "mirror": true
+    },
+    {
+      "id": "benspa900",
+      "repo": "benspa900/mon-vitals-idrive7",
+      "layout": "repo-tree",
+      "channel": "main",
+      "license": "MIT",
+      "mirror": true
+    },
+    {
+      "id": "cruzen991",
+      "repo": "cruzen991/Cluster",
+      "layout": "repo-tree",
+      "channel": "main",
+      "license": "не указана",
+      "mirror": false
+    },
+    {
+      "id": "sergshamiryan",
+      "repo": "sergshamiryan/mgu-gear-cluster",
+      "layout": "repo-tree",
+      "channel": "main",
+      "license": "не указана",
+      "mirror": false
+    },
+    {
+      "id": "kxrxh-doodle",
+      "repo": "kxrxh/doodle-jump-mgu",
+      "layout": "repo-tree",
+      "channel": "main",
+      "license": "MIT",
+      "mirror": true
+    },
+    {
+      "id": "iabadia",
+      "repo": "iAbadia/idrive-games",
+      "layout": "repo-tree",
+      "channel": "main",
+      "license": "GPL-3.0",
+      "mirror": true
+    },
+    {
+      "id": "mistergahan",
+      "repo": "mistergahan/mgu-backgammon",
+      "layout": "repo-tree",
+      "channel": "main",
+      "license": "GPL-3.0",
+      "mirror": true
+    },
+    {
+      "id": "chyiz-apps",
+      "repo": "chyiz/mgu-apps",
+      "layout": "repo-tree",
+      "channel": "main",
+      "license": "GPL-3.0",
+      "mirror": true
+    },
+    {
+      "id": "chyiz-metrics",
+      "repo": "chyiz/idrive7-cluster-metrics",
+      "layout": "repo-tree",
+      "channel": "main",
+      "license": "GPL-3.0",
+      "mirror": true
+    },
+    {
+      "id": "pllanaio",
+      "repo": "pllanaio/mgu-browser",
+      "layout": "repo-tree",
+      "channel": "main",
+      "license": "MIT",
+      "mirror": true
+    },
+    {
+      "id": "leonit-k",
+      "repo": "leonit-k/idrive7-cluster",
+      "layout": "repo-tree",
+      "channel": "main",
+      "license": "GPL-3.0",
+      "mirror": true
+    },
+    {
+      "id": "impossible43",
+      "repo": "Impossible43/vlad-mgu-apps",
+      "layout": "repo-tree",
+      "channel": "main",
+      "license": "не указана",
+      "mirror": false
+    },
+    {
+      "id": "dimonprograms",
+      "repo": "DimonPrograms/dimonprograms-apps",
+      "layout": "repo-tree",
+      "channel": "main",
+      "license": "MIT",
+      "mirror": true
+    },
+    {
+      "id": "maxxxfoka",
+      "repo": "MaxxxFoka/IDRIVE7GAMES",
+      "layout": "repo-tree",
+      "channel": "main",
+      "license": "MIT",
+      "mirror": true
+    },
+    {
+      "id": "darkmuse1",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "layout": "repo-tree",
+      "channel": "main",
+      "license": "MIT",
+      "mirror": false,
+      "note": "mgu_unified собирается закрытым скриптом — не зеркалировать"
+    },
+    {
+      "id": "alexpereap",
+      "repo": "alexpereap/pereaperformance-idrive7-apps",
+      "layout": "repo-tree",
+      "channel": "main",
+      "license": "MIT",
+      "mirror": true
+    },
+    {
+      "id": "kern4466",
+      "repo": "kern4466/mgu-store-ua",
+      "layout": "repo-tree",
+      "channel": "main",
+      "license": "GPL-3.0",
+      "mirror": false,
+      "note": "конфликт id с mgu-store"
+    },
+    {
+      "id": "justanotherpu-apps",
+      "repo": "JustAnotherPU/mgu-apps",
+      "layout": "releases",
+      "channel": "catalog",
+      "license": "MIT",
+      "mirror": true
+    },
+    {
+      "id": "justanotherpu-ridewatch",
+      "repo": "JustAnotherPU/ridewatch",
+      "layout": "releases",
+      "channel": "catalog",
+      "license": "GPL-3.0",
+      "mirror": true
+    },
+    {
+      "id": "justanotherpu-moonride",
+      "repo": "JustAnotherPU/moonride",
+      "layout": "releases",
+      "channel": "catalog",
+      "license": "GPL-3.0",
+      "mirror": true
+    },
+    {
+      "id": "justanotherpu-wazehud",
+      "repo": "JustAnotherPU/waze-hud",
+      "layout": "releases",
+      "channel": "catalog",
+      "license": "GPL-3.0",
+      "mirror": true
+    },
+    {
+      "id": "vizualyse",
+      "repo": "Vizualyse/idrive-apps",
+      "layout": "releases",
+      "channel": "catalog",
+      "license": "GPL-3.0",
+      "mirror": true
+    },
+    {
+      "id": "noth4m4d",
+      "repo": "noth4m4d/mgu-hamadstools",
+      "layout": "releases",
+      "channel": "catalog",
+      "license": "GPL-3.0",
+      "mirror": true
+    },
+    {
+      "id": "drake1804",
+      "repo": "Drake1804/bube-releases",
+      "layout": "releases",
+      "channel": "catalog",
+      "license": "GPL-3.0",
+      "mirror": true
+    },
+    {
+      "id": "evangoyuk",
+      "repo": "evangoyuk/mgu-store-apps",
+      "layout": "releases",
+      "channel": "mgu-store",
+      "license": "MIT",
+      "mirror": false,
+      "note": "пакеты без исходников"
+    },
+    {
+      "id": "istt1899-x3",
+      "repo": "istt1899/x3",
+      "layout": "catalog",
+      "channel": "main",
+      "license": "не указана",
+      "mirror": false
+    },
+    {
+      "id": "istt1899-kaluga",
+      "repo": "istt1899/bmw-kaluga-cameras",
+      "layout": "catalog",
+      "channel": "main",
+      "license": "GPL-3.0",
+      "mirror": true
+    }
+  ]
+}

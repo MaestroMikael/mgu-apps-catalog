@@ -1,0 +1,48 @@
+{
+  "id": "doom",
+  "title": "Doom",
+  "kind": "app",
+  "repo": "cauliflowermossgrape/idrive7-apps",
+  "path": "apps/doom",
+  "layout": "repo-tree",
+  "channel": "main",
+  "version": null,
+  "pinned": {
+    "commit": null,
+    "tag": null
+  },
+  "artifact": null,
+  "mguHmi": [
+    "ID7",
+    "ID8"
+  ],
+  "license": "MIT",
+  "requires": [
+    "renderer",
+    "mgu-inputgate"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "car-tested",
+  "testedOn": "iDrive 7",
+  "description_ru": "Doom (Freedoom: Phase 1) на экране iDrive: меню со всеми настройками, игра на весь экран, управление контроллером, BACK — выход в меню с сохранением.",
+  "unique_ru": "Доказательство, что рендерер головы тянет 60 fps в полном разрешении — с него началась вся история с играми.",
+  "limits_ru": "Играть только на стоянке. Нужен контроллер iDrive (mgu-inputgate), без него меню не пройти.",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/cauliflowermossgrape/idrive7-apps",
+    "readme": "https://github.com/cauliflowermossgrape/idrive7-apps/tree/main/apps/doom"
+  },
+  "checked_at": "2026-12-03",
+  "category": "fun",
+  "upstream": {
+    "stars": 840,
+    "pushed_at": "2026-12-02",
+    "archived": false,
+    "license": "MIT"
+  }
+}

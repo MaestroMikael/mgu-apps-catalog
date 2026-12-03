@@ -1,0 +1,43 @@
+{
+  "id": "chyiz_cluster_metrics",
+  "title": "Cluster Metrics",
+  "kind": "app",
+  "repo": "chyiz/mgu-apps",
+  "path": "idrive7-cluster-metrics/apps/cluster_metrics",
+  "layout": "repo-tree",
+  "channel": "main",
+  "version": null,
+  "pinned": {
+    "commit": null,
+    "tag": null
+  },
+  "artifact": null,
+  "mguHmi": [
+    "ID7"
+  ],
+  "license": "GPL-3.0",
+  "requires": [
+    "cluster-render>=0.4.0"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "car-tested",
+  "testedOn": "BMW G30 530e (автор)",
+  "description_ru": "«Stock+» для приборки и HUD: штатные шкалы, карта и HUD остаются, но добавляются расход и живая мощность под скоростью, передача рядом с D, реальное торможение колодками (отдельно от рекуперации), температуры по углам.",
+  "unique_ru": "Не заменяет приборку целиком, а вписывает данные в свободные места — можно держать штатный вид. Виджеты справа переключаются кнопкой BC на руле.",
+  "limits_ru": "WIP, проверено только на G30 530e; BMW перестаёт показывать свой правый BC-виджет, когда приложение рисует вне карты — автор перерисовывает его сам.",
+  "screenshots": [
+    "https://raw.githubusercontent.com/chyiz/idrive7-cluster-metrics/main/docs/images/cluster-driving.jpg",
+    "https://raw.githubusercontent.com/chyiz/idrive7-cluster-metrics/main/docs/images/hud-navigation.jpg"
+  ],
+  "links": {
+    "repo": "https://github.com/chyiz/mgu-apps",
+    "readme": "https://github.com/chyiz/idrive7-cluster-metrics/blob/main/README.md"
+  },
+  "checked_at": "2026-12-03",
+  "category": "cluster"
+}

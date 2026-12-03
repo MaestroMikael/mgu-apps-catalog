@@ -1,0 +1,45 @@
+{
+  "id": "dtc_scanner",
+  "title": "Fault Scanner",
+  "kind": "app",
+  "repo": "cauliflowermossgrape/idrive7-apps",
+  "path": "apps/dtc_scanner",
+  "layout": "repo-tree",
+  "channel": "main",
+  "version": null,
+  "pinned": {
+    "commit": null,
+    "tag": null
+  },
+  "artifact": null,
+  "mguHmi": [
+    "ID7",
+    "ID8"
+  ],
+  "license": "MIT",
+  "requires": [],
+  "internet": false,
+  "safe": {
+    "readOnly": false,
+    "commands": true,
+    "root": false
+  },
+  "status": "car-tested",
+  "testedOn": "iDrive 7 (массово), ID8",
+  "description_ru": "Читает и стирает память ошибок во всех блоках управления машины, показывает активные сообщения Check Control.",
+  "unique_ru": "Первый сканер ошибок, который появился на голове: работает по штатной диагностике, без адаптеров и телефона.",
+  "limits_ru": "Стирание ошибок — это запись в блоки: после стирания неисправность может вернуться не сразу, а сохранённые данные о причине пропадут. Для разбора лучше сначала сохранить список.",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/cauliflowermossgrape/idrive7-apps",
+    "readme": "https://github.com/cauliflowermossgrape/idrive7-apps/tree/main/apps/dtc_scanner"
+  },
+  "checked_at": "2026-12-03",
+  "category": "diagnostics",
+  "upstream": {
+    "stars": 840,
+    "pushed_at": "2026-12-02",
+    "archived": false,
+    "license": "MIT"
+  }
+}

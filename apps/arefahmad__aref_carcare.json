@@ -1,0 +1,38 @@
+{
+  "id": "arefahmad_carcare",
+  "title": "Car Care",
+  "kind": "app",
+  "repo": "arefahmad/idrive7-apps",
+  "path": "apps/aref_carcare",
+  "layout": "repo-tree",
+  "channel": "main",
+  "version": null,
+  "pinned": {
+    "commit": null,
+    "tag": null
+  },
+  "artifact": null,
+  "mguHmi": [
+    "ID7"
+  ],
+  "license": "MIT",
+  "requires": [],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "not-car-tested",
+  "testedOn": null,
+  "description_ru": "Свои интервалы ТО по одометру машины: масло каждые 5 000 км, свечи, катушки, жидкости, фильтры — отдельно от штатного CBS.",
+  "unique_ru": "Для тех, кто меняет масло сам, но хочет сохранить бесплатное обслуживание BMW по CBS.",
+  "limits_ru": "На машине не тестировалось (по README автора). Только чтение, ничего не пишет в блоки.",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/arefahmad/idrive7-apps",
+    "readme": "https://github.com/arefahmad/idrive7-apps/blob/main/apps/aref_carcare/README.md"
+  },
+  "checked_at": "2026-12-03",
+  "category": "diagnostics"
+}
