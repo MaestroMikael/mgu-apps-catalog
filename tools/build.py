@@ -35,6 +35,10 @@ def load_cards():
     desc_file = ROOT / "data" / "descriptions.ru.json"
     if desc_file.exists():
         overrides = json.loads(desc_file.read_text(encoding="utf-8"))
+    auto = {}
+    auto_file = ROOT / "data" / "auto.json"
+    if auto_file.exists():
+        auto = json.loads(auto_file.read_text(encoding="utf-8"))
     for path in sorted(APPS.glob("*.json")):
         if path.name.startswith("_"):
             continue
@@ -47,6 +51,18 @@ def load_cards():
         fix = overrides.get(card.get("id"))
         if fix:
             card.update({k: v for k, v in fix.items() if not k.startswith("_")})
+        else:
+            # черновая классификация — только там, где ручного текста нет
+            draft = auto.get(card.get("id"))
+            if draft:
+                for key, value in draft.items():
+                    if key == "category" and card.get("category") in (None, "other"):
+                        card["category"] = value
+                    else:
+                        card.setdefault(key, value)
+        if not isinstance(card, dict):
+            errors.append(f"{path.name}: ожидался объект карточки")
+            continue
         card["_file"] = path.name
         cards.append(card)
 
@@ -237,7 +253,13 @@ def main():
 
     CATALOG.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     README.write_text(render_readme(active), encoding="utf-8")
-    print(f"записано: {CATALOG.name}, {README.name}")
+    index = [{"id": c["id"], "title": c["title"], "category": c.get("category") or "other",
+              "manual": bool(c.get("description_ru") and c["id"] in json.loads(
+                  (ROOT / "data" / "descriptions.ru.json").read_text(encoding="utf-8"))
+                  if (ROOT / "data" / "descriptions.ru.json").exists() else False)}
+             for c in active]
+    (ROOT / "data" / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"записано: {CATALOG.name}, {README.name}, data/index.json")
     return 0
 
 

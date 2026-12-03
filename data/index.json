@@ -1,0 +1,344 @@
+[
+ {
+  "id": "ambient_config",
+  "title": "Ambient config",
+  "category": "comfort",
+  "manual": true
+ },
+ {
+  "id": "brake_test",
+  "title": "Brake Test",
+  "category": "performance",
+  "manual": true
+ },
+ {
+  "id": "car_vitals",
+  "title": "M Vitals",
+  "category": "data",
+  "manual": true
+ },
+ {
+  "id": "doom",
+  "title": "Doom",
+  "category": "fun",
+  "manual": false
+ },
+ {
+  "id": "draggy",
+  "title": "Drag Timer",
+  "category": "performance",
+  "manual": true
+ },
+ {
+  "id": "dtc_scanner",
+  "title": "Fault Scanner",
+  "category": "diagnostics",
+  "manual": false
+ },
+ {
+  "id": "dyno",
+  "title": "Virtual Dyno",
+  "category": "performance",
+  "manual": true
+ },
+ {
+  "id": "edrive",
+  "title": "eDrive",
+  "category": "data",
+  "manual": true
+ },
+ {
+  "id": "gforce",
+  "title": "G-Force",
+  "category": "performance",
+  "manual": true
+ },
+ {
+  "id": "live_adjustments",
+  "title": "Engine Config",
+  "category": "performance",
+  "manual": true
+ },
+ {
+  "id": "live_data",
+  "title": "Live Data",
+  "category": "data",
+  "manual": true
+ },
+ {
+  "id": "redline",
+  "title": "Redline",
+  "category": "cluster",
+  "manual": false
+ },
+ {
+  "id": "service",
+  "title": "Service",
+  "category": "diagnostics",
+  "manual": true
+ },
+ {
+  "id": "warmup",
+  "title": "Warm-Up",
+  "category": "diagnostics",
+  "manual": true
+ },
+ {
+  "id": "zf8hp",
+  "title": "Transmission Config",
+  "category": "data",
+  "manual": true
+ },
+ {
+  "id": "cluster-render",
+  "title": "Cluster renderer",
+  "category": "system",
+  "manual": true
+ },
+ {
+  "id": "robertn_waze_cluster",
+  "title": "Maps on cluster",
+  "category": "cluster",
+  "manual": false
+ },
+ {
+  "id": "iteriodev_seats",
+  "title": "Seats",
+  "category": "comfort",
+  "manual": false
+ },
+ {
+  "id": "iteriodev_turnview",
+  "title": "Turn View",
+  "category": "cluster",
+  "manual": false
+ },
+ {
+  "id": "sys_monitor",
+  "title": "System Monitor",
+  "category": "system",
+  "manual": true
+ },
+ {
+  "id": "cluster_themes",
+  "title": "Cluster Themes",
+  "category": "cluster",
+  "manual": false
+ },
+ {
+  "id": "idrive_hud_widgets",
+  "title": "HUD Widgets",
+  "category": "cluster",
+  "manual": true
+ },
+ {
+  "id": "cluster_centre",
+  "title": "Cluster Centre",
+  "category": "cluster",
+  "manual": true
+ },
+ {
+  "id": "cluster_info",
+  "title": "Cluster Info",
+  "category": "cluster",
+  "manual": true
+ },
+ {
+  "id": "cluster_layouts",
+  "title": "Cluster Layouts",
+  "category": "cluster",
+  "manual": true
+ },
+ {
+  "id": "edrive2",
+  "title": "eDrive Live",
+  "category": "data",
+  "manual": true
+ },
+ {
+  "id": "light_show",
+  "title": "Light Show",
+  "category": "fun",
+  "manual": true
+ },
+ {
+  "id": "m_copilot",
+  "title": "M-Copilot",
+  "category": "data",
+  "manual": true
+ },
+ {
+  "id": "speed_limit",
+  "title": "Speed Limit",
+  "category": "cluster",
+  "manual": true
+ },
+ {
+  "id": "spotify",
+  "title": "Spotify",
+  "category": "fun",
+  "manual": false
+ },
+ {
+  "id": "aref_carcare",
+  "title": "Car Care",
+  "category": "diagnostics",
+  "manual": false
+ },
+ {
+  "id": "active_sound",
+  "title": "Active Sound",
+  "category": "system",
+  "manual": false
+ },
+ {
+  "id": "cluster_lyrics",
+  "title": "Cluster Lyrics",
+  "category": "cluster",
+  "manual": false
+ },
+ {
+  "id": "custom_cluster",
+  "title": "Custom Cluster",
+  "category": "cluster",
+  "manual": false
+ },
+ {
+  "id": "dpf_monitor",
+  "title": "DPF Monitor",
+  "category": "diagnostics",
+  "manual": false
+ },
+ {
+  "id": "eco_coach",
+  "title": "Eco Coach",
+  "category": "other",
+  "manual": false
+ },
+ {
+  "id": "equalizer",
+  "title": "Equalizer DSP (experimental)",
+  "category": "system",
+  "manual": false
+ },
+ {
+  "id": "g21_ambient",
+  "title": "G21 Ambient",
+  "category": "comfort",
+  "manual": false
+ },
+ {
+  "id": "g21_wheelheat",
+  "title": "G21 Heating Comfort",
+  "category": "comfort",
+  "manual": false
+ },
+ {
+  "id": "gif_home",
+  "title": "GIF Home",
+  "category": "other",
+  "manual": false
+ },
+ {
+  "id": "light_flasher",
+  "title": "Light Flasher",
+  "category": "comfort",
+  "manual": false
+ },
+ {
+  "id": "mgu-equalizer-dsp",
+  "title": "Equalizer PCM DSP",
+  "category": "system",
+  "manual": false
+ },
+ {
+  "id": "mgu-game-net",
+  "title": "GameStation Phone Port",
+  "category": "system",
+  "manual": false
+ },
+ {
+  "id": "mgu-gamestation-audio",
+  "title": "GameStation PCM Output",
+  "category": "fun",
+  "manual": false
+ },
+ {
+  "id": "mgu-gamestation-retro",
+  "title": "GameStation Retro Cores",
+  "category": "fun",
+  "manual": false
+ },
+ {
+  "id": "mgu-gif-net",
+  "title": "GIF Home Network Bridge",
+  "category": "system",
+  "manual": false
+ },
+ {
+  "id": "mgu-light-net",
+  "title": "Light Show Phone Port",
+  "category": "system",
+  "manual": false
+ },
+ {
+  "id": "mgu-phone-bridge",
+  "title": "Phone Terminal Bridge",
+  "category": "system",
+  "manual": false
+ },
+ {
+  "id": "mgu-sound-net",
+  "title": "Active Sound Phone Port",
+  "category": "system",
+  "manual": false
+ },
+ {
+  "id": "mgu-sound-pcm",
+  "title": "Active Sound PCM Output",
+  "category": "system",
+  "manual": false
+ },
+ {
+  "id": "mgu-video-net",
+  "title": "Video Hub Network Bridge",
+  "category": "system",
+  "manual": false
+ },
+ {
+  "id": "mgu_audio_diagnostics",
+  "title": "MGU Audio Diagnostics (read-only)",
+  "category": "diagnostics",
+  "manual": false
+ },
+ {
+  "id": "mgu_gamestation",
+  "title": "MGU GameStation",
+  "category": "fun",
+  "manual": false
+ },
+ {
+  "id": "mgu_phone_terminal",
+  "title": "Phone Terminal",
+  "category": "system",
+  "manual": false
+ },
+ {
+  "id": "mgu_video_hub",
+  "title": "MGU Video Hub",
+  "category": "fun",
+  "manual": false
+ },
+ {
+  "id": "cluster_metrics",
+  "title": "Cluster Metrics",
+  "category": "cluster",
+  "manual": false
+ },
+ {
+  "id": "jap_sysmon",
+  "title": "iDrive Monitor",
+  "category": "system",
+  "manual": false
+ }
+]

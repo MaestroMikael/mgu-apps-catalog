@@ -31,6 +31,9 @@ jobs:
       - name: скачать скриншоты
         run: python3 tools/shots.py
 
+      - name: черновая классификация новых карточек
+        run: python3 tools/classify.py
+
       - name: собрать catalog.json и README
         run: python3 tools/build.py
 
