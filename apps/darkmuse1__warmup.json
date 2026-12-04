@@ -28,10 +28,10 @@
     "repo": "https://github.com/DarkMuse1/idrive7-apps-ru"
   },
   "upstream": {
-    "stars": 7,
-    "pushed_at": "2026-12-01",
+    "stars": 8,
+    "pushed_at": "2026-12-04",
     "archived": false,
     "license": "MIT"
   },
-  "checked_at": "2026-12-03"
+  "checked_at": "2026-12-04"
 }

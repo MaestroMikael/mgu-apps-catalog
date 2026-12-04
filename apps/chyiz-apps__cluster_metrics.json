@@ -3,7 +3,7 @@
   "title": "Cluster Metrics",
   "kind": "app",
   "repo": "chyiz/mgu-apps",
-  "path": "idrive7-cluster-metrics/apps/cluster_metrics",
+  "path": "idrive7-cluster-plus/apps/cluster_metrics",
   "layout": "repo-tree",
   "channel": "main",
   "version": null,
@@ -38,11 +38,11 @@
     "repo": "https://github.com/chyiz/mgu-apps",
     "readme": "https://github.com/chyiz/idrive7-cluster-metrics/blob/main/README.md"
   },
-  "checked_at": "2026-12-03",
+  "checked_at": "2026-12-04",
   "category": "cluster",
   "upstream": {
     "stars": 1,
-    "pushed_at": "2026-11-29",
+    "pushed_at": "2026-12-04",
     "archived": false,
     "license": "GPL-3.0"
   }

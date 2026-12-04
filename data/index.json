@@ -102,6 +102,12 @@
   "manual": false
  },
  {
+  "id": "waze-on-cluster",
+  "title": "Waze on cluster (служба)",
+  "category": "cluster",
+  "manual": true
+ },
+ {
   "id": "iteriodev_seats",
   "title": "Seats",
   "category": "comfort",
@@ -720,6 +726,12 @@
   "manual": false
  },
  {
+  "id": "exhaust_flap",
+  "title": "Exhaust Flap",
+  "category": "performance",
+  "manual": true
+ },
+ {
   "id": "mgu_unified",
   "title": "Mgu Unified",
   "category": "other",
@@ -748,12 +760,6 @@
   "title": "Robertn Store",
   "category": "other",
   "manual": false
- },
- {
-  "id": "waze-on-cluster",
-  "title": "Waze on cluster (служба)",
-  "category": "cluster",
-  "manual": true
  },
  {
   "id": "jap-tailscale",
@@ -873,12 +879,6 @@
   "id": "drake1804_youtube",
   "title": "YouTube player",
   "category": "fun",
-  "manual": true
- },
- {
-  "id": "exhaust_flap",
-  "title": "Exhaust Flap",
-  "category": "performance",
   "manual": true
  },
  {

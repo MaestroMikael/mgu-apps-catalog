@@ -1,0 +1,44 @@
+{
+  "id": "waze-on-cluster",
+  "title": "Waze-On-Cluster",
+  "kind": "app",
+  "repo": "robertnisipeanu/idrive-apps",
+  "path": null,
+  "layout": "releases",
+  "channel": "releases",
+  "version": "0.14.28",
+  "artifact": {
+    "name": "waze-on-cluster@0.14.28.tgz",
+    "size": 457992,
+    "sha256": "59bd98bd43755c00fe7a50fcc36bb692349b704a047ffaefdcc5b063241a7064",
+    "url": "https://github.com/robertnisipeanu/idrive-apps/releases/download/waze-on-cluster%400.14.28/waze-on-cluster%400.14.28.tgz"
+  },
+  "category": "other",
+  "license": "GPL-3.0",
+  "requires": [],
+  "mguHmi": [
+    "ID7"
+  ],
+  "internet": false,
+  "safe": {
+    "readOnly": true,
+    "commands": false,
+    "root": false
+  },
+  "status": "unknown",
+  "testedOn": null,
+  "description_ru": "",
+  "unique_ru": "",
+  "limits_ru": "",
+  "screenshots": [],
+  "links": {
+    "repo": "https://github.com/robertnisipeanu/idrive-apps"
+  },
+  "upstream": {
+    "stars": 539,
+    "pushed_at": "2026-12-03",
+    "archived": false,
+    "license": "GPL-3.0"
+  },
+  "checked_at": "2026-12-04"
+}

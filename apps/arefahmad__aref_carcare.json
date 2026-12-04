@@ -33,11 +33,11 @@
     "repo": "https://github.com/arefahmad/idrive7-apps",
     "readme": "https://github.com/arefahmad/idrive7-apps/blob/main/apps/aref_carcare/README.md"
   },
-  "checked_at": "2026-12-03",
+  "checked_at": "2026-12-04",
   "category": "diagnostics",
   "upstream": {
-    "stars": 25,
-    "pushed_at": "2026-12-02",
+    "stars": 26,
+    "pushed_at": "2026-12-04",
     "archived": false,
     "license": "MIT"
   }

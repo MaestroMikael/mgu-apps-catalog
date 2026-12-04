@@ -19,10 +19,27 @@
       ]
     },
     {
+      "id": "waze-on-cluster",
+      "kind": "app",
+      "title": "Waze on cluster (служба)",
+      "description": "Фоновый демон, который держит карту CarPlay/AA на приборке: его запускает приложение Maps on cluster.",
+      "version": "0.14.28",
+      "artifact": {
+        "name": "waze-on-cluster@0.14.28.tgz",
+        "size": 457992,
+        "sha256": "59bd98bd43755c00fe7a50fcc36bb692349b704a047ffaefdcc5b063241a7064",
+        "url": "https://github.com/robertnisipeanu/idrive-apps/releases/download/waze-on-cluster%400.14.28/waze-on-cluster%400.14.28.tgz"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
       "id": "jap-tailscale",
       "kind": "app",
       "title": "Jap-Tailscale",
-      "description": "Jap-Tailscale",
+      "description": "Приложение `jap-tailscale` из `JustAnotherPU/mgu-apps`; описание в базе пока не написано.",
       "version": "1.104.4",
       "artifact": {
         "name": "jap-tailscale@1.104.4.tgz",
@@ -39,7 +56,7 @@
       "id": "jap-wireproxy",
       "kind": "app",
       "title": "wireproxy",
-      "description": "wireproxy",
+      "description": "Приложение `jap-wireproxy` из `JustAnotherPU/mgu-apps`; описание в базе пока не написано.",
       "version": "1.1.3",
       "artifact": {
         "name": "jap-wireproxy@1.1.3.tgz",
@@ -75,7 +92,7 @@
       "id": "jap-cams",
       "kind": "app",
       "title": "Jap-Cams",
-      "description": "Jap-Cams",
+      "description": "Приложение `jap-cams` из `JustAnotherPU/ridewatch`; описание в базе пока не написано.",
       "version": "0.3.0",
       "artifact": {
         "name": "jap-cams@0.3.0.tgz",
@@ -92,7 +109,7 @@
       "id": "jap-ridewatch",
       "kind": "app",
       "title": "RideWatch service",
-      "description": "RideWatch service",
+      "description": "Приложение `jap-ridewatch` из `JustAnotherPU/ridewatch`; описание в базе пока не написано.",
       "version": "0.3.2",
       "artifact": {
         "name": "jap-ridewatch@0.3.2.tgz",
@@ -126,7 +143,7 @@
       "id": "jap_ridewatch",
       "kind": "app",
       "title": "RideWatch",
-      "description": "RideWatch",
+      "description": "Приложение `jap_ridewatch` из `JustAnotherPU/ridewatch`; описание в базе пока не написано.",
       "version": "0.3.2",
       "artifact": {
         "name": "jap_ridewatch@0.3.2.tgz",
@@ -143,7 +160,7 @@
       "id": "jap-moonride",
       "kind": "app",
       "title": "Moonride streaming service",
-      "description": "Moonride streaming service",
+      "description": "Приложение `jap-moonride` из `JustAnotherPU/moonride`; описание в базе пока не написано.",
       "version": "0.3.4",
       "artifact": {
         "name": "jap-moonride@0.3.4.tgz",
@@ -177,7 +194,7 @@
       "id": "jap-waze-on-cluster",
       "kind": "app",
       "title": "Waze HUD on cluster",
-      "description": "Waze HUD on cluster",
+      "description": "Приложение `jap-waze-on-cluster` из `JustAnotherPU/waze-hud`; описание в базе пока не написано.",
       "version": "1.2.0",
       "artifact": {
         "name": "jap-waze-on-cluster@1.2.0.tgz",
@@ -228,7 +245,7 @@
       "id": "airplay-rx",
       "kind": "app",
       "title": "AirPlay receiver",
-      "description": "AirPlay receiver",
+      "description": "Приложение `airplay-rx` из `noth4m4d/mgu-hamadstools`; описание в базе пока не написано.",
       "version": "1.0.0",
       "artifact": {
         "name": "airplay-rx@1.0.0.tgz",
@@ -245,7 +262,7 @@
       "id": "apm_airplay",
       "kind": "app",
       "title": "AirPlay",
-      "description": "AirPlay",
+      "description": "Приложение `apm_airplay` из `noth4m4d/mgu-hamadstools`; описание в базе пока не написано.",
       "version": "1.0.6",
       "artifact": {
         "name": "apm_airplay@1.0.6.tgz",
@@ -262,7 +279,7 @@
       "id": "wazecard",
       "kind": "app",
       "title": "Waze Cards service",
-      "description": "Waze Cards service",
+      "description": "Приложение `wazecard` из `noth4m4d/mgu-hamadstools`; описание в базе пока не написано.",
       "version": "1.0.0",
       "artifact": {
         "name": "wazecard@1.0.0.tgz",
@@ -279,7 +296,7 @@
       "id": "wzc_wazecards",
       "kind": "app",
       "title": "Waze Cards",
-      "description": "Waze Cards",
+      "description": "Приложение `wzc_wazecards` из `noth4m4d/mgu-hamadstools`; описание в базе пока не написано.",
       "version": "1.0.1",
       "artifact": {
         "name": "wzc_wazecards@1.0.1.tgz",
@@ -296,7 +313,7 @@
       "id": "drake1804-checks",
       "kind": "app",
       "title": "YouTube Checks helper",
-      "description": "YouTube Checks helper",
+      "description": "Приложение `drake1804-checks` из `Drake1804/bube-releases`; описание в базе пока не написано.",
       "version": "0.1.2",
       "artifact": {
         "name": "drake1804-checks@0.1.2.tgz",
@@ -313,7 +330,7 @@
       "id": "drake1804-ytplay",
       "kind": "app",
       "title": "YouTube player",
-      "description": "YouTube player",
+      "description": "Приложение `drake1804-ytplay` из `Drake1804/bube-releases`; описание в базе пока не написано.",
       "version": "0.1.16",
       "artifact": {
         "name": "drake1804-ytplay@0.1.16.tgz",
@@ -330,7 +347,7 @@
       "id": "drake1804_checks",
       "kind": "app",
       "title": "YouTube Checks",
-      "description": "YouTube Checks",
+      "description": "Приложение `drake1804_checks` из `Drake1804/bube-releases`; описание в базе пока не написано.",
       "version": "0.1.0",
       "artifact": {
         "name": "drake1804_checks@0.1.0.tgz",
@@ -354,23 +371,6 @@
         "size": 564961,
         "sha256": "a9747b0560c6d0bf511de374893376dba9f4e191edf0579e38e23a08a54fc201",
         "url": "https://github.com/Drake1804/bube-releases/releases/download/catalog/drake1804_youtube@0.1.10.tgz"
-      },
-      "uninstallable": true,
-      "mguHmi": [
-        "ID7"
-      ]
-    },
-    {
-      "id": "exhaust_flap",
-      "kind": "app",
-      "title": "Exhaust Flap",
-      "description": "Закрылок выпуска: открыть, закрыть, вернуть штатный режим.",
-      "version": "1.4.0",
-      "artifact": {
-        "name": "exhaust_flap@1.4.0.tgz",
-        "size": 747911,
-        "sha256": "f0e76e0caf8a298499a8aff101ae6fdb39cc3dcbb0128b3e29420a8d154d14ce",
-        "url": "https://github.com/evangoyuk/mgu-store-apps/releases/download/v1.5.0/exhaust_flap%401.4.0.tgz"
       },
       "uninstallable": true,
       "mguHmi": [
@@ -432,7 +432,7 @@
       "id": "marku-kaluga-cameras",
       "kind": "app",
       "title": "Сервис камер Атлас",
-      "description": "Сервис камер Атлас",
+      "description": "Приложение `marku-kaluga-cameras` из `istt1899/x3`; описание в базе пока не написано.",
       "version": "0.13.10",
       "artifact": {
         "name": "marku-kaluga-cameras@0.13.10.tgz",

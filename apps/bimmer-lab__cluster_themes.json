@@ -39,10 +39,10 @@
     "repo": "https://github.com/bimmer-lab/apps",
     "readme": "https://github.com/bimmer-lab/apps/blob/main/apps/cluster_themes/README.md"
   },
-  "checked_at": "2026-12-03",
+  "checked_at": "2026-12-04",
   "category": "cluster",
   "upstream": {
-    "stars": 161,
+    "stars": 163,
     "pushed_at": "2026-11-28",
     "archived": false,
     "license": "MIT"
