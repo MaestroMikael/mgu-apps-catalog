@@ -34,11 +34,11 @@
     "repo": "https://github.com/cauliflowermossgrape/idrive7-apps",
     "readme": "https://github.com/cauliflowermossgrape/idrive7-apps/tree/main/apps/dtc_scanner"
   },
-  "checked_at": "2026-12-04",
+  "checked_at": "2026-12-05",
   "category": "diagnostics",
   "upstream": {
-    "stars": 847,
-    "pushed_at": "2026-12-03",
+    "stars": 849,
+    "pushed_at": "2026-12-04",
     "archived": false,
     "license": "MIT"
   }

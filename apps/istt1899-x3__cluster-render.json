@@ -6,12 +6,12 @@
   "path": null,
   "layout": "catalog",
   "channel": "main",
-  "version": "0.8.18",
+  "version": "0.8.24",
   "artifact": {
-    "name": "cluster-render@0.8.18.tgz",
-    "size": 1055284,
-    "sha256": "f46a79b5d4f99f150955167377bfb9058c79a52b3ecd0cbcc331588c6a7f6602",
-    "url": "https://github.com/robertnisipeanu/idrive-apps/releases/download/cluster-render%400.8.18/cluster-render%400.8.18.tgz"
+    "name": "cluster-render@0.8.24.tgz",
+    "size": 1075320,
+    "sha256": "e897f1528ac3b9f2ea0675503d52e123a9315051bc1d2f1174e60b8343dff8ff",
+    "url": "https://github.com/robertnisipeanu/idrive-apps/releases/download/cluster-render%400.8.24/cluster-render%400.8.24.tgz"
   },
   "category": "other",
   "license": "не указана",
@@ -36,9 +36,9 @@
   },
   "upstream": {
     "stars": 4,
-    "pushed_at": "2026-11-29",
+    "pushed_at": "2026-12-05",
     "archived": false,
     "license": null
   },
-  "checked_at": "2026-12-04"
+  "checked_at": "2026-12-05"
 }

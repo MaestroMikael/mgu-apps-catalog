@@ -27,10 +27,10 @@
     "repo": "https://github.com/hexlay/idrive7-system-monitor"
   },
   "upstream": {
-    "stars": 8,
+    "stars": 9,
     "pushed_at": "2026-11-25",
     "archived": false,
     "license": "GPL-3.0"
   },
-  "checked_at": "2026-12-04"
+  "checked_at": "2026-12-05"
 }

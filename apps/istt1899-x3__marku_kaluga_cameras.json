@@ -6,12 +6,12 @@
   "path": null,
   "layout": "catalog",
   "channel": "main",
-  "version": "0.13.12",
+  "version": "0.13.16",
   "artifact": {
-    "name": "marku_kaluga_cameras@0.13.12.tgz",
-    "size": 920571,
-    "sha256": "5b153a412f1f4de55c9c3d6b202e482bfdc82cf62864bc16dac4eae4eea85392",
-    "url": "https://raw.githubusercontent.com/istt1899/x3/9779ca5b91409b543bfd2625d978378e452a9334/marku_kaluga_cameras%400.13.12.tgz"
+    "name": "marku_kaluga_cameras@0.13.16.tgz",
+    "size": 922728,
+    "sha256": "9586c27cb23f2e76baa29850bffeef4578db48723bad69f224125607e0af9763",
+    "url": "https://github.com/istt1899/x3/releases/download/waze-strelka-0.13.16/Strelka-0.13.16.tar.gz"
   },
   "category": "other",
   "license": "не указана",
@@ -36,9 +36,9 @@
   },
   "upstream": {
     "stars": 4,
-    "pushed_at": "2026-11-29",
+    "pushed_at": "2026-12-05",
     "archived": false,
     "license": null
   },
-  "checked_at": "2026-12-04"
+  "checked_at": "2026-12-05"
 }

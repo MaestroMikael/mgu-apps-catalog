@@ -6,12 +6,12 @@
   "path": null,
   "layout": "catalog",
   "channel": "main",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "artifact": {
-    "name": "marku_ambient_studio@1.0.6.tgz",
-    "size": 1147876,
-    "sha256": "01cff6218706894f7519c74a3446a2fc08db7e4e190db570cd1e86620d3cb6c6",
-    "url": "https://github.com/istt1899/x3/releases/download/catalog/marku_ambient_studio%401.0.6.tgz"
+    "name": "marku_ambient_studio@1.0.7.tgz",
+    "size": 1148570,
+    "sha256": "9af62c9d84019bf323155533cbbfc73e4ac5d772655e5eaabb10186395c4be99",
+    "url": "https://github.com/istt1899/x3/releases/download/ambient-studio-1.0.7/marku_ambient_studio%401.0.7.tgz"
   },
   "category": "other",
   "license": "не указана",
@@ -36,9 +36,9 @@
   },
   "upstream": {
     "stars": 4,
-    "pushed_at": "2026-11-29",
+    "pushed_at": "2026-12-05",
     "archived": false,
     "license": null
   },
-  "checked_at": "2026-12-04"
+  "checked_at": "2026-12-05"
 }

@@ -23,12 +23,12 @@
       "kind": "app",
       "title": "Waze on cluster (служба)",
       "description": "Фоновый демон, который держит карту CarPlay/AA на приборке: его запускает приложение Maps on cluster.",
-      "version": "0.14.28",
+      "version": "0.14.29",
       "artifact": {
-        "name": "waze-on-cluster@0.14.28.tgz",
-        "size": 457992,
-        "sha256": "59bd98bd43755c00fe7a50fcc36bb692349b704a047ffaefdcc5b063241a7064",
-        "url": "https://github.com/robertnisipeanu/idrive-apps/releases/download/waze-on-cluster%400.14.28/waze-on-cluster%400.14.28.tgz"
+        "name": "waze-on-cluster@0.14.29.tgz",
+        "size": 460614,
+        "sha256": "5b776f8c6e67ebc75c95c539454a9470ede2e29297c488d09efb1d7f04dd5d60",
+        "url": "https://github.com/robertnisipeanu/idrive-apps/releases/download/waze-on-cluster%400.14.29/waze-on-cluster%400.14.29.tgz"
       },
       "uninstallable": true,
       "mguHmi": [
@@ -450,12 +450,12 @@
       "kind": "app",
       "title": "Студия света",
       "description": "Редактор подсветки: сцены и цвета по зонам.",
-      "version": "1.0.6",
+      "version": "1.0.7",
       "artifact": {
-        "name": "marku_ambient_studio@1.0.6.tgz",
-        "size": 1147876,
-        "sha256": "01cff6218706894f7519c74a3446a2fc08db7e4e190db570cd1e86620d3cb6c6",
-        "url": "https://github.com/istt1899/x3/releases/download/catalog/marku_ambient_studio%401.0.6.tgz"
+        "name": "marku_ambient_studio@1.0.7.tgz",
+        "size": 1148570,
+        "sha256": "9af62c9d84019bf323155533cbbfc73e4ac5d772655e5eaabb10186395c4be99",
+        "url": "https://github.com/istt1899/x3/releases/download/ambient-studio-1.0.7/marku_ambient_studio%401.0.7.tgz"
       },
       "uninstallable": true,
       "mguHmi": [
@@ -484,12 +484,12 @@
       "kind": "app",
       "title": "Яндекс Стрелка",
       "description": "Офлайн-предупреждения о камерах по Калужской области.",
-      "version": "0.13.12",
+      "version": "0.13.16",
       "artifact": {
-        "name": "marku_kaluga_cameras@0.13.12.tgz",
-        "size": 920571,
-        "sha256": "5b153a412f1f4de55c9c3d6b202e482bfdc82cf62864bc16dac4eae4eea85392",
-        "url": "https://raw.githubusercontent.com/istt1899/x3/9779ca5b91409b543bfd2625d978378e452a9334/marku_kaluga_cameras%400.13.12.tgz"
+        "name": "marku_kaluga_cameras@0.13.16.tgz",
+        "size": 922728,
+        "sha256": "9586c27cb23f2e76baa29850bffeef4578db48723bad69f224125607e0af9763",
+        "url": "https://github.com/istt1899/x3/releases/download/waze-strelka-0.13.16/Strelka-0.13.16.tar.gz"
       },
       "uninstallable": true,
       "mguHmi": [
